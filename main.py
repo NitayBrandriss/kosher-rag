@@ -24,7 +24,7 @@ def cmd_status(_: argparse.Namespace) -> int:
     settings = load_settings()
     print("kosher-rag status")
     print(f"  pdf_dir:       {settings.pdf_dir.resolve()}")
-    print(f"  chroma_dir:    {settings.chroma_dir.resolve()}")
+    print(f"  index_dir:     {settings.index_dir.resolve()}")
     print(f"  chat_model:    {settings.chat_model}")
     print(f"  embed_model:   {settings.embedding_model}")
     print(f"  openai_key:    {'set' if settings.has_openai_key else 'MISSING'}")
@@ -61,7 +61,7 @@ def cmd_ingest(_: argparse.Namespace) -> int:
     print(f"Embedding with {settings.embedding_model} …")
     pairs = embed_chunks(chunks, settings=settings)
     n = upsert_embeddings(pairs, settings=settings)
-    print(f"Stored {n} chunk(s) in Chroma at {settings.chroma_dir.resolve()}")
+    print(f"Stored {n} chunk(s) in local index at {settings.index_dir.resolve()}")
     return 0
 
 
@@ -77,9 +77,9 @@ def cmd_ask(args: argparse.Namespace) -> int:
     print(f"Retrieved {len(hits)} chunk(s):")
     for h in hits:
         page = f"p.{h.page_number}" if h.page_number is not None else "p.?"
-        dist = f"{h.distance:.4f}" if h.distance is not None else "?"
+        score = f"{h.score:.4f}" if h.score is not None else "?"
         preview = h.text.replace("\n", " ")[:80]
-        print(f"  - {h.source} {page} (distance={dist}): {preview}…")
+        print(f"  - {h.source} {page} (cosine={score}): {preview}…")
 
     print("\nA:")
     print(answer_question(question, hits, settings=settings))

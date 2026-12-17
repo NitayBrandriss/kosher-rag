@@ -1,5 +1,6 @@
-# Core RAG scaffold (pin lightly for learning; tighten later if needed)
+# Core RAG scaffold — kept installable on Python 3.15 Windows
+# (Chroma/FAISS need onnxruntime/faiss wheels that are not on cp315 yet)
 openai>=1.40.0
 pypdf>=4.0.0
 python-dotenv>=1.0.0
-chromadb>=0.5.0
+numpy>=2.0.0

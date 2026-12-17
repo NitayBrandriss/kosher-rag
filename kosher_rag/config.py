@@ -16,8 +16,8 @@ from dotenv import load_dotenv
 ROOT_DIR = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT_DIR / "data"
 PDF_DIR = DATA_DIR / "pdfs"
-# Chroma persistence lives under data/ (gitignored) so indexes stay local
-CHROMA_DIR = DATA_DIR / "chroma"
+# Local numpy+JSON index (gitignored) — see store.py
+INDEX_DIR = DATA_DIR / "index"
 
 DEFAULT_CHAT_MODEL = "gpt-4o-mini"
 DEFAULT_EMBEDDING_MODEL = "text-embedding-3-small"
@@ -31,7 +31,7 @@ class Settings:
     chat_model: str
     embedding_model: str
     pdf_dir: Path
-    chroma_dir: Path
+    index_dir: Path
 
     @property
     def has_openai_key(self) -> bool:
@@ -52,7 +52,7 @@ def load_settings(*, require_openai: bool = False) -> Settings:
         chat_model=os.getenv("OPENAI_CHAT_MODEL", DEFAULT_CHAT_MODEL),
         embedding_model=os.getenv("OPENAI_EMBEDDING_MODEL", DEFAULT_EMBEDDING_MODEL),
         pdf_dir=Path(os.getenv("PDF_DIR", str(PDF_DIR))),
-        chroma_dir=Path(os.getenv("CHROMA_DIR", str(CHROMA_DIR))),
+        index_dir=Path(os.getenv("INDEX_DIR", str(INDEX_DIR))),
     )
 
     if require_openai and not settings.has_openai_key:
