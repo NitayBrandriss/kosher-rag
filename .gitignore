@@ -18,8 +18,10 @@ build/
 .env
 .env.local
 
-# Local data / corpus / indexes
-data/
+# Local data / corpus / indexes (keep folder placeholders via .gitkeep)
+data/**
+!data/pdfs/
+!data/pdfs/.gitkeep
 *.pdf
 
 # IDE / OS
