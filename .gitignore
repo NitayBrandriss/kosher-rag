@@ -18,11 +18,8 @@ build/
 .env
 .env.local
 
-# Local data / corpus / indexes (keep folder placeholders via .gitkeep)
-data/**
-!data/pdfs/
-!data/pdfs/.gitkeep
-*.pdf
+# Local vector store from the tutorial
+db/
 
 # IDE / OS
 .idea/
