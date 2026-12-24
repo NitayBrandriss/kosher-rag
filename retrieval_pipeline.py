@@ -1,6 +1,8 @@
 from dotenv import load_dotenv
 from langchain_chroma import Chroma
 from langchain_openai import ChatOpenAI, OpenAIEmbeddings
+from langchain_core.messages import SystemMessage, HumanMessage
+
 
 load_dotenv()
 #load embeddings model and vector store
@@ -14,8 +16,8 @@ db = Chroma(
 )
 
 #serch relevant documents
-query =  "Which company did NVIDIA acquire to enter the mobile processor market?"
-retriver = db.as_retriever(search_kwargs={"k": 5, "score_threshold": 0.3})
+query =  "when maplestory was released?"
+retriver = db.as_retriever(search_kwargs={"k": 5})
 relevant_docs = retriver.invoke(query)
 
 print(f"User Query: {query}")
@@ -54,7 +56,7 @@ messages = [
     HumanMessage(content=combined_query)
 ]
 #invoke the llm model
-response = llm_model.invoke(combined_query)
+response = llm_model.invoke(messages)
 
 #display the answer
 print(f"Answer: {response.content}")                     
