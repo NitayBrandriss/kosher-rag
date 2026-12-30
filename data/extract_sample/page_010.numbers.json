@@ -1,0 +1,38 @@
+{
+  "page": 10,
+  "png": "data/pages/page_010.png",
+  "image_size": [
+    1166,
+    1654
+  ],
+  "pymupdf_chars": 827,
+  "pymupdf_sort_chars": 1649,
+  "vision_chars": 1560,
+  "pymupdf_numbers": [],
+  "vision_numbers": [
+    "10",
+    "10"
+  ],
+  "pymupdf_number_counts": {},
+  "vision_number_counts": {
+    "10": 2
+  },
+  "shared_numbers": [],
+  "only_pymupdf": [],
+  "only_vision": [
+    "10"
+  ],
+  "context_checks": [],
+  "suspicious_contexts": [],
+  "vision_notes": "",
+  "vision_headings": [
+    "תפקיד משגיח הכשרות",
+    "עבודות כשרות"
+  ],
+  "vision_card_titles": [
+    "תפקיד משגיח הכשרות",
+    "עבודות כשרות"
+  ],
+  "vision_table_titles": [],
+  "vision_figure_count": 0
+}

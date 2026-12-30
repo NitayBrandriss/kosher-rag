@@ -1,0 +1,39 @@
+{
+  "page": 60,
+  "png": "data/pages/page_060.png",
+  "image_size": [
+    1166,
+    1654
+  ],
+  "pymupdf_chars": 513,
+  "pymupdf_sort_chars": 960,
+  "vision_chars": 1130,
+  "pymupdf_numbers": [],
+  "vision_numbers": [
+    "60"
+  ],
+  "pymupdf_number_counts": {},
+  "vision_number_counts": {
+    "60": 1
+  },
+  "shared_numbers": [],
+  "only_pymupdf": [],
+  "only_vision": [
+    "60"
+  ],
+  "context_checks": [],
+  "suspicious_contexts": [],
+  "vision_notes": "",
+  "vision_headings": [
+    "מחתבת",
+    "מחתבת חשמלית שולחן",
+    "מחתבת טיגון חשמלית מתהפכת"
+  ],
+  "vision_card_titles": [
+    "מחתבת",
+    "מחתבת חשמלית שולחן",
+    "מחתבת טיגון חשמלית מתהפכת"
+  ],
+  "vision_table_titles": [],
+  "vision_figure_count": 3
+}

@@ -1,0 +1,61 @@
+{
+  "page": 14,
+  "png": "data/pages/page_014.png",
+  "image_size": [
+    1166,
+    1654
+  ],
+  "pymupdf_chars": 361,
+  "pymupdf_sort_chars": 666,
+  "vision_chars": 699,
+  "pymupdf_numbers": [],
+  "vision_numbers": [
+    "14",
+    "14"
+  ],
+  "pymupdf_number_counts": {},
+  "vision_number_counts": {
+    "14": 2
+  },
+  "shared_numbers": [],
+  "only_pymupdf": [],
+  "only_vision": [
+    "14"
+  ],
+  "context_checks": [],
+  "suspicious_contexts": [],
+  "vision_notes": "",
+  "vision_headings": [
+    "חרקים מצויים העשויים להימצא במזון",
+    "חרקי שדה",
+    "חרקי מחסן"
+  ],
+  "vision_card_titles": [
+    "כנימה קמחית",
+    "זחל עש",
+    "זבוב המנהרות",
+    "אקריות",
+    "רימת זבוב",
+    "עש הטבק",
+    "עכבישונים",
+    "תריפסים",
+    "זבובן",
+    "ציקדה",
+    "פסילת הגזר",
+    "פסילת הגזר בוגר",
+    "זבובונים",
+    "כנימות מגן",
+    "כנימות עלה",
+    "חיפושית הטבק",
+    "חיפושית הקמח",
+    "חדקונית האורז",
+    "עשבונית הקמח",
+    "חיפושית החסיסה",
+    "חיפושית משוננת חזה",
+    "כיני ספרים",
+    "עש הקמח ההודי",
+    "זרעית סינית"
+  ],
+  "vision_table_titles": [],
+  "vision_figure_count": 0
+}

@@ -1,0 +1,37 @@
+{
+  "page": 43,
+  "png": "data/pages/page_043.png",
+  "image_size": [
+    1166,
+    1654
+  ],
+  "pymupdf_chars": 1477,
+  "pymupdf_sort_chars": 4713,
+  "vision_chars": 3410,
+  "pymupdf_numbers": [],
+  "vision_numbers": [
+    "43",
+    "43"
+  ],
+  "pymupdf_number_counts": {},
+  "vision_number_counts": {
+    "43": 2
+  },
+  "shared_numbers": [],
+  "only_pymupdf": [],
+  "only_vision": [
+    "43"
+  ],
+  "context_checks": [],
+  "suspicious_contexts": [],
+  "vision_notes": "",
+  "vision_headings": [
+    "מדריך השגחת כשרות בצה״ל",
+    "טבלת הפרשת חלה לפי סוגי מאפה"
+  ],
+  "vision_card_titles": [],
+  "vision_table_titles": [
+    "טבלת הפרשת חלה לפי סוגי מאפה"
+  ],
+  "vision_figure_count": 0
+}
