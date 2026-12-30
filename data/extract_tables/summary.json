@@ -1,0 +1,252 @@
+{
+  "pdf": "מדריך השגחת כשרות בצה״ל 4.11.25.pdf",
+  "pymupdf": "2.3",
+  "pages": {
+    "43": {
+      "drawings": 240,
+      "strategies": [
+        {
+          "strategy": "default",
+          "error": null,
+          "table_count": 1,
+          "tables": [
+            {
+              "row_count": 33,
+              "col_count": 3,
+              "none_cells": 0,
+              "header_names": [
+                "תורעה",
+                "הלח תשרפהב בייח םאה",
+                "רצומה םש"
+              ],
+              "html_error": null
+            }
+          ]
+        },
+        {
+          "strategy": "refine",
+          "error": null,
+          "table_count": 1,
+          "tables": [
+            {
+              "row_count": 33,
+              "col_count": 3,
+              "none_cells": 0,
+              "header_names": [
+                "תורעה",
+                "הלח תשרפהב בייח םאה",
+                "רצומה םש"
+              ],
+              "html_error": null
+            }
+          ]
+        },
+        {
+          "strategy": "lines_strict",
+          "error": null,
+          "table_count": 1,
+          "tables": [
+            {
+              "row_count": 33,
+              "col_count": 3,
+              "none_cells": 0,
+              "header_names": [
+                "תורעה",
+                "הלח תשרפהב בייח םאה",
+                "רצומה םש"
+              ],
+              "html_error": null
+            }
+          ]
+        },
+        {
+          "strategy": "lines_strict_refine",
+          "error": null,
+          "table_count": 1,
+          "tables": [
+            {
+              "row_count": 33,
+              "col_count": 3,
+              "none_cells": 0,
+              "header_names": [
+                "תורעה",
+                "הלח תשרפהב בייח םאה",
+                "רצומה םש"
+              ],
+              "html_error": null
+            }
+          ]
+        },
+        {
+          "strategy": "text",
+          "error": null,
+          "table_count": 1,
+          "tables": [
+            {
+              "row_count": 84,
+              "col_count": 8,
+              "none_cells": 0,
+              "header_names": [
+                "בצה”ל",
+                "שגחת כשרות ב",
+                "מדריך הש",
+                "",
+                "",
+                "",
+                "",
+                ""
+              ],
+              "html_error": null
+            }
+          ]
+        },
+        {
+          "strategy": "no_layout",
+          "error": null,
+          "table_count": 1,
+          "tables": [
+            {
+              "row_count": 33,
+              "col_count": 3,
+              "none_cells": 0,
+              "header_names": [
+                "תורעה",
+                "הלח תשרפהב בייח םאה",
+                "רצומה םש"
+              ],
+              "html_error": null
+            }
+          ]
+        },
+        {
+          "strategy": "no_layout_refine",
+          "error": null,
+          "table_count": 1,
+          "tables": [
+            {
+              "row_count": 33,
+              "col_count": 3,
+              "none_cells": 0,
+              "header_names": [
+                "תורעה",
+                "הלח תשרפהב בייח םאה",
+                "רצומה םש"
+              ],
+              "html_error": null
+            }
+          ]
+        }
+      ]
+    },
+    "134": {
+      "drawings": 172,
+      "strategies": [
+        {
+          "strategy": "default",
+          "error": null,
+          "table_count": 0,
+          "tables": []
+        },
+        {
+          "strategy": "refine",
+          "error": null,
+          "table_count": 0,
+          "tables": []
+        },
+        {
+          "strategy": "lines_strict",
+          "error": null,
+          "table_count": 0,
+          "tables": []
+        },
+        {
+          "strategy": "lines_strict_refine",
+          "error": null,
+          "table_count": 0,
+          "tables": []
+        },
+        {
+          "strategy": "text",
+          "error": null,
+          "table_count": 0,
+          "tables": []
+        },
+        {
+          "strategy": "no_layout",
+          "error": null,
+          "table_count": 2,
+          "tables": [
+            {
+              "row_count": 5,
+              "col_count": 5,
+              "none_cells": 0,
+              "header_names": [
+                "ןוזמ תמורת",
+                "תינוציח הדעסה",
+                "תרווכ",
+                "הדיחיה/ל\"הצ",
+                ""
+              ],
+              "html_error": null
+            },
+            {
+              "row_count": 5,
+              "col_count": 7,
+              "none_cells": 10,
+              "header_names": [
+                "תרשואמ ןוזמ תמורת",
+                "ךוניח תוליעפ",
+                "ןולמ תיב",
+                "'םח קוביח'",
+                "שפונ רפכ",
+                "לייחה תיב",
+                null
+              ],
+              "html_error": null
+            }
+          ]
+        },
+        {
+          "strategy": "no_layout_refine",
+          "error": null,
+          "table_count": 2,
+          "tables": [
+            {
+              "row_count": 7,
+              "col_count": 10,
+              "none_cells": 35,
+              "header_names": [
+                null,
+                "ןוזמ תמורת",
+                "תינוציח הדעסה",
+                null,
+                null,
+                "תרווכ",
+                "הדיחיה/ל\"הצ",
+                null,
+                null,
+                ""
+              ],
+              "html_error": null
+            },
+            {
+              "row_count": 5,
+              "col_count": 7,
+              "none_cells": 10,
+              "header_names": [
+                "תרשואמ ןוזמ תמורת",
+                "ךוניח תוליעפ",
+                "ןולמ תיב",
+                "'םח קוביח'",
+                "שפונ רפכ",
+                "לייחה תיב",
+                null
+              ],
+              "html_error": null
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

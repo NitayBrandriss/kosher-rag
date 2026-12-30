@@ -1,0 +1,9 @@
+{
+  "strategy": "refine",
+  "kwargs": {
+    "refine": true
+  },
+  "error": null,
+  "table_count": 0,
+  "tables": []
+}

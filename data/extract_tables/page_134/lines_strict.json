@@ -1,0 +1,9 @@
+{
+  "strategy": "lines_strict",
+  "kwargs": {
+    "strategy": "lines_strict"
+  },
+  "error": null,
+  "table_count": 0,
+  "tables": []
+}

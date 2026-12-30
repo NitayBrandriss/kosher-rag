@@ -1,0 +1,166 @@
+[
+  {
+    "page": 29,
+    "default": [],
+    "no_layout": [
+      {
+        "rows": 2,
+        "cols": 2,
+        "none": 1
+      }
+    ]
+  },
+  {
+    "page": 39,
+    "default": [],
+    "no_layout": [
+      {
+        "rows": 2,
+        "cols": 2,
+        "none": 1
+      }
+    ]
+  },
+  {
+    "page": 43,
+    "default": [
+      {
+        "rows": 33,
+        "cols": 3,
+        "none": 0
+      }
+    ],
+    "no_layout": [
+      {
+        "rows": 33,
+        "cols": 3,
+        "none": 0
+      }
+    ]
+  },
+  {
+    "page": 48,
+    "default": [],
+    "no_layout": [
+      {
+        "rows": 4,
+        "cols": 3,
+        "none": 6
+      }
+    ]
+  },
+  {
+    "page": 54,
+    "default": [],
+    "no_layout": [
+      {
+        "rows": 4,
+        "cols": 2,
+        "none": 0
+      }
+    ]
+  },
+  {
+    "page": 90,
+    "default": [],
+    "no_layout": [
+      {
+        "rows": 5,
+        "cols": 2,
+        "none": 4
+      }
+    ]
+  },
+  {
+    "page": 104,
+    "default": [
+      {
+        "rows": 4,
+        "cols": 3,
+        "none": 0
+      }
+    ],
+    "no_layout": [
+      {
+        "rows": 4,
+        "cols": 3,
+        "none": 0
+      }
+    ]
+  },
+  {
+    "page": 122,
+    "default": [],
+    "no_layout": [
+      {
+        "rows": 4,
+        "cols": 2,
+        "none": 0
+      }
+    ]
+  },
+  {
+    "page": 131,
+    "default": [],
+    "no_layout": [
+      {
+        "rows": 9,
+        "cols": 2,
+        "none": 0
+      },
+      {
+        "rows": 10,
+        "cols": 2,
+        "none": 0
+      }
+    ]
+  },
+  {
+    "page": 132,
+    "default": [
+      {
+        "rows": 35,
+        "cols": 2,
+        "none": 0
+      }
+    ],
+    "no_layout": []
+  },
+  {
+    "page": 134,
+    "default": [],
+    "no_layout": [
+      {
+        "rows": 5,
+        "cols": 5,
+        "none": 0
+      },
+      {
+        "rows": 5,
+        "cols": 7,
+        "none": 10
+      }
+    ]
+  },
+  {
+    "page": 135,
+    "default": [],
+    "no_layout": [
+      {
+        "rows": 8,
+        "cols": 10,
+        "none": 56
+      },
+      {
+        "rows": 10,
+        "cols": 6,
+        "none": 40
+      },
+      {
+        "rows": 5,
+        "cols": 4,
+        "none": 7
+      }
+    ]
+  }
+]
