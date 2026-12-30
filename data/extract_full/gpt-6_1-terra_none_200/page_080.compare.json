@@ -1,0 +1,72 @@
+{
+  "page": 80,
+  "png": "data/pages/page_080.png",
+  "image_size": [
+    1166,
+    1654
+  ],
+  "dpi": 200,
+  "pymupdf_chars": 390,
+  "pymupdf_letters": 303,
+  "vision_chars": 430,
+  "vision_letters": 339,
+  "shared_numbers": [],
+  "only_pymupdf_numbers": [],
+  "only_vision_numbers": [
+    "80"
+  ],
+  "word_diff": {
+    "only_pymupdf": [
+      "ל",
+      "בצה",
+      "השגחת",
+      "כשרות",
+      "מדריך"
+    ],
+    "only_vision": [
+      "מספר",
+      "העמוד"
+    ],
+    "count_gaps": [
+      {
+        "token": "כד",
+        "pymupdf": 1,
+        "vision": 3
+      },
+      {
+        "token": "הגשה",
+        "pymupdf": 1,
+        "vision": 3
+      },
+      {
+        "token": "טוסטר",
+        "pymupdf": 2,
+        "vision": 4
+      },
+      {
+        "token": "טרמוס",
+        "pymupdf": 1,
+        "vision": 3
+      },
+      {
+        "token": "לחיצה",
+        "pymupdf": 1,
+        "vision": 3
+      }
+    ],
+    "pymupdf_token_count": 70,
+    "vision_token_count": 77
+  },
+  "vision_notes": "",
+  "vision_headings": [
+    "טוסטר לחיצה",
+    "טרמוס - כד הגשה"
+  ],
+  "vision_card_titles": [
+    "טוסטר לחיצה",
+    "טרמוס - כד הגשה"
+  ],
+  "vision_table_titles": [],
+  "vision_figure_count": 2,
+  "full_text": "טוסטר לחיצה\nטרמוס - כד הגשה\nטוסטר לחיצה\nהוראות אפיון: חלבי/בשרי. סימון באמצעות מדבקה בהתאם לאפיון. בסמוך למקום הצבת טוסטר חלבי בחדר האוכל, יש להציב שלט עם הכיתוב הבא: ״השימוש בפרוסות לחם בלבד ללא ממרחים או תוספות״.\nהנחיות לשבת ויו״ט: אין להשתמש בשבת ויו״ט.\nטרמוס - כד הגשה\nהוראות אפיון: בשרי/חלבי. סימון באמצעות מדבקה בהתאם לאפיון בתחתית הטרמוס.\nהנחיות לשבת ויו״ט: מותר להשתמש בשבת ויו״ט.\nטוסטר לחיצה\nטרמוס - כד הגשה\n80 מספר העמוד"
+}

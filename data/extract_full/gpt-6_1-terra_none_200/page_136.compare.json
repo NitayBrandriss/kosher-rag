@@ -1,0 +1,29 @@
+{
+  "page": 136,
+  "png": "data/pages/page_136.png",
+  "image_size": [
+    1166,
+    1654
+  ],
+  "dpi": 200,
+  "pymupdf_chars": 0,
+  "pymupdf_letters": 0,
+  "vision_chars": 0,
+  "vision_letters": 0,
+  "shared_numbers": [],
+  "only_pymupdf_numbers": [],
+  "only_vision_numbers": [],
+  "word_diff": {
+    "only_pymupdf": [],
+    "only_vision": [],
+    "count_gaps": [],
+    "pymupdf_token_count": 0,
+    "vision_token_count": 0
+  },
+  "vision_notes": "העמוד המצולם ריק ולא סופק טקסט מחולץ.",
+  "vision_headings": [],
+  "vision_card_titles": [],
+  "vision_table_titles": [],
+  "vision_figure_count": 0,
+  "full_text": ""
+}

@@ -1,0 +1,4446 @@
+{
+  "meta": {
+    "model": "gpt-6.1-terra",
+    "effort": "none",
+    "dpi": 200,
+    "detail": "original",
+    "page_count": 140,
+    "completed": 140,
+    "cost_cap_usd": 2.0
+  },
+  "total_usd": 0.866042,
+  "failed": [],
+  "rows": [
+    {
+      "page": 1,
+      "reused_sample": false,
+      "usd": 0.0035,
+      "elapsed_sec": 5.58,
+      "pymupdf_letters": 31,
+      "vision_letters": 83,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [],
+      "only_vision_words": [
+        "ענף",
+        "הצבאית",
+        "הראשית",
+        "הרבנות"
+      ],
+      "only_pymupdf_words": [],
+      "table_titles": [],
+      "headings": [
+        "מדריך השגחת כשרות בצה\"ל",
+        "הרבנות הצבאית הראשית",
+        "ענף כשרות",
+        "כשרות - זה מקצוע"
+      ]
+    },
+    {
+      "page": 2,
+      "reused_sample": false,
+      "usd": 0.003105,
+      "elapsed_sec": 3.4,
+      "pymupdf_letters": 0,
+      "vision_letters": 0,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [],
+      "only_vision_words": [],
+      "only_pymupdf_words": [],
+      "table_titles": [],
+      "headings": []
+    },
+    {
+      "page": 3,
+      "reused_sample": false,
+      "usd": 0.003637,
+      "elapsed_sec": 5.07,
+      "pymupdf_letters": 48,
+      "vision_letters": 123,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [],
+      "only_vision_words": [
+        "ענף",
+        "המדריך",
+        "הצבאית",
+        "הראשית",
+        "הרבנות"
+      ],
+      "only_pymupdf_words": [],
+      "table_titles": [],
+      "headings": [
+        "בעזהי״ת",
+        "מדריך השגחת כשרות בצה״ל",
+        "מהדורת ה׳תשפ״ו",
+        "הרבנות הצבאית הראשית",
+        "ענף כשרות",
+        "כשרות - זה מקצוע"
+      ]
+    },
+    {
+      "page": 4,
+      "reused_sample": false,
+      "usd": 0.005155,
+      "elapsed_sec": 7.27,
+      "pymupdf_letters": 358,
+      "vision_letters": 488,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [],
+      "only_vision_words": [
+        "שנת",
+        "סרטון",
+        "ההוצאה",
+        "זכויות"
+      ],
+      "only_pymupdf_words": [],
+      "table_titles": [],
+      "headings": [
+        "יוצא לאור ע״י",
+        "כתיבה ועריכה",
+        "ייעוץ והכוונה",
+        "הפקה והבאה לדפוס"
+      ]
+    },
+    {
+      "page": 5,
+      "reused_sample": false,
+      "usd": 0.009513,
+      "elapsed_sec": 15.28,
+      "pymupdf_letters": 743,
+      "vision_letters": 1469,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "5"
+      ],
+      "only_vision_words": [
+        "מספר",
+        "העמוד"
+      ],
+      "only_pymupdf_words": [],
+      "table_titles": [],
+      "headings": [
+        "מדריך השגחת כשרות בצה״ל",
+        "תוכן עניינים"
+      ]
+    },
+    {
+      "page": 6,
+      "reused_sample": false,
+      "usd": 0.006401,
+      "elapsed_sec": 8.37,
+      "pymupdf_letters": 915,
+      "vision_letters": 943,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "6"
+      ],
+      "only_vision_words": [
+        "בספר",
+        "מספר",
+        "מקום",
+        "מראה",
+        "העמוד"
+      ],
+      "only_pymupdf_words": [],
+      "table_titles": [],
+      "headings": [
+        "מדריך השגחת כשרות בצה״ל",
+        "דבר רמ״ח הרבנות"
+      ]
+    },
+    {
+      "page": 7,
+      "reused_sample": false,
+      "usd": 0.005291,
+      "elapsed_sec": 6.07,
+      "pymupdf_letters": 577,
+      "vision_letters": 602,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "7"
+      ],
+      "only_vision_words": [
+        "פרק",
+        "מספר",
+        "במקור",
+        "העמוד",
+        "הציטוט",
+        "פסוקים"
+      ],
+      "only_pymupdf_words": [],
+      "table_titles": [],
+      "headings": [
+        "מדריך השגחת כשרות בצה״ל"
+      ]
+    },
+    {
+      "page": 8,
+      "reused_sample": false,
+      "usd": 0.005962,
+      "elapsed_sec": 7.59,
+      "pymupdf_letters": 903,
+      "vision_letters": 903,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "8"
+      ],
+      "only_vision_words": [
+        "מספר",
+        "העמוד",
+        "לסגלי",
+        "והנהלים"
+      ],
+      "only_pymupdf_words": [
+        "ו",
+        "סגלי",
+        "השגחת",
+        "הנהלים"
+      ],
+      "table_titles": [],
+      "headings": [
+        "דבר רע״ן כשרות"
+      ]
+    },
+    {
+      "page": 9,
+      "reused_sample": false,
+      "usd": 0.005095,
+      "elapsed_sec": 5.75,
+      "pymupdf_letters": 628,
+      "vision_letters": 627,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "9"
+      ],
+      "only_vision_words": [
+        "מספר",
+        "העמוד",
+        "ענוים"
+      ],
+      "only_pymupdf_words": [
+        "ע",
+        "נוים"
+      ],
+      "table_titles": [],
+      "headings": [
+        "מדריך השגחת כשרות בצה״ל",
+        "פתח דבר"
+      ]
+    },
+    {
+      "page": 10,
+      "reused_sample": true,
+      "usd": 0.0,
+      "elapsed_sec": 0,
+      "pymupdf_letters": 599,
+      "vision_letters": 651,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "10"
+      ],
+      "only_vision_words": [
+        "של",
+        "שני",
+        "מספר",
+        "העמוד",
+        "העשיה",
+        "העיקריים"
+      ],
+      "only_pymupdf_words": [
+        "ל",
+        "בצה",
+        "השגחת",
+        "מדריך"
+      ],
+      "table_titles": [],
+      "headings": [
+        "תפקיד משגיח הכשרות",
+        "עבודות כשרות"
+      ]
+    },
+    {
+      "page": 11,
+      "reused_sample": false,
+      "usd": 0.005818,
+      "elapsed_sec": 6.8,
+      "pymupdf_letters": 745,
+      "vision_letters": 769,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "11"
+      ],
+      "only_vision_words": [
+        "מספר",
+        "העמוד"
+      ],
+      "only_pymupdf_words": [
+        "ל",
+        "בצה",
+        "השגחת",
+        "מדריך"
+      ],
+      "table_titles": [],
+      "headings": [
+        "פיקוח כשרות"
+      ]
+    },
+    {
+      "page": 12,
+      "reused_sample": false,
+      "usd": 0.009405,
+      "elapsed_sec": 14.74,
+      "pymupdf_letters": 1153,
+      "vision_letters": 1393,
+      "only_pymupdf_numbers": [
+        "0"
+      ],
+      "only_vision_numbers": [
+        "10",
+        "12"
+      ],
+      "only_vision_words": [
+        "10",
+        "בהם",
+        "מספר",
+        "סעיף",
+        "העמוד",
+        "שאסור",
+        "להשתמש",
+        "מוצרים"
+      ],
+      "only_pymupdf_words": [
+        "0",
+        "הצהל"
+      ],
+      "table_titles": [],
+      "headings": [
+        "מדריך השגחת כשרות בצה״ל",
+        "כשרות חומרי הגלם"
+      ]
+    },
+    {
+      "page": 13,
+      "reused_sample": false,
+      "usd": 0.008257,
+      "elapsed_sec": 12.47,
+      "pymupdf_letters": 660,
+      "vision_letters": 953,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "13"
+      ],
+      "only_vision_words": [
+        "מספר",
+        "נוהל",
+        "סעיף",
+        "שמור",
+        "העמוד",
+        "מינימלי"
+      ],
+      "only_pymupdf_words": [
+        "ל",
+        "בצה",
+        "השגחת",
+        "כשרות",
+        "מדריך"
+      ],
+      "table_titles": [],
+      "headings": [
+        "רכש חוץ",
+        "אחסון מוצרי מזון"
+      ]
+    },
+    {
+      "page": 14,
+      "reused_sample": true,
+      "usd": 0.0,
+      "elapsed_sec": 0,
+      "pymupdf_letters": 293,
+      "vision_letters": 279,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "14"
+      ],
+      "only_vision_words": [
+        "מספר",
+        "העמוד"
+      ],
+      "only_pymupdf_words": [
+        "ל",
+        "בצה",
+        "השגחת",
+        "כשרות",
+        "מדריך"
+      ],
+      "table_titles": [],
+      "headings": [
+        "חרקים מצויים העשויים להימצא במזון",
+        "חרקי שדה",
+        "חרקי מחסן"
+      ]
+    },
+    {
+      "page": 15,
+      "reused_sample": false,
+      "usd": 0.006595,
+      "elapsed_sec": 8.74,
+      "pymupdf_letters": 705,
+      "vision_letters": 1001,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "15"
+      ],
+      "only_vision_words": [
+        "שבה",
+        "שיש",
+        "כמות",
+        "מספר",
+        "ברירת",
+        "העמוד",
+        "נוספת",
+        "בבדיקת",
+        "בברירת",
+        "החרקים",
+        "היבשים",
+        "שנמצאו",
+        "במוצרים",
+        "המוצרים",
+        "הנוספים"
+      ],
+      "only_pymupdf_words": [
+        "ל",
+        "בצה",
+        "השגחת",
+        "כשרות",
+        "מדריך"
+      ],
+      "table_titles": [],
+      "headings": [
+        "בדיקת מוצרי מזון",
+        "מוצרים יבשים"
+      ]
+    },
+    {
+      "page": 16,
+      "reused_sample": false,
+      "usd": 0.006744,
+      "elapsed_sec": 9.22,
+      "pymupdf_letters": 769,
+      "vision_letters": 1059,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "16"
+      ],
+      "only_vision_words": [
+        "משך",
+        "נפח",
+        "שיש",
+        "ביחס",
+        "מספר",
+        "העמוד",
+        "לכמות",
+        "שזוהו",
+        "שנמצא",
+        "בתחילה",
+        "החרקים",
+        "שנבררה"
+      ],
+      "only_pymupdf_words": [],
+      "table_titles": [],
+      "headings": [
+        "מדריך השגחת כשרות בצה״ל",
+        "חומוס, שעועית לבנה (שאינם ברורים באריזת וואקום)",
+        "הוראות בדיקה/ברירה",
+        "עלי דפנה מיובשים",
+        "הוראות בדיקה/ברירה"
+      ]
+    },
+    {
+      "page": 17,
+      "reused_sample": false,
+      "usd": 0.006028,
+      "elapsed_sec": 7.74,
+      "pymupdf_letters": 628,
+      "vision_letters": 828,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "17"
+      ],
+      "only_vision_words": [
+        "במש",
+        "גודל",
+        "מספר",
+        "העמוד",
+        "נוספת",
+        "שזוהו",
+        "החרקים",
+        "לניפוי",
+        "שנמצאו"
+      ],
+      "only_pymupdf_words": [],
+      "table_titles": [],
+      "headings": [
+        "מדריך השגחת כשרות בצה״ל",
+        "עשבי תיבול מיובשים",
+        "פסטה, פתיתים",
+        "קמח (שאינו מנופה באריזת וואקום)"
+      ]
+    },
+    {
+      "page": 18,
+      "reused_sample": false,
+      "usd": 0.005237,
+      "elapsed_sec": 6.34,
+      "pymupdf_letters": 374,
+      "vision_letters": 549,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "18",
+        "500"
+      ],
+      "only_vision_words": [
+        "500",
+        "מספר",
+        "משקל",
+        "אריזת",
+        "ברירת",
+        "העמוד",
+        "בגרמים",
+        "הזרעים",
+        "החרקים",
+        "המזוהים"
+      ],
+      "only_pymupdf_words": [],
+      "table_titles": [],
+      "headings": [
+        "מדריך השגחת כשרות בצה״ל"
+      ]
+    },
+    {
+      "page": 19,
+      "reused_sample": false,
+      "usd": 0.005947,
+      "elapsed_sec": 7.78,
+      "pymupdf_letters": 595,
+      "vision_letters": 822,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "19"
+      ],
+      "only_vision_words": [
+        "ביחס",
+        "מספר",
+        "העמוד",
+        "השריה",
+        "חלוקת",
+        "לכמות",
+        "שיעור",
+        "שניים",
+        "לבדיקה"
+      ],
+      "only_pymupdf_words": [
+        "ל",
+        "בצה",
+        "השגחת",
+        "כשרות",
+        "מדריך"
+      ],
+      "table_titles": [],
+      "headings": [
+        "שעועית מש (שאינם ברורים באריזת וואקום)",
+        "הוראות בדיקה/ברירה",
+        "תבלינים ואבקות מרק",
+        "הוראות בדיקה/ברירה"
+      ]
+    },
+    {
+      "page": 20,
+      "reused_sample": false,
+      "usd": 0.005968,
+      "elapsed_sec": 7.6,
+      "pymupdf_letters": 742,
+      "vision_letters": 814,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "20"
+      ],
+      "only_vision_words": [
+        "מספר",
+        "עובי",
+        "העמוד",
+        "בחבילת"
+      ],
+      "only_pymupdf_words": [
+        "ל",
+        "בצה",
+        "השגחת",
+        "מדריך"
+      ],
+      "table_titles": [],
+      "headings": [
+        "מוצרים טריים ולחים"
+      ]
+    },
+    {
+      "page": 21,
+      "reused_sample": false,
+      "usd": 0.006257,
+      "elapsed_sec": 8.15,
+      "pymupdf_letters": 678,
+      "vision_letters": 881,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "21"
+      ],
+      "only_vision_words": [
+        "מספר",
+        "העמוד"
+      ],
+      "only_pymupdf_words": [],
+      "table_titles": [],
+      "headings": [
+        "מדריך השגחת כשרות בצה״ל",
+        "גמבה ופלפל",
+        "הוראות בדיקה/ברירה",
+        "חסה אייסברג, כרוב אדום/לבן קצוץ",
+        "הוראות בדיקה/ברירה",
+        "חסה ערבית, סלרי",
+        "הוראות בדיקה/ברירה"
+      ]
+    },
+    {
+      "page": 22,
+      "reused_sample": false,
+      "usd": 0.005436,
+      "elapsed_sec": 6.34,
+      "pymupdf_letters": 563,
+      "vision_letters": 674,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "22"
+      ],
+      "only_vision_words": [
+        "מספר",
+        "העמוד",
+        "בחבילת"
+      ],
+      "only_pymupdf_words": [
+        "ל",
+        "בצה",
+        "השגחת",
+        "מדריך"
+      ],
+      "table_titles": [],
+      "headings": [
+        "חציל",
+        "הוראות בדיקה/ברירה",
+        "ירקות עליים",
+        "הוראות בדיקה/ברירה"
+      ]
+    },
+    {
+      "page": 23,
+      "reused_sample": false,
+      "usd": 0.006324,
+      "elapsed_sec": 8.18,
+      "pymupdf_letters": 838,
+      "vision_letters": 926,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "23"
+      ],
+      "only_vision_words": [
+        "מספר",
+        "העמוד",
+        "בחבילת"
+      ],
+      "only_pymupdf_words": [],
+      "table_titles": [],
+      "headings": [
+        "מדריך השגחת כשרות בצה״ל",
+        "כרתי - לוף (כרישה)",
+        "נבטים ופטריות",
+        "עגבנייה"
+      ]
+    },
+    {
+      "page": 24,
+      "reused_sample": false,
+      "usd": 0.005214,
+      "elapsed_sec": 6.2,
+      "pymupdf_letters": 418,
+      "vision_letters": 582,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "24"
+      ],
+      "only_vision_words": [
+        "מספר",
+        "העמוד"
+      ],
+      "only_pymupdf_words": [],
+      "table_titles": [],
+      "headings": [
+        "מדריך השגחת כשרות בצה״ל",
+        "עלי גפן ממולאים",
+        "פירות הדר",
+        "פירות קפואים כולל פירות יער ותות שדה"
+      ]
+    },
+    {
+      "page": 25,
+      "reused_sample": false,
+      "usd": 0.005581,
+      "elapsed_sec": 7.05,
+      "pymupdf_letters": 585,
+      "vision_letters": 687,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "25"
+      ],
+      "only_vision_words": [
+        "מספר",
+        "העמוד"
+      ],
+      "only_pymupdf_words": [],
+      "table_titles": [],
+      "headings": [
+        "מדריך השגחת כשרות בצה״ל",
+        "פלפל חריף",
+        "קטניות קפואות או בקופסאות שימורים",
+        "קלחי תירס"
+      ]
+    },
+    {
+      "page": 26,
+      "reused_sample": false,
+      "usd": 0.004688,
+      "elapsed_sec": 5.09,
+      "pymupdf_letters": 409,
+      "vision_letters": 447,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "26"
+      ],
+      "only_vision_words": [
+        "מספר",
+        "העמוד"
+      ],
+      "only_pymupdf_words": [],
+      "table_titles": [],
+      "headings": [
+        "מדריך השגחת כשרות בצה״ל",
+        "שום יבש וטרי",
+        "שומר"
+      ]
+    },
+    {
+      "page": 27,
+      "reused_sample": false,
+      "usd": 0.005327,
+      "elapsed_sec": 6.35,
+      "pymupdf_letters": 560,
+      "vision_letters": 626,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "27"
+      ],
+      "only_vision_words": [
+        "מספר",
+        "העמוד",
+        "הקשיו",
+        "לבדיקה"
+      ],
+      "only_pymupdf_words": [],
+      "table_titles": [],
+      "headings": [
+        "מדריך השגחת כשרות בצה״ל",
+        "פירות יבשים"
+      ]
+    },
+    {
+      "page": 28,
+      "reused_sample": false,
+      "usd": 0.005469,
+      "elapsed_sec": 6.66,
+      "pymupdf_letters": 552,
+      "vision_letters": 649,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "28"
+      ],
+      "only_vision_words": [
+        "משך",
+        "מספר",
+        "בדקות",
+        "העמוד",
+        "השריית",
+        "הצימוקים"
+      ],
+      "only_pymupdf_words": [],
+      "table_titles": [],
+      "headings": [
+        "מדריך השגחת כשרות בצה״ל",
+        "חמוציות יבשות",
+        "משמש מיובש",
+        "צימוקים"
+      ]
+    },
+    {
+      "page": 29,
+      "reused_sample": false,
+      "usd": 0.004863,
+      "elapsed_sec": 5.76,
+      "pymupdf_letters": 392,
+      "vision_letters": 493,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "29"
+      ],
+      "only_vision_words": [
+        "מספר",
+        "העמוד"
+      ],
+      "only_pymupdf_words": [],
+      "table_titles": [],
+      "headings": [
+        "מדריך השגחת כשרות בצה״ל",
+        "קוקוס טחון",
+        "הוראות בדיקה/ברירה",
+        "תמרים יבשים",
+        "הוראות בדיקה/ברירה"
+      ]
+    },
+    {
+      "page": 30,
+      "reused_sample": false,
+      "usd": 0.007144,
+      "elapsed_sec": 10.03,
+      "pymupdf_letters": 1056,
+      "vision_letters": 1323,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "2",
+        "3",
+        "10",
+        "30",
+        "500"
+      ],
+      "only_vision_words": [
+        "של",
+        "שלב",
+        "מספר",
+        "סעיף",
+        "במצבת",
+        "העמוד",
+        "יומית",
+        "נדרשת",
+        "צריכה",
+        "ההפרדה",
+        "היחידה",
+        "יחידות",
+        "לברירה",
+        "שמעליה",
+        "המבצעות",
+        "המיועדים"
+      ],
+      "only_pymupdf_words": [
+        "ל",
+        "בצה",
+        "השגחת",
+        "מדריך"
+      ],
+      "table_titles": [],
+      "headings": [
+        "מכונת ברירה חשמלית",
+        "מטרת המכונה וכיצד פועלת",
+        "הבירור במכונה מתבצע בצורה הבאה"
+      ]
+    },
+    {
+      "page": 31,
+      "reused_sample": false,
+      "usd": 0.008755,
+      "elapsed_sec": 13.08,
+      "pymupdf_letters": 1235,
+      "vision_letters": 1561,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "31"
+      ],
+      "only_vision_words": [
+        "חדר",
+        "מספר",
+        "סעיף",
+        "בדיקת",
+        "הוראת",
+        "העברת",
+        "העמוד",
+        "התאמת",
+        "האוויר",
+        "המכונה",
+        "תקינות"
+      ],
+      "only_pymupdf_words": [
+        "האויר",
+        "המשגיח"
+      ],
+      "table_titles": [],
+      "headings": [
+        "מדריך השגחת כשרות בצה״ל",
+        "הוראות תפעול"
+      ]
+    },
+    {
+      "page": 32,
+      "reused_sample": false,
+      "usd": 0.008929,
+      "elapsed_sec": 13.42,
+      "pymupdf_letters": 1122,
+      "vision_letters": 1715,
+      "only_pymupdf_numbers": [
+        "0"
+      ],
+      "only_vision_numbers": [
+        "10",
+        "11",
+        "12",
+        "32"
+      ],
+      "only_vision_words": [
+        "10",
+        "11",
+        "12",
+        "פח",
+        "בזמן",
+        "בכלי",
+        "הנחת",
+        "מספר",
+        "סעיף",
+        "בדיקה",
+        "בדיקת",
+        "החלפת",
+        "העמוד",
+        "מהרשת",
+        "שחרור",
+        "הקיבול",
+        "וניקוי",
+        "וריקון",
+        "לפסולת",
+        "מצינור",
+        "נוכחות",
+        "ולכלוכים"
+      ],
+      "only_pymupdf_words": [
+        "0",
+        "בצה",
+        "השגחת",
+        "כשרות",
+        "מדריך"
+      ],
+      "table_titles": [],
+      "headings": [
+        "הוראות לסוף יום עבודה"
+      ]
+    },
+    {
+      "page": 33,
+      "reused_sample": true,
+      "usd": 0.0,
+      "elapsed_sec": 0,
+      "pymupdf_letters": 611,
+      "vision_letters": 888,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "10",
+        "33",
+        "50"
+      ],
+      "only_vision_words": [
+        "שני",
+        "מספר",
+        "סעיף",
+        "בדיקת",
+        "העמוד",
+        "מספור",
+        "צריכת",
+        "ראשון",
+        "בהוראה",
+        "ביחידה",
+        "ברשימת",
+        "גלילית",
+        "התפעול",
+        "והפניה",
+        "לניפוי",
+        "מכונות",
+        "היחידות"
+      ],
+      "only_pymupdf_words": [
+        "ל",
+        "בצה",
+        "השגחת",
+        "מדריך"
+      ],
+      "table_titles": [],
+      "headings": [
+        "נפה חשמלית",
+        "הוראות תפעול"
+      ]
+    },
+    {
+      "page": 34,
+      "reused_sample": false,
+      "usd": 0.007465,
+      "elapsed_sec": 10.95,
+      "pymupdf_letters": 652,
+      "vision_letters": 1101,
+      "only_pymupdf_numbers": [
+        "0"
+      ],
+      "only_vision_numbers": [
+        "10",
+        "34",
+        "50",
+        "595622158"
+      ],
+      "only_vision_words": [
+        "10",
+        "סוג",
+        "בלחץ",
+        "מספר",
+        "מפנה",
+        "סעיף",
+        "אמצעי",
+        "האיור",
+        "הוראת",
+        "המסכה",
+        "המסנן",
+        "העמוד",
+        "למנפה",
+        "מברשת",
+        "ניתוק",
+        "סרטון",
+        "שאליו",
+        "שנסתמה"
+      ],
+      "only_pymupdf_words": [
+        "0",
+        "ל",
+        "בצה",
+        "השגחת",
+        "כשרות",
+        "מדריך"
+      ],
+      "table_titles": [],
+      "headings": [
+        "הוראות ניקוי"
+      ]
+    },
+    {
+      "page": 35,
+      "reused_sample": false,
+      "usd": 0.005047,
+      "elapsed_sec": 5.82,
+      "pymupdf_letters": 396,
+      "vision_letters": 567,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "35"
+      ],
+      "only_vision_words": [
+        "מספר",
+        "העמוד",
+        "במכונה",
+        "ובורגול"
+      ],
+      "only_pymupdf_words": [],
+      "table_titles": [],
+      "headings": [
+        "מדריך השגחת כשרות בצה״ל",
+        "שולחן אור/משטח אור",
+        "הוראות תפעול"
+      ]
+    },
+    {
+      "page": 36,
+      "reused_sample": false,
+      "usd": 0.00797,
+      "elapsed_sec": 11.25,
+      "pymupdf_letters": 1171,
+      "vision_letters": 1394,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "36"
+      ],
+      "only_vision_words": [
+        "מספר",
+        "סעיף",
+        "בדיקת",
+        "העמוד",
+        "למזון",
+        "פתיחת"
+      ],
+      "only_pymupdf_words": [],
+      "table_titles": [],
+      "headings": [
+        "מדריך השגחת כשרות בצה״ל",
+        "אחסון קטניות וקמח"
+      ]
+    },
+    {
+      "page": 37,
+      "reused_sample": false,
+      "usd": 0.009275,
+      "elapsed_sec": 14.23,
+      "pymupdf_letters": 1221,
+      "vision_letters": 1619,
+      "only_pymupdf_numbers": [
+        "0",
+        "02"
+      ],
+      "only_vision_numbers": [
+        "10",
+        "11",
+        "12",
+        "20",
+        "37"
+      ],
+      "only_vision_words": [
+        "10",
+        "11",
+        "12",
+        "20",
+        "שני",
+        "גובה",
+        "ובשר",
+        "מספר",
+        "סעיף",
+        "אפיית",
+        "העמוד",
+        "טיגון",
+        "נדרשת",
+        "המחיצה",
+        "שאליהם",
+        "שביניהן",
+        "המינימלי",
+        "המשולשים"
+      ],
+      "only_pymupdf_words": [
+        "0",
+        "ל",
+        "02",
+        "בצה",
+        "השגחת",
+        "מדריך"
+      ],
+      "table_titles": [],
+      "headings": [
+        "הוראות כשרות להכנת מזון במטבח"
+      ]
+    },
+    {
+      "page": 38,
+      "reused_sample": false,
+      "usd": 0.007133,
+      "elapsed_sec": 9.94,
+      "pymupdf_letters": 928,
+      "vision_letters": 1115,
+      "only_pymupdf_numbers": [
+        "1",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "only_vision_numbers": [
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "38"
+      ],
+      "only_vision_words": [
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "מספר",
+        "סעיף",
+        "בדיקת",
+        "העמוד",
+        "בשריים",
+        "חלביים"
+      ],
+      "only_pymupdf_words": [
+        "1",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "table_titles": [],
+      "headings": [
+        "מדריך השגחת כשרות בצה״ל"
+      ]
+    },
+    {
+      "page": 39,
+      "reused_sample": false,
+      "usd": 0.005396,
+      "elapsed_sec": 6.75,
+      "pymupdf_letters": 439,
+      "vision_letters": 511,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "39"
+      ],
+      "only_vision_words": [
+        "של",
+        "מספר",
+        "סעיף",
+        "העמוד",
+        "השיעור",
+        "המינימלי"
+      ],
+      "only_pymupdf_words": [
+        "ל",
+        "בצה",
+        "השגחת",
+        "מדריך"
+      ],
+      "table_titles": [],
+      "headings": [
+        "לינת לילה בביצים, בצל ושום מקולפים"
+      ]
+    },
+    {
+      "page": 40,
+      "reused_sample": false,
+      "usd": 0.007178,
+      "elapsed_sec": 9.92,
+      "pymupdf_letters": 918,
+      "vision_letters": 1072,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "40"
+      ],
+      "only_vision_words": [
+        "הגשת",
+        "מספר",
+        "סעיף",
+        "בישול",
+        "העמוד",
+        "הקרמה",
+        "ושימוש"
+      ],
+      "only_pymupdf_words": [
+        "ל",
+        "בצה",
+        "השגחת",
+        "מדריך"
+      ],
+      "table_titles": [],
+      "headings": [
+        "שימוש בתחליפי חלב צמחיים"
+      ]
+    },
+    {
+      "page": 41,
+      "reused_sample": false,
+      "usd": 0.006297,
+      "elapsed_sec": 7.98,
+      "pymupdf_letters": 826,
+      "vision_letters": 947,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "41"
+      ],
+      "only_vision_words": [
+        "מספר",
+        "סעיף",
+        "היעדר",
+        "העמוד",
+        "אחריות",
+        "הטבחים",
+        "פעולות",
+        "היהודים",
+        "שיבוצעו"
+      ],
+      "only_pymupdf_words": [],
+      "table_titles": [],
+      "headings": [
+        "מדריך השגחת כשרות בצה״ל",
+        "בישול ישראל"
+      ]
+    },
+    {
+      "page": 42,
+      "reused_sample": false,
+      "usd": 0.008911,
+      "elapsed_sec": 13.41,
+      "pymupdf_letters": 1073,
+      "vision_letters": 1509,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "42",
+        "1200",
+        "1670"
+      ],
+      "only_vision_words": [
+        "אתה",
+        "שני",
+        "שתי",
+        "ברוך",
+        "לחלה",
+        "מספר",
+        "סעיף",
+        "בכמות",
+        "בסוגי",
+        "העמוד",
+        "מספרי",
+        "קדשנו",
+        "ראשון",
+        "שלישי",
+        "בדגשים",
+        "הסעיפים",
+        "העטיפות",
+        "וציוונו",
+        "במצוותיו"
+      ],
+      "only_pymupdf_words": [
+        "א",
+        "ב",
+        "ח",
+        "ל",
+        "ת",
+        "נו",
+        "קד",
+        "שר",
+        "בצה",
+        "וצו",
+        "רוך",
+        "שנו",
+        "השגחת",
+        "כשרות",
+        "מדריך",
+        "מצותיו"
+      ],
+      "table_titles": [],
+      "headings": [
+        "הפרשת חלה",
+        "כמות העיסה המתחייבת בהפרשה",
+        "סוגי בצקים",
+        "דגשים לביצוע ההפרשה",
+        "ברכת הפרשת חלה"
+      ]
+    },
+    {
+      "page": 43,
+      "reused_sample": true,
+      "usd": 0.0,
+      "elapsed_sec": 0,
+      "pymupdf_letters": 1163,
+      "vision_letters": 1201,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "43"
+      ],
+      "only_vision_words": [
+        "מספר",
+        "העמוד"
+      ],
+      "only_pymupdf_words": [],
+      "table_titles": [
+        "טבלת הפרשת חלה לפי סוגי מאפה"
+      ],
+      "headings": [
+        "מדריך השגחת כשרות בצה״ל",
+        "טבלת הפרשת חלה לפי סוגי מאפה"
+      ]
+    },
+    {
+      "page": 44,
+      "reused_sample": false,
+      "usd": 0.010034,
+      "elapsed_sec": 15.27,
+      "pymupdf_letters": 1513,
+      "vision_letters": 1955,
+      "only_pymupdf_numbers": [
+        "0"
+      ],
+      "only_vision_numbers": [
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "44"
+      ],
+      "only_vision_words": [
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "הגשת",
+        "מספר",
+        "סעיף",
+        "אחסון",
+        "בדיקת",
+        "בסעיף",
+        "בעמדת",
+        "העמוד",
+        "הפרדת",
+        "יחידה",
+        "מוזכר",
+        "ניקוי",
+        "פעמיים",
+        "מינימלי"
+      ],
+      "only_pymupdf_words": [
+        "0",
+        "ל",
+        "בצה",
+        "השגחת",
+        "מדריך"
+      ],
+      "table_titles": [],
+      "headings": [
+        "נהלי כשרות למטבח ולחדר אוכל"
+      ]
+    },
+    {
+      "page": 45,
+      "reused_sample": false,
+      "usd": 0.007674,
+      "elapsed_sec": 10.24,
+      "pymupdf_letters": 1025,
+      "vision_letters": 1088,
+      "only_pymupdf_numbers": [
+        "0"
+      ],
+      "only_vision_numbers": [
+        "10",
+        "45"
+      ],
+      "only_vision_words": [
+        "10",
+        "אשר",
+        "אתה",
+        "לפי",
+        "סוג",
+        "ברוך",
+        "הסרת",
+        "מבצע",
+        "סעיף",
+        "אחסון",
+        "הברכה",
+        "העמוד",
+        "קדשנו",
+        "ושילוט",
+        "מדבקות",
+        "וחציצות",
+        "וציוונו",
+        "במצוותיו"
+      ],
+      "only_pymupdf_words": [
+        "0",
+        "א",
+        "ב",
+        "ה",
+        "כ",
+        "ת",
+        "לי",
+        "נו",
+        "קד",
+        "שר",
+        "בצה",
+        "וצו",
+        "לים",
+        "רוך",
+        "שנו",
+        "השגחת",
+        "כשרות",
+        "מדריך",
+        "מצותיו"
+      ],
+      "table_titles": [],
+      "headings": [
+        "טבילת כלים",
+        "ברכת טבילת כלים"
+      ]
+    },
+    {
+      "page": 46,
+      "reused_sample": false,
+      "usd": 0.008937,
+      "elapsed_sec": 13.32,
+      "pymupdf_letters": 1148,
+      "vision_letters": 1333,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "46"
+      ],
+      "only_vision_words": [
+        "מחבר",
+        "מספר",
+        "מראה",
+        "סעיף",
+        "אמצעי",
+        "העמוד",
+        "סימון",
+        "צבעים",
+        "שימוש"
+      ],
+      "only_pymupdf_words": [
+        "ל",
+        "בצה",
+        "השגחת",
+        "כשרות",
+        "מדריך"
+      ],
+      "table_titles": [],
+      "headings": [
+        "אפיון וסימון כלי מטבח וכלי חדר אוכל"
+      ]
+    },
+    {
+      "page": 47,
+      "reused_sample": false,
+      "usd": 0.005574,
+      "elapsed_sec": 6.75,
+      "pymupdf_letters": 588,
+      "vision_letters": 638,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "47"
+      ],
+      "only_vision_words": [
+        "מספר",
+        "העמוד"
+      ],
+      "only_pymupdf_words": [
+        "ל",
+        "בצה",
+        "השגחת",
+        "כשרות",
+        "מדריך"
+      ],
+      "table_titles": [],
+      "headings": [
+        "כלי מטבח"
+      ]
+    },
+    {
+      "page": 48,
+      "reused_sample": false,
+      "usd": 0.006855,
+      "elapsed_sec": 9.7,
+      "pymupdf_letters": 723,
+      "vision_letters": 1000,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "48"
+      ],
+      "only_vision_words": [
+        "שני",
+        "מספר",
+        "סעיף",
+        "העמוד",
+        "הפניה",
+        "חמישי",
+        "לאיור",
+        "ראשון",
+        "רביעי",
+        "שלישי",
+        "בהנחיות"
+      ],
+      "only_pymupdf_words": [
+        "ל",
+        "בצה",
+        "השגחת",
+        "מדריך"
+      ],
+      "table_titles": [],
+      "headings": [
+        "ארון מטבח",
+        "הוראות אפיון",
+        "הנחיות לשבת ויו״ט",
+        "ארון חימום",
+        "הוראות אפיון",
+        "הנחיות לשבת ויו״ט"
+      ]
+    },
+    {
+      "page": 49,
+      "reused_sample": false,
+      "usd": 0.005812,
+      "elapsed_sec": 7.58,
+      "pymupdf_letters": 495,
+      "vision_letters": 680,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "49"
+      ],
+      "only_vision_words": [
+        "שני",
+        "מספר",
+        "סעיף",
+        "תנאי",
+        "בארון",
+        "העמוד",
+        "ראשון",
+        "שלישי",
+        "התנאים",
+        "סעיפים",
+        "המפרטים"
+      ],
+      "only_pymupdf_words": [],
+      "table_titles": [],
+      "headings": [
+        "מדריך השגחת כשרות בצה״ל",
+        "ארון חימום שלא מאושר לשימוש בשבת כשהוא דולק, ניתן להשתמש בו לצורך שמירת חום המזון בלבד, ורק בתנאים הבאים:"
+      ]
+    },
+    {
+      "page": 50,
+      "reused_sample": false,
+      "usd": 0.005189,
+      "elapsed_sec": 6.05,
+      "pymupdf_letters": 420,
+      "vision_letters": 508,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "50"
+      ],
+      "only_vision_words": [
+        "מספר",
+        "העמוד"
+      ],
+      "only_pymupdf_words": [],
+      "table_titles": [],
+      "headings": [
+        "מדריך השגחת כשרות בצה״ל",
+        "ארון שף לשבת",
+        "גיגית פלסטיק",
+        "גלגלת לחיתוך פיצה"
+      ]
+    },
+    {
+      "page": 51,
+      "reused_sample": false,
+      "usd": 0.005522,
+      "elapsed_sec": 6.97,
+      "pymupdf_letters": 449,
+      "vision_letters": 586,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "51"
+      ],
+      "only_vision_words": [
+        "מספר",
+        "העמוד",
+        "לסימון",
+        "גסטרונום"
+      ],
+      "only_pymupdf_words": [
+        "ל",
+        "בצה",
+        "השגחת",
+        "כשרות",
+        "מדריך"
+      ],
+      "table_titles": [],
+      "headings": [
+        "גסטרונומים (כל הגדלים)",
+        "גרזן קצבים",
+        "גרילר גז"
+      ]
+    },
+    {
+      "page": 52,
+      "reused_sample": false,
+      "usd": 0.004841,
+      "elapsed_sec": 6.66,
+      "pymupdf_letters": 299,
+      "vision_letters": 399,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "52"
+      ],
+      "only_vision_words": [
+        "מספר",
+        "העמוד"
+      ],
+      "only_pymupdf_words": [
+        "ל",
+        "בצה",
+        "השגחת",
+        "כשרות",
+        "מדריך"
+      ],
+      "table_titles": [],
+      "headings": [
+        "דגריזר - מתקן לשטיפת תבניות",
+        "חללית - מכשיר ידני לחיתוך ירקות",
+        "טאבון"
+      ]
+    },
+    {
+      "page": 53,
+      "reused_sample": false,
+      "usd": 0.004838,
+      "elapsed_sec": 5.49,
+      "pymupdf_letters": 360,
+      "vision_letters": 450,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "53"
+      ],
+      "only_vision_words": [
+        "מספר",
+        "העמוד"
+      ],
+      "only_pymupdf_words": [],
+      "table_titles": [],
+      "headings": [
+        "מדריך השגחת כשרות בצה״ל",
+        "טוסטר אובן",
+        "טרמופוט וחופית",
+        "כיריים אינדוקציה"
+      ]
+    },
+    {
+      "page": 54,
+      "reused_sample": false,
+      "usd": 0.008402,
+      "elapsed_sec": 12.9,
+      "pymupdf_letters": 961,
+      "vision_letters": 1297,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "54"
+      ],
+      "only_vision_words": [
+        "מספר",
+        "סעיף",
+        "העמוד",
+        "בהנחיות"
+      ],
+      "only_pymupdf_words": [
+        "ל",
+        "בצה",
+        "השגחת",
+        "מדריך"
+      ],
+      "table_titles": [],
+      "headings": [
+        "כיריים גז",
+        "הוראות אפיון",
+        "הנחיות לשבת",
+        "הנחיות ליו״ט"
+      ]
+    },
+    {
+      "page": 55,
+      "reused_sample": false,
+      "usd": 0.004989,
+      "elapsed_sec": 6.03,
+      "pymupdf_letters": 383,
+      "vision_letters": 455,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "55"
+      ],
+      "only_vision_words": [
+        "מספר",
+        "העמוד"
+      ],
+      "only_pymupdf_words": [
+        "ל",
+        "בצה",
+        "השגחת",
+        "כשרות",
+        "מדריך"
+      ],
+      "table_titles": [],
+      "headings": [
+        "כיריים חשמליות",
+        "כף טיגון עכביש",
+        "כף משוט נירוסטה"
+      ]
+    },
+    {
+      "page": 56,
+      "reused_sample": false,
+      "usd": 0.005103,
+      "elapsed_sec": 6.01,
+      "pymupdf_letters": 399,
+      "vision_letters": 443,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "56"
+      ],
+      "only_vision_words": [
+        "מספר",
+        "העמוד"
+      ],
+      "only_pymupdf_words": [
+        "ל",
+        "בצה",
+        "השגחת",
+        "כשרות",
+        "מדריך"
+      ],
+      "table_titles": [],
+      "headings": [
+        "כף פלטה",
+        "כפפות קצבים",
+        "כפפות חום"
+      ]
+    },
+    {
+      "page": 57,
+      "reused_sample": false,
+      "usd": 0.005088,
+      "elapsed_sec": 6.34,
+      "pymupdf_letters": 361,
+      "vision_letters": 447,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "57"
+      ],
+      "only_vision_words": [
+        "מספר",
+        "העמוד"
+      ],
+      "only_pymupdf_words": [
+        "ל",
+        "בצה",
+        "השגחת",
+        "כשרות",
+        "מדריך"
+      ],
+      "table_titles": [],
+      "headings": [
+        "לוח עיסית (קרש חיתוך)",
+        "מברשת מריחה",
+        "מגנט סכינים מחובר לקיר"
+      ]
+    },
+    {
+      "page": 58,
+      "reused_sample": false,
+      "usd": 0.005027,
+      "elapsed_sec": 5.73,
+      "pymupdf_letters": 359,
+      "vision_letters": 441,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "58"
+      ],
+      "only_vision_words": [
+        "מספר",
+        "העמוד"
+      ],
+      "only_pymupdf_words": [
+        "ל",
+        "בצה",
+        "השגחת",
+        "כשרות",
+        "מדריך"
+      ],
+      "table_titles": [],
+      "headings": [
+        "מגרדת - פומפיה",
+        "מד חום למזון דיגיטלי",
+        "מד חום למזון לייזר"
+      ]
+    },
+    {
+      "page": 59,
+      "reused_sample": false,
+      "usd": 0.005123,
+      "elapsed_sec": 5.93,
+      "pymupdf_letters": 408,
+      "vision_letters": 503,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "59"
+      ],
+      "only_vision_words": [
+        "מספר",
+        "במזלג",
+        "העמוד",
+        "השיניים"
+      ],
+      "only_pymupdf_words": [
+        "ל",
+        "בצה",
+        "השגחת",
+        "כשרות",
+        "מדריך"
+      ],
+      "table_titles": [],
+      "headings": [
+        "מדפי אחסון ממתכת",
+        "מועך תפוחי אדמה",
+        "מזלג שתי שיניים"
+      ]
+    },
+    {
+      "page": 60,
+      "reused_sample": true,
+      "usd": 0.0,
+      "elapsed_sec": 0,
+      "pymupdf_letters": 399,
+      "vision_letters": 469,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "60"
+      ],
+      "only_vision_words": [
+        "מספר",
+        "העמוד"
+      ],
+      "only_pymupdf_words": [
+        "ל",
+        "בצה",
+        "השגחת",
+        "כשרות",
+        "מדריך"
+      ],
+      "table_titles": [],
+      "headings": [
+        "מחבת",
+        "מחבת חשמלי טפלון",
+        "מחבת טיגון חשמלי מתהפך"
+      ]
+    },
+    {
+      "page": 61,
+      "reused_sample": false,
+      "usd": 0.004642,
+      "elapsed_sec": 5.11,
+      "pymupdf_letters": 330,
+      "vision_letters": 378,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "61"
+      ],
+      "only_vision_words": [
+        "מספר",
+        "העמוד"
+      ],
+      "only_pymupdf_words": [
+        "ל",
+        "בצה",
+        "השגחת",
+        "כשרות",
+        "מדריך"
+      ],
+      "table_titles": [],
+      "headings": [
+        "מחבת פרימה",
+        "מטגנת רציפה",
+        "מיקרוגל"
+      ]
+    },
+    {
+      "page": 62,
+      "reused_sample": false,
+      "usd": 0.005435,
+      "elapsed_sec": 6.67,
+      "pymupdf_letters": 512,
+      "vision_letters": 568,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "62"
+      ],
+      "only_vision_words": [
+        "מספר",
+        "העמוד"
+      ],
+      "only_pymupdf_words": [
+        "ל",
+        "בצה",
+        "השגחת",
+        "כשרות",
+        "מדריך"
+      ],
+      "table_titles": [],
+      "headings": [
+        "מכונה להדחת כלים חד תאית",
+        "מכונה להדחת כלים רב תאית",
+        "מכונה לחיתוך ירקות (דיטו)"
+      ]
+    },
+    {
+      "page": 63,
+      "reused_sample": false,
+      "usd": 0.005124,
+      "elapsed_sec": 6.65,
+      "pymupdf_letters": 352,
+      "vision_letters": 513,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "63"
+      ],
+      "only_vision_words": [
+        "מספר",
+        "העמוד"
+      ],
+      "only_pymupdf_words": [],
+      "table_titles": [],
+      "headings": [
+        "מדריך השגחת כשרות בצה״ל",
+        "מכונה לחיתוך ירקות (הלדה)",
+        "מכונה לפריסת בשר/גבינה צהובה",
+        "מכונה לשטיפת ירקות ופירות (ג׳קוזי)"
+      ]
+    },
+    {
+      "page": 64,
+      "reused_sample": false,
+      "usd": 0.005233,
+      "elapsed_sec": 6.5,
+      "pymupdf_letters": 454,
+      "vision_letters": 546,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "64"
+      ],
+      "only_vision_words": [
+        "מספר",
+        "העמוד",
+        "למכונת"
+      ],
+      "only_pymupdf_words": [
+        "ל",
+        "בצה",
+        "השגחת",
+        "כשרות",
+        "מדריך"
+      ],
+      "table_titles": [],
+      "headings": [
+        "מכונת פוליש לסכו״ם",
+        "מכונת קילוף ירקות",
+        "מכונת קרח"
+      ]
+    },
+    {
+      "page": 65,
+      "reused_sample": false,
+      "usd": 0.005637,
+      "elapsed_sec": 6.81,
+      "pymupdf_letters": 560,
+      "vision_letters": 664,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "65"
+      ],
+      "only_vision_words": [
+        "מספר",
+        "העמוד"
+      ],
+      "only_pymupdf_words": [],
+      "table_titles": [],
+      "headings": [
+        "מדריך השגחת כשרות בצה״ל",
+        "מכונת רידוד בצק",
+        "מכונת ריסוק הוברט/סטפן",
+        "מכסה גסטרונום"
+      ]
+    },
+    {
+      "page": 66,
+      "reused_sample": false,
+      "usd": 0.00503,
+      "elapsed_sec": 5.85,
+      "pymupdf_letters": 455,
+      "vision_letters": 519,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "66"
+      ],
+      "only_vision_words": [
+        "מספר",
+        "העמוד"
+      ],
+      "only_pymupdf_words": [
+        "ל",
+        "בצה",
+        "השגחת",
+        "כשרות",
+        "מדריך"
+      ],
+      "table_titles": [],
+      "headings": [
+        "מסננת",
+        "מערבל בצק",
+        "מערבל נייד לסירים גדולים"
+      ]
+    },
+    {
+      "page": 67,
+      "reused_sample": false,
+      "usd": 0.006216,
+      "elapsed_sec": 8.03,
+      "pymupdf_letters": 692,
+      "vision_letters": 830,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "67"
+      ],
+      "only_vision_words": [
+        "שני",
+        "מספר",
+        "סעיף",
+        "העמוד",
+        "ראשון",
+        "בבדיקת"
+      ],
+      "only_pymupdf_words": [
+        "ל",
+        "בצה",
+        "השגחת",
+        "כשרות",
+        "מדריך"
+      ],
+      "table_titles": [],
+      "headings": [
+        "מערוך",
+        "הוראות אפיון",
+        "הנחיות לשבת ויו״ט",
+        "מקפיא תעשייתי",
+        "הוראות אפיון",
+        "הנחיות לשבת ויו״ט"
+      ]
+    },
+    {
+      "page": 68,
+      "reused_sample": false,
+      "usd": 0.006598,
+      "elapsed_sec": 8.83,
+      "pymupdf_letters": 759,
+      "vision_letters": 932,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "68"
+      ],
+      "only_vision_words": [
+        "מספר",
+        "בדיקת",
+        "העמוד",
+        "השפעת"
+      ],
+      "only_pymupdf_words": [
+        "ל",
+        "בצה",
+        "השגחת",
+        "כשרות",
+        "מדריך",
+        "וסגריתה"
+      ],
+      "table_titles": [],
+      "headings": [
+        "מקרר תעשייתי",
+        "הוראות אפיון",
+        "הנחיות לשבת ויו״ט",
+        "מקרר ביתי",
+        "הוראות אפיון",
+        "הנחיות לשבת ויו״ט"
+      ]
+    },
+    {
+      "page": 69,
+      "reused_sample": false,
+      "usd": 0.005392,
+      "elapsed_sec": 6.61,
+      "pymupdf_letters": 360,
+      "vision_letters": 542,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "69"
+      ],
+      "only_vision_words": [
+        "מספר",
+        "העמוד"
+      ],
+      "only_pymupdf_words": [],
+      "table_titles": [],
+      "headings": [
+        "מדריך השגחת כשרות בצה״ל",
+        "מקרר משב (בלאסט צ׳ילר)",
+        "הוראות אפיון",
+        "הנחיות לשבת ויו״ט",
+        "משחיז סכינים",
+        "הוראות אפיון",
+        "הנחיות לשבת ויו״ט",
+        "משטח טיגון (פלנצ׳ה)",
+        "הוראות אפיון",
+        "הנחיות לשבת ויו״ט"
+      ]
+    },
+    {
+      "page": 70,
+      "reused_sample": false,
+      "usd": 0.005161,
+      "elapsed_sec": 6.18,
+      "pymupdf_letters": 402,
+      "vision_letters": 490,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "70"
+      ],
+      "only_vision_words": [
+        "מספר",
+        "העמוד"
+      ],
+      "only_pymupdf_words": [
+        "ל",
+        "בצה",
+        "השגחת",
+        "כשרות",
+        "מדריך"
+      ],
+      "table_titles": [],
+      "headings": [
+        "סיר בישול",
+        "סיר בישול חשמלי",
+        "סיר בישול עם מחולל קיטור עצמאי"
+      ]
+    },
+    {
+      "page": 71,
+      "reused_sample": false,
+      "usd": 0.008214,
+      "elapsed_sec": 12.48,
+      "pymupdf_letters": 874,
+      "vision_letters": 1107,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "71"
+      ],
+      "only_vision_words": [
+        "מספר",
+        "סעיף",
+        "העמוד",
+        "בהנחיות"
+      ],
+      "only_pymupdf_words": [
+        "ל",
+        "בצה",
+        "השגחת",
+        "כשרות",
+        "מדריך"
+      ],
+      "table_titles": [],
+      "headings": [
+        "סיר בישול קיטור במערכת כללית",
+        "הוראות אפיון",
+        "הנחיות לשבת",
+        "הנחיות ליו״ט"
+      ]
+    },
+    {
+      "page": 72,
+      "reused_sample": false,
+      "usd": 0.005265,
+      "elapsed_sec": 6.37,
+      "pymupdf_letters": 452,
+      "vision_letters": 471,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "72"
+      ],
+      "only_vision_words": [
+        "מספר",
+        "העמוד"
+      ],
+      "only_pymupdf_words": [
+        "ל",
+        "בצה",
+        "השגחת",
+        "מדריך"
+      ],
+      "table_titles": [],
+      "headings": [
+        "סיר מסננת",
+        "סכיני עבודה",
+        "סקוטש"
+      ]
+    },
+    {
+      "page": 73,
+      "reused_sample": false,
+      "usd": 0.004912,
+      "elapsed_sec": 5.71,
+      "pymupdf_letters": 381,
+      "vision_letters": 447,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "73"
+      ],
+      "only_vision_words": [
+        "מספר",
+        "העמוד"
+      ],
+      "only_pymupdf_words": [
+        "ל",
+        "בצה",
+        "השגחת",
+        "כשרות",
+        "מדריך"
+      ],
+      "table_titles": [],
+      "headings": [
+        "עגלות לשימוש מטבח",
+        "פותחן מכני קבוע",
+        "פח אחסון"
+      ]
+    },
+    {
+      "page": 74,
+      "reused_sample": false,
+      "usd": 0.005615,
+      "elapsed_sec": 7.02,
+      "pymupdf_letters": 601,
+      "vision_letters": 657,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "74"
+      ],
+      "only_vision_words": [
+        "מספר",
+        "העמוד"
+      ],
+      "only_pymupdf_words": [
+        "ל",
+        "בצה",
+        "השגחת",
+        "כשרות",
+        "מדריך"
+      ],
+      "table_titles": [],
+      "headings": [
+        "צידנית",
+        "צ׳יפסר",
+        "צנטרים משוננים לקישוט"
+      ]
+    },
+    {
+      "page": 75,
+      "reused_sample": false,
+      "usd": 0.004996,
+      "elapsed_sec": 5.76,
+      "pymupdf_letters": 421,
+      "vision_letters": 443,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "75"
+      ],
+      "only_vision_words": [
+        "מספר",
+        "העמוד"
+      ],
+      "only_pymupdf_words": [
+        "ל",
+        "בצה",
+        "השגחת",
+        "כשרות",
+        "מדריך"
+      ],
+      "table_titles": [],
+      "headings": [
+        "קולפן",
+        "קלחת",
+        "רמבו"
+      ]
+    },
+    {
+      "page": 76,
+      "reused_sample": false,
+      "usd": 0.004961,
+      "elapsed_sec": 5.41,
+      "pymupdf_letters": 375,
+      "vision_letters": 439,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "76"
+      ],
+      "only_vision_words": [
+        "מספר",
+        "העמוד"
+      ],
+      "only_pymupdf_words": [
+        "ל",
+        "בצה",
+        "השגחת",
+        "כשרות",
+        "מדריך"
+      ],
+      "table_titles": [],
+      "headings": [
+        "רשתות לתנור",
+        "שולחנות מטבח מנירוסטה",
+        "שפכטל"
+      ]
+    },
+    {
+      "page": 77,
+      "reused_sample": false,
+      "usd": 0.005173,
+      "elapsed_sec": 6.0,
+      "pymupdf_letters": 375,
+      "vision_letters": 545,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "77"
+      ],
+      "only_vision_words": [
+        "מספר",
+        "בשרית",
+        "העמוד",
+        "חלבית",
+        "בתבנית",
+        "החורים"
+      ],
+      "only_pymupdf_words": [],
+      "table_titles": [],
+      "headings": [
+        "מדריך השגחת כשרות בצה״ל",
+        "שקית זילוף",
+        "הוראות אפיון",
+        "הנחיות לשבת ויו״ט",
+        "תבנית",
+        "הוראות אפיון",
+        "הנחיות לשבת ויו״ט"
+      ]
+    },
+    {
+      "page": 78,
+      "reused_sample": false,
+      "usd": 0.005711,
+      "elapsed_sec": 7.39,
+      "pymupdf_letters": 630,
+      "vision_letters": 698,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "78"
+      ],
+      "only_vision_words": [
+        "מספר",
+        "העמוד",
+        "התאים",
+        "החשמלי"
+      ],
+      "only_pymupdf_words": [
+        "ל",
+        "בצה",
+        "השגחת",
+        "כשרות",
+        "מדריך"
+      ],
+      "table_titles": [],
+      "headings": [
+        "תנור וכיריים ביתי",
+        "תנור קומביסטימר",
+        "תנור שלושה תאים חשמלי"
+      ]
+    },
+    {
+      "page": 79,
+      "reused_sample": false,
+      "usd": 0.005462,
+      "elapsed_sec": 7.69,
+      "pymupdf_letters": 485,
+      "vision_letters": 612,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "79"
+      ],
+      "only_vision_words": [
+        "בבר",
+        "ללא",
+        "מספר",
+        "העמוד",
+        "הפעלת",
+        "ניתוק",
+        "וכיסוי"
+      ],
+      "only_pymupdf_words": [
+        "ל",
+        "בצה",
+        "השגחת",
+        "כשרות",
+        "מדריך"
+      ],
+      "table_titles": [],
+      "headings": [
+        "כלי חדר אוכל"
+      ]
+    },
+    {
+      "page": 80,
+      "reused_sample": false,
+      "usd": 0.004413,
+      "elapsed_sec": 4.78,
+      "pymupdf_letters": 303,
+      "vision_letters": 339,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "80"
+      ],
+      "only_vision_words": [
+        "מספר",
+        "העמוד"
+      ],
+      "only_pymupdf_words": [
+        "ל",
+        "בצה",
+        "השגחת",
+        "כשרות",
+        "מדריך"
+      ],
+      "table_titles": [],
+      "headings": [
+        "טוסטר לחיצה",
+        "טרמוס - כד הגשה"
+      ]
+    },
+    {
+      "page": 81,
+      "reused_sample": false,
+      "usd": 0.007702,
+      "elapsed_sec": 11.29,
+      "pymupdf_letters": 991,
+      "vision_letters": 1382,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "81"
+      ],
+      "only_vision_words": [
+        "שבת",
+        "שני",
+        "מספר",
+        "תנאי",
+        "העמוד",
+        "ראשון",
+        "שלישי",
+        "להעברת",
+        "לשימוש"
+      ],
+      "only_pymupdf_words": [
+        "ל",
+        "בצה",
+        "השגחת",
+        "מדריך"
+      ],
+      "table_titles": [],
+      "headings": [
+        "יחידת חלוקה מחוממת (פגודה)",
+        "הוראות אפיון",
+        "הנחיות לשבת ויו״ט",
+        "השימוש בשבת ייעשה רק בתנאים המצטברים הבאים:",
+        "אופן השימוש בפגודת החימום:",
+        "העברת מזון במהלך השבת מארון חימום או ממקור חימום אחר לפגודת החימום, תיעשה בהתאם לתנאים הבאים:"
+      ]
+    },
+    {
+      "page": 82,
+      "reused_sample": false,
+      "usd": 0.005478,
+      "elapsed_sec": 6.57,
+      "pymupdf_letters": 466,
+      "vision_letters": 524,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "82"
+      ],
+      "only_vision_words": [
+        "מספר",
+        "העמוד"
+      ],
+      "only_pymupdf_words": [
+        "ל",
+        "בצה",
+        "השגחת",
+        "כשרות",
+        "מדריך"
+      ],
+      "table_titles": [],
+      "headings": [
+        "כוסות חרס או זכוכית",
+        "כוסות יין",
+        "כף חלוקה"
+      ]
+    },
+    {
+      "page": 83,
+      "reused_sample": false,
+      "usd": 0.005549,
+      "elapsed_sec": 7.03,
+      "pymupdf_letters": 500,
+      "vision_letters": 572,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "83"
+      ],
+      "only_vision_words": [
+        "מספר",
+        "העמוד"
+      ],
+      "only_pymupdf_words": [
+        "ל",
+        "בצה",
+        "השגחת",
+        "כשרות",
+        "מדריך"
+      ],
+      "table_titles": [],
+      "headings": [
+        "כף מסננת",
+        "מגב שולחני",
+        "מגש פלסטיק לסועד בחדר אוכל"
+      ]
+    },
+    {
+      "page": 84,
+      "reused_sample": false,
+      "usd": 0.006741,
+      "elapsed_sec": 9.61,
+      "pymupdf_letters": 600,
+      "vision_letters": 717,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "84"
+      ],
+      "only_vision_words": [
+        "מספר",
+        "הנחיה",
+        "העמוד"
+      ],
+      "only_pymupdf_words": [
+        "ל",
+        "בצה",
+        "השגחת",
+        "כשרות",
+        "מדריך"
+      ],
+      "table_titles": [],
+      "headings": [
+        "מגש עץ (בוצ׳ר)",
+        "מיחם חשמלי",
+        "מיחם למרק"
+      ]
+    },
+    {
+      "page": 85,
+      "reused_sample": false,
+      "usd": 0.005179,
+      "elapsed_sec": 6.58,
+      "pymupdf_letters": 384,
+      "vision_letters": 500,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "85"
+      ],
+      "only_vision_words": [
+        "מספר",
+        "העמוד"
+      ],
+      "only_pymupdf_words": [],
+      "table_titles": [],
+      "headings": [
+        "מדריך השגחת כשרות בצה״ל",
+        "מיכל גסטרונום פלסטיק",
+        "מיכל פלסטיק לרוטב",
+        "מכונה להכנת פופקורן"
+      ]
+    },
+    {
+      "page": 86,
+      "reused_sample": false,
+      "usd": 0.00487,
+      "elapsed_sec": 5.82,
+      "pymupdf_letters": 318,
+      "vision_letters": 396,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "86"
+      ],
+      "only_vision_words": [
+        "מספר",
+        "העמוד"
+      ],
+      "only_pymupdf_words": [],
+      "table_titles": [],
+      "headings": [
+        "מדריך השגחת כשרות בצה״ל",
+        "מכונה להכנת פנקייק/וופל בלגי",
+        "מכונה להכנת שערות סבתא",
+        "מכונת אספרסו ללא הקצפה"
+      ]
+    },
+    {
+      "page": 87,
+      "reused_sample": false,
+      "usd": 0.004553,
+      "elapsed_sec": 5.32,
+      "pymupdf_letters": 301,
+      "vision_letters": 336,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "87"
+      ],
+      "only_vision_words": [
+        "מספר",
+        "העמוד"
+      ],
+      "only_pymupdf_words": [
+        "ל",
+        "בצה",
+        "השגחת",
+        "כשרות",
+        "מדריך"
+      ],
+      "table_titles": [],
+      "headings": [
+        "מכונת ברד",
+        "מכונת קפה עם הקצפה",
+        "מכשיר להכנת שייקים"
+      ]
+    },
+    {
+      "page": 88,
+      "reused_sample": false,
+      "usd": 0.004847,
+      "elapsed_sec": 5.32,
+      "pymupdf_letters": 393,
+      "vision_letters": 419,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "88"
+      ],
+      "only_vision_words": [
+        "מספר",
+        "העמוד"
+      ],
+      "only_pymupdf_words": [
+        "ל",
+        "בצה",
+        "השגחת",
+        "כשרות",
+        "מדריך"
+      ],
+      "table_titles": [],
+      "headings": [
+        "מלחיות/משמנות",
+        "מלקחיים",
+        "מסחטת תפוזים"
+      ]
+    },
+    {
+      "page": 89,
+      "reused_sample": false,
+      "usd": 0.005438,
+      "elapsed_sec": 7.02,
+      "pymupdf_letters": 471,
+      "vision_letters": 638,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "89"
+      ],
+      "only_vision_words": [
+        "מספר",
+        "העמוד",
+        "בכותרת",
+        "הפרוסות"
+      ],
+      "only_pymupdf_words": [
+        "ל",
+        "בצה",
+        "השגחת",
+        "כשרות",
+        "מדריך"
+      ],
+      "table_titles": [],
+      "headings": [
+        "מצנם מסוע",
+        "הוראות אפיון",
+        "הנחיות לשבת ויו״ט",
+        "מצנם שתי פרוסות",
+        "הוראות אפיון",
+        "הנחיות לשבת ויו״ט",
+        "מצקת חלוקה",
+        "הוראות אפיון",
+        "הנחיות לשבת ויו״ט"
+      ]
+    },
+    {
+      "page": 90,
+      "reused_sample": false,
+      "usd": 0.007594,
+      "elapsed_sec": 11.03,
+      "pymupdf_letters": 943,
+      "vision_letters": 1241,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "90"
+      ],
+      "only_vision_words": [
+        "מספר",
+        "סעיף",
+        "העמוד",
+        "בהנחיות"
+      ],
+      "only_pymupdf_words": [
+        "ל",
+        "בצה",
+        "השגחת",
+        "כשרות",
+        "מדריך"
+      ],
+      "table_titles": [],
+      "headings": [
+        "מרקייה נירוסטה",
+        "הוראות אפיון",
+        "הנחיות לשבת ויו״ט",
+        "משטח חימום",
+        "הוראות אפיון",
+        "הנחיות לשבת ויו״ט"
+      ]
+    },
+    {
+      "page": 91,
+      "reused_sample": false,
+      "usd": 0.005023,
+      "elapsed_sec": 5.78,
+      "pymupdf_letters": 369,
+      "vision_letters": 492,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "91"
+      ],
+      "only_vision_words": [
+        "מספר",
+        "העמוד"
+      ],
+      "only_pymupdf_words": [
+        "ל",
+        "בצה",
+        "השגחת",
+        "כשרות",
+        "מדריך"
+      ],
+      "table_titles": [],
+      "headings": [
+        "משטח חימום עם נורות",
+        "מתקן הפרדה לעגלת חימום",
+        "מתקן הפרדה ייעודי לשבת למשטח חימום"
+      ]
+    },
+    {
+      "page": 92,
+      "reused_sample": false,
+      "usd": 0.00486,
+      "elapsed_sec": 5.67,
+      "pymupdf_letters": 321,
+      "vision_letters": 428,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "92"
+      ],
+      "only_vision_words": [
+        "מספר",
+        "העמוד"
+      ],
+      "only_pymupdf_words": [
+        "ל",
+        "בצה",
+        "השגחת",
+        "כשרות",
+        "מדריך"
+      ],
+      "table_titles": [],
+      "headings": [
+        "מתקן הפרדה חלבי למשטח חימום",
+        "מתקן לדגני בוקר",
+        "מתקן פלסטיק לשתייה קרה"
+      ]
+    },
+    {
+      "page": 93,
+      "reused_sample": false,
+      "usd": 0.005649,
+      "elapsed_sec": 7.09,
+      "pymupdf_letters": 533,
+      "vision_letters": 615,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "93"
+      ],
+      "only_vision_words": [
+        "מספר",
+        "העמוד"
+      ],
+      "only_pymupdf_words": [
+        "ל",
+        "בצה",
+        "השגחת",
+        "כשרות",
+        "מדריך"
+      ],
+      "table_titles": [],
+      "headings": [
+        "מתקן להכנת שווארמה",
+        "מתקן שתיה מים/סודה",
+        "מתקן שתיה מיץ"
+      ]
+    },
+    {
+      "page": 94,
+      "reused_sample": false,
+      "usd": 0.005758,
+      "elapsed_sec": 7.78,
+      "pymupdf_letters": 356,
+      "vision_letters": 468,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "94"
+      ],
+      "only_vision_words": [
+        "מספר",
+        "העמוד"
+      ],
+      "only_pymupdf_words": [
+        "ל",
+        "בצה",
+        "השגחת",
+        "כשרות",
+        "מדריך"
+      ],
+      "table_titles": [],
+      "headings": [
+        "סכו״ם",
+        "סלסלאות ללחם או לפירות",
+        "עגלה למיכלי תרמוקן",
+        "עגלה לצלחות וסכו״ם"
+      ]
+    },
+    {
+      "page": 95,
+      "reused_sample": false,
+      "usd": 0.007858,
+      "elapsed_sec": 11.05,
+      "pymupdf_letters": 1156,
+      "vision_letters": 1345,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "95"
+      ],
+      "only_vision_words": [
+        "מספר",
+        "העברה",
+        "העמוד",
+        "שימוש",
+        "תנאים",
+        "להעברת",
+        "לשימוש",
+        "מצטברים"
+      ],
+      "only_pymupdf_words": [
+        "ל",
+        "בצה",
+        "השגחת",
+        "כשרות",
+        "מדריך",
+        "ההעברה"
+      ],
+      "table_titles": [],
+      "headings": [
+        "עגלת חימום",
+        "הוראות אפיון",
+        "הנחיות לשבת",
+        "הנחיות ליו״ט"
+      ]
+    },
+    {
+      "page": 96,
+      "reused_sample": false,
+      "usd": 0.005395,
+      "elapsed_sec": 6.99,
+      "pymupdf_letters": 481,
+      "vision_letters": 568,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "96"
+      ],
+      "only_vision_words": [
+        "מספר",
+        "העמוד"
+      ],
+      "only_pymupdf_words": [
+        "ל",
+        "בצה",
+        "השגחת",
+        "כשרות",
+        "מדריך"
+      ],
+      "table_titles": [],
+      "headings": [
+        "עגלת קירור לחדר אוכל",
+        "עמדת הגשה עם חימום עליון",
+        "פלטת קירור"
+      ]
+    },
+    {
+      "page": 97,
+      "reused_sample": false,
+      "usd": 0.006933,
+      "elapsed_sec": 9.56,
+      "pymupdf_letters": 778,
+      "vision_letters": 1023,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "97"
+      ],
+      "only_vision_words": [
+        "הנחת",
+        "מספר",
+        "העמוד",
+        "חיבור",
+        "יחידה",
+        "לפלטה"
+      ],
+      "only_pymupdf_words": [
+        "ל",
+        "בצה",
+        "השגחת",
+        "כשרות",
+        "מדריך"
+      ],
+      "table_titles": [],
+      "headings": [
+        "פלטת שבת",
+        "הוראות אפיון",
+        "הנחיות לשבת",
+        "הנחיות ליו״ט"
+      ]
+    },
+    {
+      "page": 98,
+      "reused_sample": false,
+      "usd": 0.005207,
+      "elapsed_sec": 6.34,
+      "pymupdf_letters": 414,
+      "vision_letters": 496,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "98"
+      ],
+      "only_vision_words": [
+        "מספר",
+        "העמוד"
+      ],
+      "only_pymupdf_words": [
+        "ל",
+        "בצה",
+        "השגחת",
+        "כשרות",
+        "מדריך"
+      ],
+      "table_titles": [],
+      "headings": [
+        "צלחות וכלי הגשה",
+        "צלחות וכוסות אדום/כחול",
+        "קומקום חשמלי"
+      ]
+    },
+    {
+      "page": 99,
+      "reused_sample": false,
+      "usd": 0.005,
+      "elapsed_sec": 5.82,
+      "pymupdf_letters": 309,
+      "vision_letters": 375,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "99"
+      ],
+      "only_vision_words": [
+        "מספר",
+        "העמוד"
+      ],
+      "only_pymupdf_words": [
+        "ל",
+        "בצה",
+        "השגחת",
+        "כשרות",
+        "מדריך"
+      ],
+      "table_titles": [],
+      "headings": [
+        "קנקן זכוכית",
+        "קנקן נירוסטה",
+        "קנקן פלסטיק שקוף"
+      ]
+    },
+    {
+      "page": 100,
+      "reused_sample": false,
+      "usd": 0.005079,
+      "elapsed_sec": 5.82,
+      "pymupdf_letters": 391,
+      "vision_letters": 471,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "100"
+      ],
+      "only_vision_words": [
+        "מספר",
+        "העמוד"
+      ],
+      "only_pymupdf_words": [
+        "ל",
+        "בצה",
+        "השגחת",
+        "כשרות",
+        "מדריך"
+      ],
+      "table_titles": [],
+      "headings": [
+        "קנקן פלסטיק אדום/כחול",
+        "שפינגדיש (מתקן לחימום)",
+        "תרמוקן"
+      ]
+    },
+    {
+      "page": 101,
+      "reused_sample": false,
+      "usd": 0.009272,
+      "elapsed_sec": 14.09,
+      "pymupdf_letters": 1368,
+      "vision_letters": 1709,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "12",
+        "101"
+      ],
+      "only_vision_words": [
+        "זה",
+        "לחדר",
+        "מועד",
+        "מסוג",
+        "מספר",
+        "סעיף",
+        "צבעי",
+        "אחסון",
+        "המועד",
+        "העמוד",
+        "הפרדת",
+        "התאמת",
+        "מתקני",
+        "שממנו",
+        "הלועזי"
+      ],
+      "only_pymupdf_words": [
+        "בצה",
+        "השגחת",
+        "כשרות",
+        "מדריך"
+      ],
+      "table_titles": [],
+      "headings": [
+        "שטיפת כלים"
+      ]
+    },
+    {
+      "page": 102,
+      "reused_sample": false,
+      "usd": 0.005967,
+      "elapsed_sec": 7.72,
+      "pymupdf_letters": 554,
+      "vision_letters": 772,
+      "only_pymupdf_numbers": [
+        "4"
+      ],
+      "only_vision_numbers": [
+        "40",
+        "102"
+      ],
+      "only_vision_words": [
+        "40",
+        "יא",
+        "יב",
+        "שבה",
+        "מספר",
+        "ביותר",
+        "העמוד",
+        "בקירוב",
+        "המזערי",
+        "המאוחרת",
+        "המוקדמת",
+        "השטיפות"
+      ],
+      "only_pymupdf_words": [
+        "0",
+        "4",
+        "א",
+        "ב"
+      ],
+      "table_titles": [],
+      "headings": [
+        "מדריך השגחת כשרות בצה״ל"
+      ]
+    },
+    {
+      "page": 103,
+      "reused_sample": false,
+      "usd": 0.007965,
+      "elapsed_sec": 11.28,
+      "pymupdf_letters": 1121,
+      "vision_letters": 1343,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "103"
+      ],
+      "only_vision_words": [
+        "משך",
+        "מספר",
+        "נוהל",
+        "סעיף",
+        "ציוד",
+        "אחסון",
+        "במסכת",
+        "המתנה",
+        "העמוד",
+        "הפעלת",
+        "התנור",
+        "כיסוי",
+        "בליבון",
+        "והמתנה",
+        "התייעצות"
+      ],
+      "only_pymupdf_words": [
+        "בצה",
+        "השגחת",
+        "מדריך"
+      ],
+      "table_titles": [],
+      "headings": [
+        "טיפול בכלים שנטרפו",
+        "עקרונות הכשרת כלים"
+      ]
+    },
+    {
+      "page": 104,
+      "reused_sample": false,
+      "usd": 0.006665,
+      "elapsed_sec": 8.6,
+      "pymupdf_letters": 857,
+      "vision_letters": 1014,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "10",
+        "104"
+      ],
+      "only_vision_words": [
+        "העמוד",
+        "שימוש",
+        "בליבון",
+        "הנקודה",
+        "הפעולה"
+      ],
+      "only_pymupdf_words": [
+        "ל",
+        "לה",
+        "בצה",
+        "הפעו",
+        "השגחת",
+        "כשרות",
+        "מדריך"
+      ],
+      "table_titles": [
+        "אופני ההכשרה"
+      ],
+      "headings": [
+        "אופני ההכשרה"
+      ]
+    },
+    {
+      "page": 105,
+      "reused_sample": false,
+      "usd": 0.005651,
+      "elapsed_sec": 6.96,
+      "pymupdf_letters": 566,
+      "vision_letters": 636,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "105"
+      ],
+      "only_vision_words": [
+        "מספר",
+        "סעיף",
+        "במועד",
+        "העמוד",
+        "החברות",
+        "החוברת"
+      ],
+      "only_pymupdf_words": [
+        "ל",
+        "בצה",
+        "השגחת",
+        "מדריך"
+      ],
+      "table_titles": [],
+      "headings": [
+        "שכירת כלים לאירועים"
+      ]
+    },
+    {
+      "page": 106,
+      "reused_sample": false,
+      "usd": 0.008823,
+      "elapsed_sec": 13.2,
+      "pymupdf_letters": 1082,
+      "vision_letters": 1277,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "106"
+      ],
+      "only_vision_words": [
+        "סעיף",
+        "אחסון",
+        "העמוד"
+      ],
+      "only_pymupdf_words": [],
+      "table_titles": [],
+      "headings": [
+        "מדריך השגחת כשרות בצה״ל",
+        "קבלת מזון מחברת הסעדה",
+        "בעת קבלת המזון יש לוודא את הדברים הבאים:"
+      ]
+    },
+    {
+      "page": 107,
+      "reused_sample": false,
+      "usd": 0.009901,
+      "elapsed_sec": 16.18,
+      "pymupdf_letters": 1170,
+      "vision_letters": 1686,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "107"
+      ],
+      "only_vision_words": [
+        "מספר",
+        "סעיף",
+        "בנהלי",
+        "העמוד",
+        "מספרי",
+        "בטיפול",
+        "להגבהת",
+        "בניקיון",
+        "הסעיפים"
+      ],
+      "only_pymupdf_words": [
+        "ל",
+        "בצה",
+        "השגחת",
+        "כשרות",
+        "מדריך"
+      ],
+      "table_titles": [],
+      "headings": [
+        "נהלי שבת למטבח וחדר אוכל",
+        "הטיפול בחמין שנגמרו בו הנוזלים",
+        "ניקיון המטבח וחדר האוכל"
+      ]
+    },
+    {
+      "page": 108,
+      "reused_sample": false,
+      "usd": 0.008415,
+      "elapsed_sec": 12.59,
+      "pymupdf_letters": 1119,
+      "vision_letters": 1542,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "108"
+      ],
+      "only_vision_words": [
+        "משך",
+        "שבו",
+        "הזמן",
+        "מספר",
+        "סעיף",
+        "העמוד",
+        "סרטון",
+        "המעלית"
+      ],
+      "only_pymupdf_words": [
+        "ל",
+        "בצה",
+        "השגחת",
+        "כשרות",
+        "מדריך"
+      ],
+      "table_titles": [],
+      "headings": [
+        "שטיפת כלים בשבת",
+        "חשמל, תאורה ומיזוג"
+      ]
+    },
+    {
+      "page": 109,
+      "reused_sample": false,
+      "usd": 0.005752,
+      "elapsed_sec": 6.96,
+      "pymupdf_letters": 646,
+      "vision_letters": 696,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "3",
+        "109"
+      ],
+      "only_vision_words": [
+        "להן",
+        "מספר",
+        "שלחם",
+        "המשנה",
+        "העמוד",
+        "מיועד",
+        "להדלקה"
+      ],
+      "only_pymupdf_words": [],
+      "table_titles": [],
+      "headings": [
+        "מדריך השגחת כשרות בצה״ל",
+        "רשימת מטלות למשגיח כשרות לביצוע לקראת שבת"
+      ]
+    },
+    {
+      "page": 110,
+      "reused_sample": false,
+      "usd": 0.009947,
+      "elapsed_sec": 15.62,
+      "pymupdf_letters": 1352,
+      "vision_letters": 1907,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "110"
+      ],
+      "only_vision_words": [
+        "מספר",
+        "סעיף",
+        "הנשמה",
+        "העמוד",
+        "שמומלץ"
+      ],
+      "only_pymupdf_words": [
+        "ל",
+        "בצה",
+        "השגחת",
+        "מדריך"
+      ],
+      "table_titles": [],
+      "headings": [
+        "נהלי יום טוב למטבח וחדר אוכל",
+        "חיתוך ירקות",
+        "כיריים ותנור גז"
+      ]
+    },
+    {
+      "page": 111,
+      "reused_sample": false,
+      "usd": 0.007137,
+      "elapsed_sec": 9.79,
+      "pymupdf_letters": 900,
+      "vision_letters": 1073,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "111"
+      ],
+      "only_vision_words": [
+        "מספר",
+        "סעיף",
+        "העמוד",
+        "סרטון",
+        "במעלות"
+      ],
+      "only_pymupdf_words": [
+        "בצה",
+        "חשמ",
+        "השגחת",
+        "מדריך"
+      ],
+      "table_titles": [],
+      "headings": [
+        "מכשירי חשמל"
+      ]
+    },
+    {
+      "page": 112,
+      "reused_sample": false,
+      "usd": 0.00605,
+      "elapsed_sec": 7.85,
+      "pymupdf_letters": 645,
+      "vision_letters": 793,
+      "only_pymupdf_numbers": [
+        "84"
+      ],
+      "only_vision_numbers": [
+        "48",
+        "112"
+      ],
+      "only_vision_words": [
+        "48",
+        "נר",
+        "עד",
+        "מספר",
+        "סעיף",
+        "העמוד",
+        "לתכולת",
+        "מינימלי"
+      ],
+      "only_pymupdf_words": [
+        "ל",
+        "84",
+        "בצה",
+        "השגחת",
+        "כשרות",
+        "מדריך"
+      ],
+      "table_titles": [],
+      "headings": [
+        "חג החל צמוד לשבת"
+      ]
+    },
+    {
+      "page": 113,
+      "reused_sample": false,
+      "usd": 0.008634,
+      "elapsed_sec": 12.75,
+      "pymupdf_letters": 1093,
+      "vision_letters": 1547,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "113"
+      ],
+      "only_vision_words": [
+        "זמן",
+        "שעה",
+        "הגשת",
+        "הערב",
+        "הקמת",
+        "ושני",
+        "מספר",
+        "בקערת",
+        "הכנות",
+        "העמוד",
+        "טריים",
+        "סגירת",
+        "תמרים",
+        "וסעודה",
+        "לחיילים"
+      ],
+      "only_pymupdf_words": [
+        "ל",
+        "בצה",
+        "השגחת",
+        "מדריך"
+      ],
+      "table_titles": [],
+      "headings": [
+        "דגשים מיוחדים למעגל השנה",
+        "ראש השנה",
+        "יום הכיפורים",
+        "סוכות",
+        "פסח",
+        "שבועות"
+      ]
+    },
+    {
+      "page": 114,
+      "reused_sample": false,
+      "usd": 0.006198,
+      "elapsed_sec": 7.73,
+      "pymupdf_letters": 733,
+      "vision_letters": 831,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "114"
+      ],
+      "only_vision_words": [
+        "מספר",
+        "העמוד",
+        "להדלקה"
+      ],
+      "only_pymupdf_words": [],
+      "table_titles": [],
+      "headings": [
+        "מדריך השגחת כשרות בצה״ל",
+        "רשימת מטלות למשגיח כשרות לביצוע לקראת החג"
+      ]
+    },
+    {
+      "page": 115,
+      "reused_sample": false,
+      "usd": 0.006123,
+      "elapsed_sec": 7.64,
+      "pymupdf_letters": 789,
+      "vision_letters": 771,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "115"
+      ],
+      "only_vision_words": [
+        "אשר",
+        "אתה",
+        "יהא",
+        "שני",
+        "ברוך",
+        "מספר",
+        "סעיף",
+        "חמישי",
+        "קדשנו",
+        "ראשון",
+        "רביעי",
+        "שלישי",
+        "ולבשלא",
+        "ולמעבד",
+        "ולאדלקא",
+        "ולאטמנא",
+        "וציוונו",
+        "במצוותיו"
+      ],
+      "only_pymupdf_words": [
+        "א",
+        "ב",
+        "ה",
+        "ו",
+        "ל",
+        "ת",
+        "הא",
+        "לא",
+        "נו",
+        "קד",
+        "שר",
+        "בצה",
+        "וצו",
+        "רוך",
+        "שנו",
+        "ולבש",
+        "השגחת",
+        "כשרות",
+        "למעבד",
+        "מדריך",
+        "לאדלקא",
+        "לאטמנא",
+        "מצותיו"
+      ],
+      "table_titles": [],
+      "headings": [
+        "עירוב תבשילין",
+        "ברכת עירוב תבשילין"
+      ]
+    },
+    {
+      "page": 116,
+      "reused_sample": false,
+      "usd": 0.007885,
+      "elapsed_sec": 12.25,
+      "pymupdf_letters": 625,
+      "vision_letters": 950,
+      "only_pymupdf_numbers": [
+        "0"
+      ],
+      "only_vision_numbers": [
+        "10",
+        "11",
+        "116"
+      ],
+      "only_vision_words": [
+        "10",
+        "11",
+        "שבת",
+        "מספר",
+        "ברירה",
+        "הוראת",
+        "המזון",
+        "הנחיה",
+        "העמוד",
+        "כללית",
+        "מכונת",
+        "מעבדת",
+        "נוהלי",
+        "זמינות"
+      ],
+      "only_pymupdf_words": [
+        "0",
+        "בצה",
+        "השגחת",
+        "מדריך"
+      ],
+      "table_titles": [],
+      "headings": [
+        "שילוטי כשרות"
+      ]
+    },
+    {
+      "page": 117,
+      "reused_sample": false,
+      "usd": 0.004178,
+      "elapsed_sec": 4.26,
+      "pymupdf_letters": 179,
+      "vision_letters": 232,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "117"
+      ],
+      "only_vision_words": [
+        "מספר",
+        "סעיף",
+        "בדיקת",
+        "העמוד",
+        "מילוי"
+      ],
+      "only_pymupdf_words": [
+        "ל",
+        "בצה",
+        "השגחת",
+        "מדריך"
+      ],
+      "table_titles": [],
+      "headings": [
+        "יומן כשרות"
+      ]
+    },
+    {
+      "page": 118,
+      "reused_sample": false,
+      "usd": 0.00784,
+      "elapsed_sec": 11.53,
+      "pymupdf_letters": 1031,
+      "vision_letters": 1163,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "118"
+      ],
+      "only_vision_words": [
+        "לוח",
+        "מספר",
+        "סעיף",
+        "העמוד",
+        "בטרקלין"
+      ],
+      "only_pymupdf_words": [
+        "ל",
+        "בצה",
+        "מדריך"
+      ],
+      "table_titles": [],
+      "headings": [
+        "גזרות הבט״ש ומטבחונים",
+        "טרקלין לוחמים"
+      ]
+    },
+    {
+      "page": 119,
+      "reused_sample": false,
+      "usd": 0.007441,
+      "elapsed_sec": 10.45,
+      "pymupdf_letters": 1018,
+      "vision_letters": 1225,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "119"
+      ],
+      "only_vision_words": [
+        "מספר",
+        "סעיף",
+        "העמוד"
+      ],
+      "only_pymupdf_words": [
+        "ל",
+        "בצה",
+        "מבש",
+        "השגחת",
+        "מדריך"
+      ],
+      "table_titles": [],
+      "headings": [
+        "מטבחון מבשל",
+        "מטבחון משרדי"
+      ]
+    },
+    {
+      "page": 120,
+      "reused_sample": false,
+      "usd": 0.006992,
+      "elapsed_sec": 9.34,
+      "pymupdf_letters": 769,
+      "vision_letters": 1043,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "120"
+      ],
+      "only_vision_words": [
+        "שני",
+        "מספר",
+        "סעיף",
+        "שישי",
+        "העמוד",
+        "חמישי",
+        "ראשון",
+        "רביעי",
+        "שלישי"
+      ],
+      "only_pymupdf_words": [
+        "ל",
+        "בצה",
+        "השגחת",
+        "כשרות",
+        "מדריך"
+      ],
+      "table_titles": [],
+      "headings": [
+        "פילבוקס",
+        "דירת הגנ״ש"
+      ]
+    },
+    {
+      "page": 121,
+      "reused_sample": false,
+      "usd": 0.007628,
+      "elapsed_sec": 10.64,
+      "pymupdf_letters": 1017,
+      "vision_letters": 1309,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "121"
+      ],
+      "only_vision_words": [
+        "זמן",
+        "משך",
+        "מספר",
+        "סיום",
+        "העמוד",
+        "הפניה",
+        "הרתחת",
+        "סגירת",
+        "פנייה",
+        "פתיחה",
+        "הסגירה",
+        "להפעלת",
+        "מינימלי",
+        "המינימלי"
+      ],
+      "only_pymupdf_words": [],
+      "table_titles": [],
+      "headings": [
+        "מדריך השגחת כשרות בצה״ל",
+        "הנחיות כשרות לטרקלין לוחמים",
+        "כללי",
+        "כלי אוכל וחימום",
+        "אחסון והכנת מזון",
+        "שבתות ומועדים",
+        "השימוש במיחם חשמלי"
+      ]
+    },
+    {
+      "page": 122,
+      "reused_sample": false,
+      "usd": 0.009941,
+      "elapsed_sec": 15.01,
+      "pymupdf_letters": 1546,
+      "vision_letters": 1777,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "122"
+      ],
+      "only_vision_words": [
+        "זמן",
+        "משך",
+        "שבו",
+        "הזמן",
+        "מספר",
+        "צריך",
+        "העמוד",
+        "להיות",
+        "להפעלת",
+        "המינימלי"
+      ],
+      "only_pymupdf_words": [
+        "בצה",
+        "השגחת",
+        "מדריך"
+      ],
+      "table_titles": [
+        "שעות המטבחון",
+        "אחראי מטבחון"
+      ],
+      "headings": [
+        "הנחיות כשרות למטבחון מבשל",
+        "כללי",
+        "כלי אוכל",
+        "אחסון והכנת מזון",
+        "שבתות ומועדים"
+      ]
+    },
+    {
+      "page": 123,
+      "reused_sample": false,
+      "usd": 0.009412,
+      "elapsed_sec": 13.84,
+      "pymupdf_letters": 1464,
+      "vision_letters": 1747,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "123"
+      ],
+      "only_vision_words": [
+        "מספר",
+        "העמוד",
+        "הפעלת",
+        "וחלבי",
+        "לחייל",
+        "פנייה"
+      ],
+      "only_pymupdf_words": [
+        "בצה",
+        "השגחת",
+        "מדריך"
+      ],
+      "table_titles": [],
+      "headings": [
+        "הנחיות כשרות למטבחון משרדי",
+        "כללי",
+        "כלי אוכל",
+        "אחסון והכנת מזון",
+        "שבתות ומועדים",
+        "השימוש במיחם חשמלי",
+        "הציוד המאושר לשימוש במטבחון המשרדי"
+      ]
+    },
+    {
+      "page": 124,
+      "reused_sample": false,
+      "usd": 0.010933,
+      "elapsed_sec": 17.42,
+      "pymupdf_letters": 1898,
+      "vision_letters": 2162,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "124"
+      ],
+      "only_vision_words": [
+        "הקו",
+        "משך",
+        "מספר",
+        "העמוד",
+        "הפעלת",
+        "להכשרתה",
+        "להכשרתן"
+      ],
+      "only_pymupdf_words": [
+        "בצה",
+        "השגחת"
+      ],
+      "table_titles": [],
+      "headings": [
+        "הנחיות כשרות ושבת לפילבוקס",
+        "כללי",
+        "כלי אוכל ובישול",
+        "הכנות לפני כניסת שבת/חג",
+        "במהלך השבת/חג",
+        "עירוב שבת",
+        "מדריך הכשרת כלים",
+        "כלים שלא ניתן להכשירם",
+        "הגעלה",
+        "אופן ההגעלה",
+        "דגשי בטיחות"
+      ]
+    },
+    {
+      "page": 125,
+      "reused_sample": false,
+      "usd": 0.011092,
+      "elapsed_sec": 17.24,
+      "pymupdf_letters": 1870,
+      "vision_letters": 2181,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "125"
+      ],
+      "only_vision_words": [
+        "הקו",
+        "משך",
+        "שעד",
+        "מספר",
+        "אליהן",
+        "העמוד",
+        "הפעלת",
+        "השעות"
+      ],
+      "only_pymupdf_words": [
+        "בצה",
+        "השגחת"
+      ],
+      "table_titles": [],
+      "headings": [
+        "הנחיות כשרות ושבת לדירת הגנ״ש",
+        "כללי",
+        "כלי אוכל ובישול",
+        "הכנות לפני כניסת שבת/חג",
+        "במהלך השבת/חג",
+        "עירוב שבת",
+        "מדריך הכשרת כלים",
+        "כלים שלא ניתן להכשירם",
+        "הגעלה",
+        "אופן ההגעלה",
+        "דגשי בטיחות"
+      ]
+    },
+    {
+      "page": 126,
+      "reused_sample": false,
+      "usd": 0.008123,
+      "elapsed_sec": 12.52,
+      "pymupdf_letters": 1021,
+      "vision_letters": 1463,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "126"
+      ],
+      "only_vision_words": [
+        "וחו",
+        "לפי",
+        "רשת",
+        "וחלב",
+        "לשאר",
+        "מספר",
+        "סעיף",
+        "הוראת",
+        "העמוד",
+        "רכישה",
+        "רשימת",
+        "הנוחות",
+        "חנויות",
+        "ואישורי",
+        "לחיילים",
+        "מאושרים",
+        "כשרותיים",
+        "קריטריונים"
+      ],
+      "only_pymupdf_words": [
+        "בצה",
+        "השגחת",
+        "מדריך"
+      ],
+      "table_titles": [],
+      "headings": [
+        "כוורות ודוכני מזון",
+        "תיק כשרות",
+        "כשרות מוצרי המזון"
+      ]
+    },
+    {
+      "page": 127,
+      "reused_sample": false,
+      "usd": 0.008537,
+      "elapsed_sec": 12.57,
+      "pymupdf_letters": 1185,
+      "vision_letters": 1495,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "127"
+      ],
+      "only_vision_words": [
+        "מספר",
+        "מתחם",
+        "סעיף",
+        "העברת",
+        "העמוד",
+        "ומזון",
+        "טבילת",
+        "ואפייה"
+      ],
+      "only_pymupdf_words": [
+        "בצה",
+        "השגחת",
+        "מדריך"
+      ],
+      "table_titles": [],
+      "headings": [
+        "הכנת המזון",
+        "הפרדה בין בשרי לחלבי",
+        "כלי המטבח",
+        "סימון כריכים ואריזות סלטים"
+      ]
+    },
+    {
+      "page": 128,
+      "reused_sample": false,
+      "usd": 0.006968,
+      "elapsed_sec": 9.75,
+      "pymupdf_letters": 683,
+      "vision_letters": 1007,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "45",
+        "128"
+      ],
+      "only_vision_words": [
+        "45",
+        "הקמת",
+        "מספר",
+        "סעיף",
+        "דיווח",
+        "העמוד",
+        "סגירת",
+        "סרטון",
+        "ותיעוד"
+      ],
+      "only_pymupdf_words": [
+        "5",
+        "ל",
+        "בצה",
+        "השגחת",
+        "מדריך"
+      ],
+      "table_titles": [],
+      "headings": [
+        "שבת/חג",
+        "כיור לנטילת ידים",
+        "ביקורת ובקרה"
+      ]
+    },
+    {
+      "page": 129,
+      "reused_sample": false,
+      "usd": 0.006402,
+      "elapsed_sec": 8.5,
+      "pymupdf_letters": 714,
+      "vision_letters": 858,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "129"
+      ],
+      "only_vision_words": [
+        "כלים",
+        "מספר",
+        "סעיף",
+        "אפיון",
+        "הוראת",
+        "העמוד"
+      ],
+      "only_pymupdf_words": [
+        "ל",
+        "בצה",
+        "השגחת",
+        "מדריך"
+      ],
+      "table_titles": [],
+      "headings": [
+        "מסעדה ניידת (פודטראק)",
+        "כללי",
+        "תיק כשרות"
+      ]
+    },
+    {
+      "page": 130,
+      "reused_sample": false,
+      "usd": 0.007612,
+      "elapsed_sec": 10.74,
+      "pymupdf_letters": 924,
+      "vision_letters": 1334,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "130"
+      ],
+      "only_vision_words": [
+        "זמן",
+        "שעת",
+        "בשבת",
+        "מספר",
+        "סיום",
+        "סעיף",
+        "החזרה",
+        "העמוד",
+        "מספור",
+        "פעולה",
+        "קבועה",
+        "בכשרות",
+        "לפתיחת",
+        "בביקורת",
+        "המצלמות",
+        "הסעיפים",
+        "מינימלי"
+      ],
+      "only_pymupdf_words": [
+        "ל",
+        "בצה",
+        "השגחת",
+        "מדריך"
+      ],
+      "table_titles": [],
+      "headings": [
+        "כשרות מוצרי המזון",
+        "שבת/חג",
+        "ביקורת ובקרה"
+      ]
+    },
+    {
+      "page": 131,
+      "reused_sample": false,
+      "usd": 0.005172,
+      "elapsed_sec": 6.35,
+      "pymupdf_letters": 396,
+      "vision_letters": 529,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "131"
+      ],
+      "only_vision_words": [
+        "קוד",
+        "טבלה",
+        "מספר",
+        "העמוד",
+        "ימנית",
+        "שמאלית"
+      ],
+      "only_pymupdf_words": [
+        "השגחת",
+        "מדריך"
+      ],
+      "table_titles": [
+        "רשימת סרטוני ענף כשרות — טבלה ימנית",
+        "רשימת סרטוני ענף כשרות — טבלה שמאלית"
+      ],
+      "headings": [
+        "רשימת סרטוני ענף כשרות"
+      ]
+    },
+    {
+      "page": 132,
+      "reused_sample": false,
+      "usd": 0.015354,
+      "elapsed_sec": 27.39,
+      "pymupdf_letters": 1114,
+      "vision_letters": 2064,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "132"
+      ],
+      "only_vision_words": [
+        "מספר",
+        "העמוד"
+      ],
+      "only_pymupdf_words": [],
+      "table_titles": [],
+      "headings": [
+        "מדריך השגחת כשרות בצה״ל",
+        "אינדקס"
+      ]
+    },
+    {
+      "page": 133,
+      "reused_sample": false,
+      "usd": 0.012944,
+      "elapsed_sec": 21.9,
+      "pymupdf_letters": 1134,
+      "vision_letters": 2140,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "133"
+      ],
+      "only_vision_words": [
+        "מספר",
+        "עמוד",
+        "פריט",
+        "העמוד"
+      ],
+      "only_pymupdf_words": [],
+      "table_titles": [
+        ""
+      ],
+      "headings": [
+        "מדריך השגחת כשרות בצה״ל"
+      ]
+    },
+    {
+      "page": 134,
+      "reused_sample": true,
+      "usd": 0.0,
+      "elapsed_sec": 0,
+      "pymupdf_letters": 1260,
+      "vision_letters": 1470,
+      "only_pymupdf_numbers": [
+        "02",
+        "14"
+      ],
+      "only_vision_numbers": [
+        "134",
+        "05-02-14"
+      ],
+      "only_vision_words": [
+        "הערה",
+        "מספר",
+        "העמוד",
+        "לכשרות"
+      ],
+      "only_pymupdf_words": [
+        "בס",
+        "השגחת",
+        "מדריך"
+      ],
+      "table_titles": [
+        "כשרות פודטראק",
+        "כשרות רענון מבצעי"
+      ],
+      "headings": [
+        "נספחים",
+        "כשרות פודטראק",
+        "מה שחשוב לדעת",
+        "כשרות רענון מבצעי",
+        "מה שחשוב לדעת"
+      ]
+    },
+    {
+      "page": 135,
+      "reused_sample": false,
+      "usd": 0.012469,
+      "elapsed_sec": 20.57,
+      "pymupdf_letters": 1544,
+      "vision_letters": 2164,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "2",
+        "10",
+        "20",
+        "135"
+      ],
+      "only_vision_words": [
+        "135",
+        "סוג",
+        "גודל",
+        "מספר",
+        "העמוד",
+        "לבדיקה",
+        "והוראות"
+      ],
+      "only_pymupdf_words": [],
+      "table_titles": [
+        "שיטת ההזנה ומענה הכשרות",
+        "בישול צבאי בחו״ל"
+      ],
+      "headings": [
+        "כשרות משלחות חו״ל",
+        "מה שחשוב לדעת",
+        "שיטת ההזנה ומענה הכשרות יאושרו ע״י רב הפיקוד/זרוע/חיל או רע״ן כשרות",
+        "בישול צבאי בחו״ל",
+        "נספח כשרות לפקודת הנסיעה יכלול"
+      ]
+    },
+    {
+      "page": 136,
+      "reused_sample": false,
+      "usd": 0.003155,
+      "elapsed_sec": 2.13,
+      "pymupdf_letters": 0,
+      "vision_letters": 0,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [],
+      "only_vision_words": [],
+      "only_pymupdf_words": [],
+      "table_titles": [],
+      "headings": []
+    },
+    {
+      "page": 137,
+      "reused_sample": false,
+      "usd": 0.003824,
+      "elapsed_sec": 3.36,
+      "pymupdf_letters": 177,
+      "vision_letters": 196,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [],
+      "only_vision_words": [],
+      "only_pymupdf_words": [],
+      "table_titles": [],
+      "headings": [
+        "תודה וברכה"
+      ]
+    },
+    {
+      "page": 138,
+      "reused_sample": false,
+      "usd": 0.003165,
+      "elapsed_sec": 2.04,
+      "pymupdf_letters": 0,
+      "vision_letters": 0,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [],
+      "only_vision_words": [],
+      "only_pymupdf_words": [],
+      "table_titles": [],
+      "headings": []
+    },
+    {
+      "page": 139,
+      "reused_sample": false,
+      "usd": 0.003792,
+      "elapsed_sec": 4.1,
+      "pymupdf_letters": 128,
+      "vision_letters": 129,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [],
+      "only_vision_words": [],
+      "only_pymupdf_words": [],
+      "table_titles": [],
+      "headings": [
+        "בס״ד",
+        "תורת המחנה – כשרות"
+      ]
+    },
+    {
+      "page": 140,
+      "reused_sample": false,
+      "usd": 0.003455,
+      "elapsed_sec": 3.17,
+      "pymupdf_letters": 0,
+      "vision_letters": 15,
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [],
+      "only_vision_words": [
+        "חיל",
+        "הצבאית",
+        "הרבנות"
+      ],
+      "only_pymupdf_words": [],
+      "table_titles": [],
+      "headings": []
+    }
+  ]
+}

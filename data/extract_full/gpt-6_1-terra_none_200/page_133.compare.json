@@ -1,0 +1,885 @@
+{
+  "page": 133,
+  "png": "data/pages/page_133.png",
+  "image_size": [
+    1166,
+    1654
+  ],
+  "dpi": 200,
+  "pymupdf_chars": 3982,
+  "pymupdf_letters": 1134,
+  "vision_chars": 3178,
+  "vision_letters": 2140,
+  "shared_numbers": [
+    "73",
+    "74",
+    "75",
+    "76",
+    "77",
+    "78",
+    "79",
+    "80",
+    "81",
+    "82",
+    "83",
+    "84",
+    "85",
+    "86",
+    "87",
+    "88",
+    "89",
+    "90",
+    "91",
+    "92",
+    "93",
+    "94",
+    "95",
+    "96",
+    "97",
+    "98",
+    "99",
+    "100"
+  ],
+  "only_pymupdf_numbers": [],
+  "only_vision_numbers": [
+    "133"
+  ],
+  "word_diff": {
+    "only_pymupdf": [],
+    "only_vision": [
+      "מספר",
+      "עמוד",
+      "פריט",
+      "העמוד"
+    ],
+    "count_gaps": [
+      {
+        "token": "ם",
+        "pymupdf": 2,
+        "vision": 4
+      },
+      {
+        "token": "צ",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "73",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "74",
+        "pymupdf": 3,
+        "vision": 4
+      },
+      {
+        "token": "75",
+        "pymupdf": 3,
+        "vision": 4
+      },
+      {
+        "token": "76",
+        "pymupdf": 3,
+        "vision": 4
+      },
+      {
+        "token": "77",
+        "pymupdf": 2,
+        "vision": 3
+      },
+      {
+        "token": "78",
+        "pymupdf": 3,
+        "vision": 4
+      },
+      {
+        "token": "79",
+        "pymupdf": 3,
+        "vision": 4
+      },
+      {
+        "token": "80",
+        "pymupdf": 2,
+        "vision": 3
+      },
+      {
+        "token": "81",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "82",
+        "pymupdf": 3,
+        "vision": 4
+      },
+      {
+        "token": "83",
+        "pymupdf": 3,
+        "vision": 4
+      },
+      {
+        "token": "84",
+        "pymupdf": 3,
+        "vision": 4
+      },
+      {
+        "token": "85",
+        "pymupdf": 3,
+        "vision": 4
+      },
+      {
+        "token": "86",
+        "pymupdf": 3,
+        "vision": 4
+      },
+      {
+        "token": "87",
+        "pymupdf": 3,
+        "vision": 4
+      },
+      {
+        "token": "88",
+        "pymupdf": 3,
+        "vision": 4
+      },
+      {
+        "token": "89",
+        "pymupdf": 3,
+        "vision": 4
+      },
+      {
+        "token": "90",
+        "pymupdf": 2,
+        "vision": 3
+      },
+      {
+        "token": "91",
+        "pymupdf": 3,
+        "vision": 4
+      },
+      {
+        "token": "92",
+        "pymupdf": 3,
+        "vision": 4
+      },
+      {
+        "token": "93",
+        "pymupdf": 3,
+        "vision": 4
+      },
+      {
+        "token": "94",
+        "pymupdf": 4,
+        "vision": 5
+      },
+      {
+        "token": "95",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "96",
+        "pymupdf": 3,
+        "vision": 4
+      },
+      {
+        "token": "97",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "98",
+        "pymupdf": 3,
+        "vision": 4
+      },
+      {
+        "token": "99",
+        "pymupdf": 3,
+        "vision": 4
+      },
+      {
+        "token": "או",
+        "pymupdf": 2,
+        "vision": 4
+      },
+      {
+        "token": "בן",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "בר",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "כד",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "כף",
+        "pymupdf": 2,
+        "vision": 4
+      },
+      {
+        "token": "עם",
+        "pymupdf": 4,
+        "vision": 7
+      },
+      {
+        "token": "עץ",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "פח",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "100",
+        "pymupdf": 3,
+        "vision": 4
+      },
+      {
+        "token": "ברד",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "חרס",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "יין",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "ללא",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "מגב",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "מגש",
+        "pymupdf": 2,
+        "vision": 4
+      },
+      {
+        "token": "מים",
+        "pymupdf": 3,
+        "vision": 5
+      },
+      {
+        "token": "מיץ",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "מרי",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "סכו",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "קפה",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "קרה",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "שבת",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "שתי",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "אדום",
+        "pymupdf": 2,
+        "vision": 4
+      },
+      {
+        "token": "אוכל",
+        "pymupdf": 2,
+        "vision": 4
+      },
+      {
+        "token": "בוקר",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "בחדר",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "ביתי",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "בלגי",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "הגשה",
+        "pymupdf": 3,
+        "vision": 6
+      },
+      {
+        "token": "וופל",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "וכלי",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "וסכו",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "חלבי",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "יפסר",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "כחול",
+        "pymupdf": 2,
+        "vision": 4
+      },
+      {
+        "token": "לחדר",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "ללחם",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "למרק",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "לשבת",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "מטבח",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "מיחם",
+        "pymupdf": 2,
+        "vision": 4
+      },
+      {
+        "token": "מיכל",
+        "pymupdf": 2,
+        "vision": 4
+      },
+      {
+        "token": "מסוע",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "מצנם",
+        "pymupdf": 2,
+        "vision": 4
+      },
+      {
+        "token": "מצקת",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "משטח",
+        "pymupdf": 2,
+        "vision": 4
+      },
+      {
+        "token": "מתקן",
+        "pymupdf": 10,
+        "vision": 19
+      },
+      {
+        "token": "סבתא",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "סודה",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "עגלה",
+        "pymupdf": 2,
+        "vision": 4
+      },
+      {
+        "token": "עגלת",
+        "pymupdf": 2,
+        "vision": 4
+      },
+      {
+        "token": "עמדת",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "פלטת",
+        "pymupdf": 2,
+        "vision": 4
+      },
+      {
+        "token": "קלחת",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "קנקן",
+        "pymupdf": 4,
+        "vision": 8
+      },
+      {
+        "token": "רמבו",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "שקוף",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "שקית",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "שתיה",
+        "pymupdf": 2,
+        "vision": 4
+      },
+      {
+        "token": "תאים",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "תנור",
+        "pymupdf": 3,
+        "vision": 6
+      },
+      {
+        "token": "אחסון",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "הפרדה",
+        "pymupdf": 3,
+        "vision": 6
+      },
+      {
+        "token": "הקצפה",
+        "pymupdf": 2,
+        "vision": 4
+      },
+      {
+        "token": "זילוף",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "חימום",
+        "pymupdf": 7,
+        "vision": 14
+      },
+      {
+        "token": "חלוקה",
+        "pymupdf": 4,
+        "vision": 7
+      },
+      {
+        "token": "חשמלי",
+        "pymupdf": 3,
+        "vision": 6
+      },
+      {
+        "token": "טוסטר",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "טרמוס",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "יחידת",
+        "pymupdf": 2,
+        "vision": 3
+      },
+      {
+        "token": "כוסות",
+        "pymupdf": 2,
+        "vision": 4
+      },
+      {
+        "token": "לדגני",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "להכנת",
+        "pymupdf": 5,
+        "vision": 10
+      },
+      {
+        "token": "לחיצה",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "למשטח",
+        "pymupdf": 2,
+        "vision": 4
+      },
+      {
+        "token": "לסועד",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "לעגלת",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "לרוטב",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "לתנור",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "מכונה",
+        "pymupdf": 3,
+        "vision": 6
+      },
+      {
+        "token": "מכונת",
+        "pymupdf": 3,
+        "vision": 6
+      },
+      {
+        "token": "מכשיר",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "מסחטת",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "מסננת",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "מפיות",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "נורות",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "עליון",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "פגודה",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "צלחות",
+        "pymupdf": 2,
+        "vision": 4
+      },
+      {
+        "token": "קולפן",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "קירור",
+        "pymupdf": 2,
+        "vision": 4
+      },
+      {
+        "token": "רשתות",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "שלושה",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "שערות",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "שפכטל",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "תבנית",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "אספרסו",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "וכוסות",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "זכוכית",
+        "pymupdf": 2,
+        "vision": 4
+      },
+      {
+        "token": "ייעודי",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "למיכלי",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "לפירות",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "לצלחות",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "לקישוט",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "לשתייה",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "מחוממת",
+        "pymupdf": 2,
+        "vision": 3
+      },
+      {
+        "token": "מלחיות",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "מרקייה",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "משמנות",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "פלסטיק",
+        "pymupdf": 6,
+        "vision": 12
+      },
+      {
+        "token": "פנקייק",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "פרוסות",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "צידנית",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "צנטרים",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "קומקום",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "שולחני",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "שייקים",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "תפוזים",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "תרמוקן",
+        "pymupdf": 2,
+        "vision": 4
+      },
+      {
+        "token": "וכיריים",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "מלקחיים",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "משוננים",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "נירוסטה",
+        "pymupdf": 2,
+        "vision": 4
+      },
+      {
+        "token": "סלסלאות",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "פופקורן",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "שווארמה",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "שולחנות",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "גסטרונום",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "דינספנסר",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "מנירוסטה",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "שפינגדיש",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "קומביסטימר",
+        "pymupdf": 1,
+        "vision": 2
+      }
+    ],
+    "pymupdf_token_count": 290,
+    "vision_token_count": 523
+  },
+  "vision_notes": "הרשימה נקראת מלמעלה למטה בטור הימני ואחריו בטור השמאלי. כותרות העמודות בטבלה נוספו לצורך מבנה.",
+  "vision_headings": [
+    "מדריך השגחת כשרות בצה״ל"
+  ],
+  "vision_card_titles": [],
+  "vision_table_titles": [
+    ""
+  ],
+  "vision_figure_count": 0,
+  "full_text": "מדריך השגחת כשרות בצה״ל\n| פריט | עמוד |\n|---|---|\n| פח אחסון | 73 |\n| צידנית | 74 |\n| צ׳יפסר | 74 |\n| צנטרים משוננים לקישוט | 74 |\n| קולפן | 75 |\n| קלחת | 75 |\n| רמבו | 75 |\n| רשתות לתנור | 76 |\n| שולחנות מטבח מנירוסטה | 76 |\n| שפכטל | 76 |\n| שקית זילוף | 77 |\n| תבנית | 77 |\n| תנור וכיריים ביתי | 78 |\n| תנור קומביסטימר | 78 |\n| תנור שלושה תאים חשמלי | 78 |\n| בן מרי (יחידת חלוקה מחוממת עם מים) | 79 |\n| בר מים | 79 |\n| דינספנסר - מתקן מפיות | 79 |\n| טוסטר לחיצה | 80 |\n| טרמוס - כד הגשה | 80 |\n| יחידת חלוקה מחוממת (פגודה) | 81 |\n| כוסות חרס או זכוכית | 82 |\n| כוסות יין | 82 |\n| כף חלוקה | 82 |\n| כף מסננת | 83 |\n| מגב שולחני | 83 |\n| מגש פלסטיק לסועד בחדר אוכל | 83 |\n| מגש עץ (בוצ׳ר) | 84 |\n| מיחם חשמלי | 84 |\n| מיחם למרק | 84 |\n| מיכל גסטרונום פלסטיק | 85 |\n| מיכל פלסטיק לרוטב | 85 |\n| מכונה להכנת פופקורן | 85 |\n| מכונה להכנת פנקייק/וופל בלגי | 86 |\n| מכונה להכנת שערות סבתא | 86 |\n| מכונת אספרסו ללא הקצפה | 86 |\n| מכונת ברד | 87 |\n| מכונת קפה עם הקצפה | 87 |\n| מכשיר להכנת שייקים | 87 |\n| מלחיות/משמנות | 88 |\n| מלקחיים | 88 |\n| מסחטת תפוזים | 88 |\n| מצנם מסוע | 89 |\n| מצנם שתי פרוסות | 89 |\n| מצקת חלוקה | 89 |\n| מרקייה נירוסטה | 90 |\n| משטח חימום | 90 |\n| משטח חימום עם נורות | 91 |\n| מתקן הפרדה לעגלת חימום | 91 |\n| מתקן הפרדה ייעודי לשבת למשטח חימום | 91 |\n| מתקן הפרדה חלבי למשטח חימום | 92 |\n| מתקן לדגני בוקר | 92 |\n| מתקן פלסטיק לשתייה קרה | 92 |\n| מתקן להכנת שווארמה | 93 |\n| מתקן שתיה מים/סודה | 93 |\n| מתקן שתיה מיץ | 93 |\n| סכו״ם | 94 |\n| סלסלאות ללחם או לפירות | 94 |\n| עגלה למיכלי תרמוקן | 94 |\n| עגלה לצלחות וסכו״ם | 94 |\n| עגלת חימום | 95 |\n| עגלת קירור לחדר אוכל | 96 |\n| עמדת הגשה עם חימום עליון | 96 |\n| פלטת קירור | 96 |\n| פלטת שבת | 97 |\n| צלחות וכלי הגשה | 98 |\n| צלחות וכוסות אדום/כחול | 98 |\n| קומקום חשמלי | 98 |\n| קנקן זכוכית | 99 |\n| קנקן נירוסטה | 99 |\n| קנקן פלסטיק שקוף | 99 |\n| קנקן פלסטיק אדום/כחול | 100 |\n| שפינגדיש (מתקן לחימום) | 100 |\n| תרמוקן | 100 |\n133 מספר העמוד\n73 פח אחסון\n74 צידנית; צ׳יפסר; צנטרים משוננים לקישוט\n75 קולפן; קלחת; רמבו\n76 רשתות לתנור; שולחנות מטבח מנירוסטה; שפכטל\n77 שקית זילוף; תבנית\n78 תנור וכיריים ביתי; תנור קומביסטימר; תנור שלושה תאים חשמלי\n79 בן מרי; בר מים; דינספנסר - מתקן מפיות\n80 טוסטר לחיצה; טרמוס - כד הגשה\n81 יחידת חלוקה מחוממת (פגודה)\n82 כוסות חרס או זכוכית; כוסות יין; כף חלוקה\n83 כף מסננת; מגב שולחני; מגש פלסטיק לסועד בחדר אוכל\n84 מגש עץ; מיחם חשמלי; מיחם למרק\n85 מיכל גסטרונום פלסטיק; מיכל פלסטיק לרוטב; מכונה להכנת פופקורן\n86 מכונה להכנת פנקייק/וופל בלגי; מכונה להכנת שערות סבתא; מכונת אספרסו ללא הקצפה\n87 מכונת ברד; מכונת קפה עם הקצפה; מכשיר להכנת שייקים\n88 מלחיות/משמנות; מלקחיים; מסחטת תפוזים\n89 מצנם מסוע; מצנם שתי פרוסות; מצקת חלוקה\n90 מרקייה נירוסטה; משטח חימום\n91 משטח חימום עם נורות; מתקן הפרדה לעגלת חימום; מתקן הפרדה ייעודי לשבת למשטח חימום\n92 מתקן הפרדה חלבי למשטח חימום; מתקן לדגני בוקר; מתקן פלסטיק לשתייה קרה\n93 מתקן להכנת שווארמה; מתקן שתיה מים/סודה; מתקן שתיה מיץ\n94 סכו״ם; סלסלאות ללחם או לפירות; עגלה למיכלי תרמוקן; עגלה לצלחות וסכו״ם\n95 עגלת חימום\n96 עגלת קירור לחדר אוכל; עמדת הגשה עם חימום עליון; פלטת קירור\n97 פלטת שבת\n98 צלחות וכלי הגשה; צלחות וכוסות אדום/כחול; קומקום חשמלי\n99 קנקן זכוכית; קנקן נירוסטה; קנקן פלסטיק שקוף\n100 קנקן פלסטיק אדום/כחול; שפינגדיש; תרמוקן"
+}

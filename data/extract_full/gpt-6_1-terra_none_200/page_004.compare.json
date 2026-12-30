@@ -1,0 +1,163 @@
+{
+  "page": 4,
+  "png": "data/pages/page_004.png",
+  "image_size": [
+    1166,
+    1654
+  ],
+  "dpi": 200,
+  "pymupdf_chars": 487,
+  "pymupdf_letters": 358,
+  "vision_chars": 607,
+  "vision_letters": 488,
+  "shared_numbers": [],
+  "only_pymupdf_numbers": [],
+  "only_vision_numbers": [],
+  "word_diff": {
+    "only_pymupdf": [],
+    "only_vision": [
+      "שנת",
+      "סרטון",
+      "ההוצאה",
+      "זכויות"
+    ],
+    "count_gaps": [
+      {
+        "token": "ה",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "ו",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "י",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "ע",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "את",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "של",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "ענף",
+        "pymupdf": 2,
+        "vision": 3
+      },
+      {
+        "token": "תשפ",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "הפקה",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "יוצא",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "לאור",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "סרוק",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "והבאה",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "ייעוץ",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "כשרות",
+        "pymupdf": 5,
+        "vision": 6
+      },
+      {
+        "token": "כתיבה",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "לדפוס",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "תדמית",
+        "pymupdf": 1,
+        "vision": 3
+      },
+      {
+        "token": "בסרטון",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "הברקוד",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "ועריכה",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "לצפייה",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "והכוונה",
+        "pymupdf": 1,
+        "vision": 2
+      }
+    ],
+    "pymupdf_token_count": 89,
+    "vision_token_count": 117
+  },
+  "vision_notes": "",
+  "vision_headings": [
+    "יוצא לאור ע״י",
+    "כתיבה ועריכה",
+    "ייעוץ והכוונה",
+    "הפקה והבאה לדפוס"
+  ],
+  "vision_card_titles": [
+    "יוצא לאור ע״י",
+    "כתיבה ועריכה",
+    "ייעוץ והכוונה",
+    "הפקה והבאה לדפוס",
+    "זכויות",
+    "לתגובות והערות",
+    "סרטון תדמית"
+  ],
+  "vision_table_titles": [],
+  "vision_figure_count": 2,
+  "full_text": "יוצא לאור ע״י\nכתיבה ועריכה\nייעוץ והכוונה\nהפקה והבאה לדפוס\nיוצא לאור ע״י\nהרבנות הצבאית הראשית, ענף כשרות\nכתיבה ועריכה\nרס״ן במיל׳ הרב אברהם יוסף שוורץ\nסגן במיל׳ יניב אריכא\nייעוץ והכוונה\nאל״ם הרב חיים ויסברג - רמ״ח הרבנות הצבאית\nסא״ל הרב שמואל ערד - רע״ן כשרות\nרנ״ג יונתן סאלם - רב נגדים חילי\nהפקה והבאה לדפוס\nמדור כשרות חוץ\nרס״ן הרב איתמר סיאני - רמ״ד כשרות חוץ\nרס״ב ינון יעקב\nזכויות\nה׳תשפ״ו\n© כל הזכויות שמורות\nניתן לשכפל לצרכי לימוד באישור\nלתגובות והערות\nkashrutchoz@gmail.com\nסרטון תדמית\nלצפייה בסרטון תדמית של ענף כשרות, סרוק את הברקוד.\nלצפייה בסרטון תדמית של ענף כשרות, סרוק את הברקוד.\nה׳תשפ״ו שנת ההוצאה"
+}

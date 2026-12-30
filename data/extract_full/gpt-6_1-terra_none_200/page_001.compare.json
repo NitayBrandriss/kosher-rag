@@ -1,0 +1,45 @@
+{
+  "page": 1,
+  "png": "data/pages/page_001.png",
+  "image_size": [
+    1166,
+    1654
+  ],
+  "dpi": 200,
+  "pymupdf_chars": 41,
+  "pymupdf_letters": 31,
+  "vision_chars": 103,
+  "vision_letters": 83,
+  "shared_numbers": [],
+  "only_pymupdf_numbers": [],
+  "only_vision_numbers": [],
+  "word_diff": {
+    "only_pymupdf": [],
+    "only_vision": [
+      "ענף",
+      "הצבאית",
+      "הראשית",
+      "הרבנות"
+    ],
+    "count_gaps": [
+      {
+        "token": "כשרות",
+        "pymupdf": 2,
+        "vision": 4
+      }
+    ],
+    "pymupdf_token_count": 8,
+    "vision_token_count": 18
+  },
+  "vision_notes": "",
+  "vision_headings": [
+    "מדריך השגחת כשרות בצה\"ל",
+    "הרבנות הצבאית הראשית",
+    "ענף כשרות",
+    "כשרות - זה מקצוע"
+  ],
+  "vision_card_titles": [],
+  "vision_table_titles": [],
+  "vision_figure_count": 2,
+  "full_text": "מדריך השגחת כשרות בצה\"ל\nהרבנות הצבאית הראשית\nענף כשרות\nכשרות - זה מקצוע\nהרבנות הצבאית הראשית, ענף כשרות"
+}

@@ -1,0 +1,99 @@
+{
+  "page": 86,
+  "png": "data/pages/page_086.png",
+  "image_size": [
+    1166,
+    1654
+  ],
+  "dpi": 200,
+  "pymupdf_chars": 404,
+  "pymupdf_letters": 318,
+  "vision_chars": 491,
+  "vision_letters": 396,
+  "shared_numbers": [],
+  "only_pymupdf_numbers": [],
+  "only_vision_numbers": [
+    "86"
+  ],
+  "word_diff": {
+    "only_pymupdf": [],
+    "only_vision": [
+      "מספר",
+      "העמוד"
+    ],
+    "count_gaps": [
+      {
+        "token": "ללא",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "בלגי",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "וופל",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "סבתא",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "הקצפה",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "להכנת",
+        "pymupdf": 2,
+        "vision": 4
+      },
+      {
+        "token": "מכונה",
+        "pymupdf": 2,
+        "vision": 4
+      },
+      {
+        "token": "מכונת",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "שערות",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "אספרסו",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "פנקייק",
+        "pymupdf": 1,
+        "vision": 2
+      }
+    ],
+    "pymupdf_token_count": 74,
+    "vision_token_count": 89
+  },
+  "vision_notes": "",
+  "vision_headings": [
+    "מדריך השגחת כשרות בצה״ל",
+    "מכונה להכנת פנקייק/וופל בלגי",
+    "מכונה להכנת שערות סבתא",
+    "מכונת אספרסו ללא הקצפה"
+  ],
+  "vision_card_titles": [
+    "מכונה להכנת פנקייק/וופל בלגי",
+    "מכונה להכנת שערות סבתא",
+    "מכונת אספרסו ללא הקצפה"
+  ],
+  "vision_table_titles": [],
+  "vision_figure_count": 3,
+  "full_text": "מדריך השגחת כשרות בצה״ל\nמכונה להכנת פנקייק/וופל בלגי\nמכונה להכנת שערות סבתא\nמכונת אספרסו ללא הקצפה\nמכונה להכנת פנקייק/וופל בלגי\nהוראות אפיון: פרווה בלבד. סימון באמצעות מדבקה בהתאם לאפיון במקום בולט לעין.\nהנחיות לשבת ויו״ט: אין להשתמש בשבת ויו״ט.\nמכונה להכנת שערות סבתא\nהוראות אפיון: פרווה. סימון באמצעות מדבקה בהתאם לאפיון במקום בולט לעין.\nהנחיות לשבת ויו״ט: אין להשתמש בשבת ויו״ט.\nמכונת אספרסו ללא הקצפה\nהוראות אפיון: אין צורך בסימון.\nהנחיות לשבת ויו״ט: אין להשתמש בשבת ויו״ט.\n86 מספר העמוד"
+}

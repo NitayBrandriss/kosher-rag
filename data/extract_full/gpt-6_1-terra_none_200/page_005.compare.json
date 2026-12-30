@@ -1,0 +1,797 @@
+{
+  "page": 5,
+  "png": "data/pages/page_005.png",
+  "image_size": [
+    1166,
+    1654
+  ],
+  "dpi": 200,
+  "pymupdf_chars": 1770,
+  "pymupdf_letters": 743,
+  "vision_chars": 1819,
+  "vision_letters": 1469,
+  "shared_numbers": [
+    "6",
+    "8",
+    "9",
+    "10",
+    "12",
+    "13",
+    "14",
+    "15",
+    "30",
+    "33",
+    "35",
+    "36",
+    "37",
+    "39",
+    "40",
+    "41",
+    "42",
+    "44",
+    "45",
+    "46",
+    "101",
+    "103",
+    "105",
+    "106",
+    "107",
+    "109",
+    "110",
+    "113",
+    "114",
+    "115",
+    "116",
+    "117",
+    "118",
+    "126",
+    "129",
+    "131",
+    "132",
+    "134"
+  ],
+  "only_pymupdf_numbers": [],
+  "only_vision_numbers": [
+    "5"
+  ],
+  "word_diff": {
+    "only_pymupdf": [],
+    "only_vision": [
+      "מספר",
+      "העמוד"
+    ],
+    "count_gaps": [
+      {
+        "token": "6",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "8",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "9",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "ח",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "ן",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "ש",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "10",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "12",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "13",
+        "pymupdf": 2,
+        "vision": 4
+      },
+      {
+        "token": "14",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "15",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "30",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "33",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "35",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "36",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "37",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "39",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "40",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "41",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "42",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "44",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "45",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "46",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "רמ",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "רע",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "101",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "103",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "105",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "106",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "107",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "109",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "110",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "113",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "114",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "115",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "116",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "117",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "118",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "126",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "129",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "131",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "132",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "134",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "אור",
+        "pymupdf": 2,
+        "vision": 4
+      },
+      {
+        "token": "דבר",
+        "pymupdf": 3,
+        "vision": 6
+      },
+      {
+        "token": "הבט",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "החג",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "חדר",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "חוץ",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "חלב",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "חלה",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "טוב",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "יום",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "כלי",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "נפה",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "ענף",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "פתח",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "רכש",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "שבת",
+        "pymupdf": 2,
+        "vision": 4
+      },
+      {
+        "token": "אוכל",
+        "pymupdf": 4,
+        "vision": 8
+      },
+      {
+        "token": "הגלם",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "השנה",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "וחדר",
+        "pymupdf": 2,
+        "vision": 4
+      },
+      {
+        "token": "וכלי",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "וקמח",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "יומן",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "כלים",
+        "pymupdf": 3,
+        "vision": 6
+      },
+      {
+        "token": "לילה",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "לינת",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "מזון",
+        "pymupdf": 5,
+        "vision": 10
+      },
+      {
+        "token": "מטבח",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "משטח",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "נהלי",
+        "pymupdf": 3,
+        "vision": 6
+      },
+      {
+        "token": "קבלת",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "אחסון",
+        "pymupdf": 2,
+        "vision": 4
+      },
+      {
+        "token": "אפיון",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "בדיקת",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "בישול",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "בכלים",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "במזון",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "במטבח",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "ברירה",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "גזרות",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "דגשים",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "הסעדה",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "הפרשת",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "ולחדר",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "חומרי",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "חרקים",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "טבילת",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "טיפול",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "ישראל",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "כשרות",
+        "pymupdf": 10,
+        "vision": 19
+      },
+      {
+        "token": "להכנת",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "למטבח",
+        "pymupdf": 3,
+        "vision": 6
+      },
+      {
+        "token": "למעגל",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "לקראת",
+        "pymupdf": 2,
+        "vision": 4
+      },
+      {
+        "token": "מוצרי",
+        "pymupdf": 2,
+        "vision": 4
+      },
+      {
+        "token": "מחברת",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "מטלות",
+        "pymupdf": 2,
+        "vision": 4
+      },
+      {
+        "token": "מכונת",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "מסעדה",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "משגיח",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "ניידת",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "עירוב",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "רשימת",
+        "pymupdf": 3,
+        "vision": 6
+      },
+      {
+        "token": "שולחן",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "שטיפת",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "שימוש",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "שכירת",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "תפקיד",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "אינדקס",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "הוראות",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "הכשרות",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "הרבנות",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "ודוכני",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "וסימון",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "חשמלית",
+        "pymupdf": 2,
+        "vision": 4
+      },
+      {
+        "token": "כוורות",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "לביצוע",
+        "pymupdf": 2,
+        "vision": 4
+      },
+      {
+        "token": "להימצא",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "למשגיח",
+        "pymupdf": 2,
+        "vision": 4
+      },
+      {
+        "token": "מצויים",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "נספחים",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "סרטוני",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "צמחיים",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "קטניות",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "שילוטי",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "שנטרפו",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "בתחליפי",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "העשויים",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "מיוחדים",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "פודטראק",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "תבשילין",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "לאירועים",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "ומטבחונים",
+        "pymupdf": 1,
+        "vision": 2
+      }
+    ],
+    "pymupdf_token_count": 180,
+    "vision_token_count": 354
+  },
+  "vision_notes": "",
+  "vision_headings": [
+    "מדריך השגחת כשרות בצה״ל",
+    "תוכן עניינים"
+  ],
+  "vision_card_titles": [
+    "דבר רמ״ח הרבנות",
+    "דבר רע״ן כשרות",
+    "פתח דבר",
+    "תפקיד משגיח הכשרות",
+    "כשרות חומרי הגלם",
+    "רכש חוץ",
+    "אחסון מוצרי מזון",
+    "חרקים מצויים העשויים להימצא במזון",
+    "בדיקת מוצרי מזון",
+    "מכונת ברירה חשמלית",
+    "נפה חשמלית",
+    "שולחן אור/משטח אור",
+    "אחסון קטניות וקמח",
+    "הוראות כשרות להכנת מזון במטבח",
+    "לינת לילה",
+    "שימוש בתחליפי חלב צמחיים",
+    "בישול ישראל",
+    "הפרשת חלה",
+    "נהלי כשרות למטבח ולחדר אוכל",
+    "טבילת כלים",
+    "אפיון וסימון כלי מטבח וכלי חדר אוכל",
+    "שטיפת כלים",
+    "טיפול בכלים שנטרפו",
+    "שכירת כלים לאירועים",
+    "קבלת מזון מחברת הסעדה",
+    "נהלי שבת למטבח וחדר אוכל",
+    "רשימת מטלות למשגיח כשרות לביצוע לקראת שבת",
+    "נהלי יום טוב למטבח וחדר אוכל",
+    "דגשים מיוחדים למעגל השנה",
+    "רשימת מטלות למשגיח כשרות לביצוע לקראת החג",
+    "עירוב תבשילין",
+    "שילוטי כשרות",
+    "יומן כשרות",
+    "גזרות הבט״ש ומטבחונים",
+    "כוורות ודוכני מזון",
+    "מסעדה ניידת (פודטראק)",
+    "רשימת סרטוני ענף כשרות",
+    "אינדקס",
+    "נספחים"
+  ],
+  "vision_table_titles": [],
+  "vision_figure_count": 0,
+  "full_text": "מדריך השגחת כשרות בצה״ל\nתוכן עניינים\nדבר רמ״ח הרבנות\n6\nדבר רע״ן כשרות\n8\nפתח דבר\n9\nתפקיד משגיח הכשרות\n10\nכשרות חומרי הגלם\n12\nרכש חוץ\n13\nאחסון מוצרי מזון\n13\nחרקים מצויים העשויים להימצא במזון\n14\nבדיקת מוצרי מזון\n15\nמכונת ברירה חשמלית\n30\nנפה חשמלית\n33\nשולחן אור/משטח אור\n35\nאחסון קטניות וקמח\n36\nהוראות כשרות להכנת מזון במטבח\n37\nלינת לילה\n39\nשימוש בתחליפי חלב צמחיים\n40\nבישול ישראל\n41\nהפרשת חלה\n42\nנהלי כשרות למטבח ולחדר אוכל\n44\nטבילת כלים\n45\nאפיון וסימון כלי מטבח וכלי חדר אוכל\n46\nשטיפת כלים\n101\nטיפול בכלים שנטרפו\n103\nשכירת כלים לאירועים\n105\nקבלת מזון מחברת הסעדה\n106\nנהלי שבת למטבח וחדר אוכל\n107\nרשימת מטלות למשגיח כשרות לביצוע לקראת שבת\n109\nנהלי יום טוב למטבח וחדר אוכל\n110\nדגשים מיוחדים למעגל השנה\n113\nרשימת מטלות למשגיח כשרות לביצוע לקראת החג\n114\nעירוב תבשילין\n115\nשילוטי כשרות\n116\nיומן כשרות\n117\nגזרות הבט״ש ומטבחונים\n118\nכוורות ודוכני מזון\n126\nמסעדה ניידת (פודטראק)\n129\nרשימת סרטוני ענף כשרות\n131\nאינדקס\n132\nנספחים\n134\n5 מספר העמוד\n6 דבר רמ״ח הרבנות\n8 דבר רע״ן כשרות\n9 פתח דבר\n10 תפקיד משגיח הכשרות\n12 כשרות חומרי הגלם\n13 רכש חוץ\n13 אחסון מוצרי מזון\n14 חרקים מצויים העשויים להימצא במזון\n15 בדיקת מוצרי מזון\n30 מכונת ברירה חשמלית\n33 נפה חשמלית\n35 שולחן אור/משטח אור\n36 אחסון קטניות וקמח\n37 הוראות כשרות להכנת מזון במטבח\n39 לינת לילה\n40 שימוש בתחליפי חלב צמחיים\n41 בישול ישראל\n42 הפרשת חלה\n44 נהלי כשרות למטבח ולחדר אוכל\n45 טבילת כלים\n46 אפיון וסימון כלי מטבח וכלי חדר אוכל\n101 שטיפת כלים\n103 טיפול בכלים שנטרפו\n105 שכירת כלים לאירועים\n106 קבלת מזון מחברת הסעדה\n107 נהלי שבת למטבח וחדר אוכל\n109 רשימת מטלות למשגיח כשרות לביצוע לקראת שבת\n110 נהלי יום טוב למטבח וחדר אוכל\n113 דגשים מיוחדים למעגל השנה\n114 רשימת מטלות למשגיח כשרות לביצוע לקראת החג\n115 עירוב תבשילין\n116 שילוטי כשרות\n117 יומן כשרות\n118 גזרות הבט״ש ומטבחונים\n126 כוורות ודוכני מזון\n129 מסעדה ניידת (פודטראק)\n131 רשימת סרטוני ענף כשרות\n132 אינדקס\n134 נספחים"
+}

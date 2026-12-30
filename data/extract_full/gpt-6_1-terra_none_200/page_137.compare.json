@@ -1,0 +1,44 @@
+{
+  "page": 137,
+  "png": "data/pages/page_137.png",
+  "image_size": [
+    1166,
+    1654
+  ],
+  "dpi": 200,
+  "pymupdf_chars": 240,
+  "pymupdf_letters": 177,
+  "vision_chars": 241,
+  "vision_letters": 196,
+  "shared_numbers": [],
+  "only_pymupdf_numbers": [],
+  "only_vision_numbers": [],
+  "word_diff": {
+    "only_pymupdf": [],
+    "only_vision": [],
+    "count_gaps": [
+      {
+        "token": "תודה",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "וברכה",
+        "pymupdf": 1,
+        "vision": 2
+      }
+    ],
+    "pymupdf_token_count": 50,
+    "vision_token_count": 52
+  },
+  "vision_notes": "",
+  "vision_headings": [
+    "תודה וברכה"
+  ],
+  "vision_card_titles": [
+    "תודה וברכה"
+  ],
+  "vision_table_titles": [],
+  "vision_figure_count": 0,
+  "full_text": "תודה וברכה\nתודה וברכה\nלכל מי שעזר וסייע בעצה ותבונה במהלך כתיבת ועריכת המדריך.\nסא״ל הרב רוני רקח\nרס״ן הרב איתמר אבישי\nאע״צ הרב שאול דרהין\nסרן במיל׳ הרב חננאל כהן\nרנ״ג במיל׳ צבי ויינשטיין\nרנ״ג במיל׳ אילן מלכה\nרס״ב ינון יעקב\nרס״מ אברהם ורשבסקי"
+}

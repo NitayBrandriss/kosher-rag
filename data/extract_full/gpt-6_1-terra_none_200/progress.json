@@ -1,0 +1,3633 @@
+{
+  "model": "gpt-6.1-terra",
+  "effort": "none",
+  "dpi": 200,
+  "detail": "original",
+  "cost_cap_usd": 2.0,
+  "pages": {
+    "1": {
+      "page": 1,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 2905,
+        "cached_tokens": 0,
+        "output_tokens": 119,
+        "reasoning_tokens": 0,
+        "usd": 0.0035
+      },
+      "elapsed_sec": 5.58,
+      "detail": "original",
+      "only_vision": [
+        "ענף",
+        "הצבאית",
+        "הראשית",
+        "הרבנות"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [],
+      "usd": 0.0035
+    },
+    "10": {
+      "status": "ok",
+      "reused_sample": true,
+      "usd": 0.0,
+      "sample_usd": 0.005417,
+      "elapsed_sec": 0
+    },
+    "14": {
+      "status": "ok",
+      "reused_sample": true,
+      "usd": 0.0,
+      "sample_usd": 0.006484,
+      "elapsed_sec": 0
+    },
+    "33": {
+      "status": "ok",
+      "reused_sample": true,
+      "usd": 0.0,
+      "sample_usd": 0.006707,
+      "elapsed_sec": 0
+    },
+    "43": {
+      "status": "ok",
+      "reused_sample": true,
+      "usd": 0.0,
+      "sample_usd": 0.008044,
+      "elapsed_sec": 0
+    },
+    "60": {
+      "status": "ok",
+      "reused_sample": true,
+      "usd": 0.0,
+      "sample_usd": 0.005034,
+      "elapsed_sec": 0
+    },
+    "134": {
+      "status": "ok",
+      "reused_sample": true,
+      "usd": 0.0,
+      "sample_usd": 0.00891,
+      "elapsed_sec": 0
+    },
+    "2": {
+      "page": 2,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 2885,
+        "cached_tokens": 0,
+        "output_tokens": 44,
+        "reasoning_tokens": 0,
+        "usd": 0.003105
+      },
+      "elapsed_sec": 3.4,
+      "detail": "original",
+      "only_vision": [],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [],
+      "usd": 0.003105
+    },
+    "3": {
+      "page": 3,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 2922,
+        "cached_tokens": 0,
+        "output_tokens": 143,
+        "reasoning_tokens": 0,
+        "usd": 0.003637
+      },
+      "elapsed_sec": 5.07,
+      "detail": "original",
+      "only_vision": [
+        "ענף",
+        "המדריך",
+        "הצבאית",
+        "הראשית",
+        "הרבנות"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [],
+      "usd": 0.003637
+    },
+    "4": {
+      "page": 4,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3115,
+        "cached_tokens": 0,
+        "output_tokens": 408,
+        "reasoning_tokens": 0,
+        "usd": 0.005155
+      },
+      "elapsed_sec": 7.27,
+      "detail": "original",
+      "only_vision": [
+        "שנת",
+        "סרטון",
+        "ההוצאה",
+        "זכויות"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [],
+      "usd": 0.005155
+    },
+    "7": {
+      "page": 7,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3266,
+        "cached_tokens": 0,
+        "output_tokens": 405,
+        "reasoning_tokens": 0,
+        "usd": 0.005291
+      },
+      "elapsed_sec": 6.07,
+      "detail": "original",
+      "only_vision": [
+        "פרק",
+        "מספר",
+        "במקור",
+        "העמוד",
+        "הציטוט",
+        "פסוקים"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "7"
+      ],
+      "usd": 0.005291
+    },
+    "6": {
+      "page": 6,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3431,
+        "cached_tokens": 0,
+        "output_tokens": 594,
+        "reasoning_tokens": 0,
+        "usd": 0.006401
+      },
+      "elapsed_sec": 8.37,
+      "detail": "original",
+      "only_vision": [
+        "בספר",
+        "מספר",
+        "מקום",
+        "מראה",
+        "העמוד"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "6"
+      ],
+      "usd": 0.006401
+    },
+    "5": {
+      "page": 5,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3363,
+        "cached_tokens": 0,
+        "output_tokens": 1230,
+        "reasoning_tokens": 0,
+        "usd": 0.009513
+      },
+      "elapsed_sec": 15.28,
+      "detail": "original",
+      "only_vision": [
+        "מספר",
+        "העמוד"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "5"
+      ],
+      "usd": 0.009513
+    },
+    "9": {
+      "page": 9,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3270,
+        "cached_tokens": 0,
+        "output_tokens": 365,
+        "reasoning_tokens": 0,
+        "usd": 0.005095
+      },
+      "elapsed_sec": 5.75,
+      "detail": "original",
+      "only_vision": [
+        "מספר",
+        "העמוד",
+        "ענוים"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "9"
+      ],
+      "usd": 0.005095
+    },
+    "8": {
+      "page": 8,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3367,
+        "cached_tokens": 0,
+        "output_tokens": 519,
+        "reasoning_tokens": 0,
+        "usd": 0.005962
+      },
+      "elapsed_sec": 7.59,
+      "detail": "original",
+      "only_vision": [
+        "מספר",
+        "העמוד",
+        "לסגלי",
+        "והנהלים"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "8"
+      ],
+      "usd": 0.005962
+    },
+    "11": {
+      "page": 11,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3323,
+        "cached_tokens": 0,
+        "output_tokens": 499,
+        "reasoning_tokens": 0,
+        "usd": 0.005818
+      },
+      "elapsed_sec": 6.8,
+      "detail": "original",
+      "only_vision": [
+        "מספר",
+        "העמוד"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "11"
+      ],
+      "usd": 0.005818
+    },
+    "13": {
+      "page": 13,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3272,
+        "cached_tokens": 0,
+        "output_tokens": 997,
+        "reasoning_tokens": 0,
+        "usd": 0.008257
+      },
+      "elapsed_sec": 12.47,
+      "detail": "original",
+      "only_vision": [
+        "מספר",
+        "נוהל",
+        "סעיף",
+        "שמור",
+        "העמוד",
+        "מינימלי"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "13"
+      ],
+      "usd": 0.008257
+    },
+    "12": {
+      "page": 12,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3575,
+        "cached_tokens": 0,
+        "output_tokens": 1166,
+        "reasoning_tokens": 0,
+        "usd": 0.009405
+      },
+      "elapsed_sec": 14.74,
+      "detail": "original",
+      "only_vision": [
+        "10",
+        "בהם",
+        "מספר",
+        "סעיף",
+        "העמוד",
+        "שאסור",
+        "להשתמש",
+        "מוצרים"
+      ],
+      "only_pymupdf_numbers": [
+        "0"
+      ],
+      "only_vision_numbers": [
+        "10",
+        "12"
+      ],
+      "usd": 0.009405
+    },
+    "15": {
+      "page": 15,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3285,
+        "cached_tokens": 0,
+        "output_tokens": 662,
+        "reasoning_tokens": 0,
+        "usd": 0.006595
+      },
+      "elapsed_sec": 8.74,
+      "detail": "original",
+      "only_vision": [
+        "שבה",
+        "שיש",
+        "כמות",
+        "מספר",
+        "ברירת",
+        "העמוד",
+        "נוספת",
+        "בבדיקת",
+        "בברירת",
+        "החרקים",
+        "היבשים",
+        "שנמצאו"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "15"
+      ],
+      "usd": 0.006595
+    },
+    "18": {
+      "page": 18,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3097,
+        "cached_tokens": 0,
+        "output_tokens": 428,
+        "reasoning_tokens": 0,
+        "usd": 0.005237
+      },
+      "elapsed_sec": 6.34,
+      "detail": "original",
+      "only_vision": [
+        "500",
+        "מספר",
+        "משקל",
+        "אריזת",
+        "ברירת",
+        "העמוד",
+        "בגרמים",
+        "הזרעים",
+        "החרקים",
+        "המזוהים"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "18",
+        "500"
+      ],
+      "usd": 0.005237
+    },
+    "17": {
+      "page": 17,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3223,
+        "cached_tokens": 0,
+        "output_tokens": 561,
+        "reasoning_tokens": 0,
+        "usd": 0.006028
+      },
+      "elapsed_sec": 7.74,
+      "detail": "original",
+      "only_vision": [
+        "במש",
+        "גודל",
+        "מספר",
+        "העמוד",
+        "נוספת",
+        "שזוהו",
+        "החרקים",
+        "לניפוי",
+        "שנמצאו"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "17"
+      ],
+      "usd": 0.006028
+    },
+    "16": {
+      "page": 16,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3314,
+        "cached_tokens": 0,
+        "output_tokens": 686,
+        "reasoning_tokens": 0,
+        "usd": 0.006744
+      },
+      "elapsed_sec": 9.22,
+      "detail": "original",
+      "only_vision": [
+        "משך",
+        "נפח",
+        "שיש",
+        "ביחס",
+        "מספר",
+        "העמוד",
+        "לכמות",
+        "שזוהו",
+        "שנמצא",
+        "בתחילה",
+        "החרקים",
+        "שנבררה"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "16"
+      ],
+      "usd": 0.006744
+    },
+    "19": {
+      "page": 19,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3207,
+        "cached_tokens": 0,
+        "output_tokens": 548,
+        "reasoning_tokens": 0,
+        "usd": 0.005947
+      },
+      "elapsed_sec": 7.78,
+      "detail": "original",
+      "only_vision": [
+        "ביחס",
+        "מספר",
+        "העמוד",
+        "השריה",
+        "חלוקת",
+        "לכמות",
+        "שיעור",
+        "שניים",
+        "לבדיקה"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "19"
+      ],
+      "usd": 0.005947
+    },
+    "20": {
+      "page": 20,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3278,
+        "cached_tokens": 0,
+        "output_tokens": 538,
+        "reasoning_tokens": 0,
+        "usd": 0.005968
+      },
+      "elapsed_sec": 7.6,
+      "detail": "original",
+      "only_vision": [
+        "מספר",
+        "עובי",
+        "העמוד",
+        "בחבילת"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "20"
+      ],
+      "usd": 0.005968
+    },
+    "21": {
+      "page": 21,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3252,
+        "cached_tokens": 0,
+        "output_tokens": 601,
+        "reasoning_tokens": 0,
+        "usd": 0.006257
+      },
+      "elapsed_sec": 8.15,
+      "detail": "original",
+      "only_vision": [
+        "מספר",
+        "העמוד"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "21"
+      ],
+      "usd": 0.006257
+    },
+    "22": {
+      "page": 22,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3191,
+        "cached_tokens": 0,
+        "output_tokens": 449,
+        "reasoning_tokens": 0,
+        "usd": 0.005436
+      },
+      "elapsed_sec": 6.34,
+      "detail": "original",
+      "only_vision": [
+        "מספר",
+        "העמוד",
+        "בחבילת"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "22"
+      ],
+      "usd": 0.005436
+    },
+    "24": {
+      "page": 24,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3109,
+        "cached_tokens": 0,
+        "output_tokens": 421,
+        "reasoning_tokens": 0,
+        "usd": 0.005214
+      },
+      "elapsed_sec": 6.2,
+      "detail": "original",
+      "only_vision": [
+        "מספר",
+        "העמוד"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "24"
+      ],
+      "usd": 0.005214
+    },
+    "23": {
+      "page": 23,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3324,
+        "cached_tokens": 0,
+        "output_tokens": 600,
+        "reasoning_tokens": 0,
+        "usd": 0.006324
+      },
+      "elapsed_sec": 8.18,
+      "detail": "original",
+      "only_vision": [
+        "מספר",
+        "העמוד",
+        "בחבילת"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "23"
+      ],
+      "usd": 0.006324
+    },
+    "25": {
+      "page": 25,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3206,
+        "cached_tokens": 0,
+        "output_tokens": 475,
+        "reasoning_tokens": 0,
+        "usd": 0.005581
+      },
+      "elapsed_sec": 7.05,
+      "detail": "original",
+      "only_vision": [
+        "מספר",
+        "העמוד"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "25"
+      ],
+      "usd": 0.005581
+    },
+    "26": {
+      "page": 26,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3098,
+        "cached_tokens": 0,
+        "output_tokens": 318,
+        "reasoning_tokens": 0,
+        "usd": 0.004688
+      },
+      "elapsed_sec": 5.09,
+      "detail": "original",
+      "only_vision": [
+        "מספר",
+        "העמוד"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "26"
+      ],
+      "usd": 0.004688
+    },
+    "27": {
+      "page": 27,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3182,
+        "cached_tokens": 0,
+        "output_tokens": 429,
+        "reasoning_tokens": 0,
+        "usd": 0.005327
+      },
+      "elapsed_sec": 6.35,
+      "detail": "original",
+      "only_vision": [
+        "מספר",
+        "העמוד",
+        "הקשיו",
+        "לבדיקה"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "27"
+      ],
+      "usd": 0.005327
+    },
+    "29": {
+      "page": 29,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3088,
+        "cached_tokens": 0,
+        "output_tokens": 355,
+        "reasoning_tokens": 0,
+        "usd": 0.004863
+      },
+      "elapsed_sec": 5.76,
+      "detail": "original",
+      "only_vision": [
+        "מספר",
+        "העמוד"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "29"
+      ],
+      "usd": 0.004863
+    },
+    "28": {
+      "page": 28,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3184,
+        "cached_tokens": 0,
+        "output_tokens": 457,
+        "reasoning_tokens": 0,
+        "usd": 0.005469
+      },
+      "elapsed_sec": 6.66,
+      "detail": "original",
+      "only_vision": [
+        "משך",
+        "מספר",
+        "בדקות",
+        "העמוד",
+        "השריית",
+        "הצימוקים"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "28"
+      ],
+      "usd": 0.005469
+    },
+    "30": {
+      "page": 30,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3419,
+        "cached_tokens": 0,
+        "output_tokens": 745,
+        "reasoning_tokens": 0,
+        "usd": 0.007144
+      },
+      "elapsed_sec": 10.03,
+      "detail": "original",
+      "only_vision": [
+        "של",
+        "שלב",
+        "מספר",
+        "סעיף",
+        "במצבת",
+        "העמוד",
+        "יומית",
+        "נדרשת",
+        "צריכה",
+        "ההפרדה",
+        "היחידה",
+        "יחידות"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "2",
+        "3",
+        "10",
+        "30",
+        "500"
+      ],
+      "usd": 0.007144
+    },
+    "31": {
+      "page": 31,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3565,
+        "cached_tokens": 0,
+        "output_tokens": 1038,
+        "reasoning_tokens": 0,
+        "usd": 0.008755
+      },
+      "elapsed_sec": 13.08,
+      "detail": "original",
+      "only_vision": [
+        "חדר",
+        "מספר",
+        "סעיף",
+        "בדיקת",
+        "הוראת",
+        "העברת",
+        "העמוד",
+        "התאמת",
+        "האוויר",
+        "המכונה",
+        "תקינות"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "31"
+      ],
+      "usd": 0.008755
+    },
+    "32": {
+      "page": 32,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3514,
+        "cached_tokens": 0,
+        "output_tokens": 1083,
+        "reasoning_tokens": 0,
+        "usd": 0.008929
+      },
+      "elapsed_sec": 13.42,
+      "detail": "original",
+      "only_vision": [
+        "10",
+        "11",
+        "12",
+        "פח",
+        "בזמן",
+        "בכלי",
+        "הנחת",
+        "מספר",
+        "סעיף",
+        "בדיקה",
+        "בדיקת",
+        "החלפת"
+      ],
+      "only_pymupdf_numbers": [
+        "0"
+      ],
+      "only_vision_numbers": [
+        "10",
+        "11",
+        "12",
+        "32"
+      ],
+      "usd": 0.008929
+    },
+    "34": {
+      "page": 34,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3255,
+        "cached_tokens": 0,
+        "output_tokens": 842,
+        "reasoning_tokens": 0,
+        "usd": 0.007465
+      },
+      "elapsed_sec": 10.95,
+      "detail": "original",
+      "only_vision": [
+        "10",
+        "סוג",
+        "בלחץ",
+        "מספר",
+        "מפנה",
+        "סעיף",
+        "אמצעי",
+        "האיור",
+        "הוראת",
+        "המסכה",
+        "המסנן",
+        "העמוד"
+      ],
+      "only_pymupdf_numbers": [
+        "0"
+      ],
+      "only_vision_numbers": [
+        "10",
+        "34",
+        "50",
+        "595622158"
+      ],
+      "usd": 0.007465
+    },
+    "35": {
+      "page": 35,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3097,
+        "cached_tokens": 0,
+        "output_tokens": 390,
+        "reasoning_tokens": 0,
+        "usd": 0.005047
+      },
+      "elapsed_sec": 5.82,
+      "detail": "original",
+      "only_vision": [
+        "מספר",
+        "העמוד",
+        "במכונה",
+        "ובורגול"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "35"
+      ],
+      "usd": 0.005047
+    },
+    "36": {
+      "page": 36,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3535,
+        "cached_tokens": 0,
+        "output_tokens": 887,
+        "reasoning_tokens": 0,
+        "usd": 0.00797
+      },
+      "elapsed_sec": 11.25,
+      "detail": "original",
+      "only_vision": [
+        "מספר",
+        "סעיף",
+        "בדיקת",
+        "העמוד",
+        "למזון",
+        "פתיחת"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "36"
+      ],
+      "usd": 0.00797
+    },
+    "38": {
+      "page": 38,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3423,
+        "cached_tokens": 0,
+        "output_tokens": 742,
+        "reasoning_tokens": 0,
+        "usd": 0.007133
+      },
+      "elapsed_sec": 9.94,
+      "detail": "original",
+      "only_vision": [
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "מספר",
+        "סעיף",
+        "בדיקת",
+        "העמוד",
+        "בשריים"
+      ],
+      "only_pymupdf_numbers": [
+        "1",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "only_vision_numbers": [
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "38"
+      ],
+      "usd": 0.007133
+    },
+    "37": {
+      "page": 37,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3625,
+        "cached_tokens": 0,
+        "output_tokens": 1130,
+        "reasoning_tokens": 0,
+        "usd": 0.009275
+      },
+      "elapsed_sec": 14.23,
+      "detail": "original",
+      "only_vision": [
+        "10",
+        "11",
+        "12",
+        "20",
+        "שני",
+        "גובה",
+        "ובשר",
+        "מספר",
+        "סעיף",
+        "אפיית",
+        "העמוד",
+        "טיגון"
+      ],
+      "only_pymupdf_numbers": [
+        "0",
+        "02"
+      ],
+      "only_vision_numbers": [
+        "10",
+        "11",
+        "12",
+        "20",
+        "37"
+      ],
+      "usd": 0.009275
+    },
+    "39": {
+      "page": 39,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3141,
+        "cached_tokens": 0,
+        "output_tokens": 451,
+        "reasoning_tokens": 0,
+        "usd": 0.005396
+      },
+      "elapsed_sec": 6.75,
+      "detail": "original",
+      "only_vision": [
+        "של",
+        "מספר",
+        "סעיף",
+        "העמוד",
+        "השיעור",
+        "המינימלי"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "39"
+      ],
+      "usd": 0.005396
+    },
+    "40": {
+      "page": 40,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3433,
+        "cached_tokens": 0,
+        "output_tokens": 749,
+        "reasoning_tokens": 0,
+        "usd": 0.007178
+      },
+      "elapsed_sec": 9.92,
+      "detail": "original",
+      "only_vision": [
+        "הגשת",
+        "מספר",
+        "סעיף",
+        "בישול",
+        "העמוד",
+        "הקרמה",
+        "ושימוש"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "40"
+      ],
+      "usd": 0.007178
+    },
+    "41": {
+      "page": 41,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3357,
+        "cached_tokens": 0,
+        "output_tokens": 588,
+        "reasoning_tokens": 0,
+        "usd": 0.006297
+      },
+      "elapsed_sec": 7.98,
+      "detail": "original",
+      "only_vision": [
+        "מספר",
+        "סעיף",
+        "היעדר",
+        "העמוד",
+        "אחריות",
+        "הטבחים",
+        "פעולות",
+        "היהודים",
+        "שיבוצעו"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "41"
+      ],
+      "usd": 0.006297
+    },
+    "42": {
+      "page": 42,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3651,
+        "cached_tokens": 0,
+        "output_tokens": 1052,
+        "reasoning_tokens": 0,
+        "usd": 0.008911
+      },
+      "elapsed_sec": 13.41,
+      "detail": "original",
+      "only_vision": [
+        "אתה",
+        "שני",
+        "שתי",
+        "ברוך",
+        "לחלה",
+        "מספר",
+        "סעיף",
+        "בכמות",
+        "בסוגי",
+        "העמוד",
+        "מספרי",
+        "קדשנו"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "42",
+        "1200",
+        "1670"
+      ],
+      "usd": 0.008911
+    },
+    "45": {
+      "page": 45,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3674,
+        "cached_tokens": 0,
+        "output_tokens": 800,
+        "reasoning_tokens": 0,
+        "usd": 0.007674
+      },
+      "elapsed_sec": 10.24,
+      "detail": "original",
+      "only_vision": [
+        "10",
+        "אשר",
+        "אתה",
+        "לפי",
+        "סוג",
+        "ברוך",
+        "הסרת",
+        "מבצע",
+        "סעיף",
+        "אחסון",
+        "הברכה",
+        "העמוד"
+      ],
+      "only_pymupdf_numbers": [
+        "0"
+      ],
+      "only_vision_numbers": [
+        "10",
+        "45"
+      ],
+      "usd": 0.007674
+    },
+    "44": {
+      "page": 44,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3724,
+        "cached_tokens": 0,
+        "output_tokens": 1262,
+        "reasoning_tokens": 0,
+        "usd": 0.010034
+      },
+      "elapsed_sec": 15.27,
+      "detail": "original",
+      "only_vision": [
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "הגשת",
+        "מספר",
+        "סעיף",
+        "אחסון"
+      ],
+      "only_pymupdf_numbers": [
+        "0"
+      ],
+      "only_vision_numbers": [
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "44"
+      ],
+      "usd": 0.010034
+    },
+    "47": {
+      "page": 47,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3229,
+        "cached_tokens": 0,
+        "output_tokens": 469,
+        "reasoning_tokens": 0,
+        "usd": 0.005574
+      },
+      "elapsed_sec": 6.75,
+      "detail": "original",
+      "only_vision": [
+        "מספר",
+        "העמוד"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "47"
+      ],
+      "usd": 0.005574
+    },
+    "46": {
+      "page": 46,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3532,
+        "cached_tokens": 0,
+        "output_tokens": 1081,
+        "reasoning_tokens": 0,
+        "usd": 0.008937
+      },
+      "elapsed_sec": 13.32,
+      "detail": "original",
+      "only_vision": [
+        "מחבר",
+        "מספר",
+        "מראה",
+        "סעיף",
+        "אמצעי",
+        "העמוד",
+        "סימון",
+        "צבעים",
+        "שימוש"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "46"
+      ],
+      "usd": 0.008937
+    },
+    "48": {
+      "page": 48,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3305,
+        "cached_tokens": 0,
+        "output_tokens": 710,
+        "reasoning_tokens": 0,
+        "usd": 0.006855
+      },
+      "elapsed_sec": 9.7,
+      "detail": "original",
+      "only_vision": [
+        "שני",
+        "מספר",
+        "סעיף",
+        "העמוד",
+        "הפניה",
+        "חמישי",
+        "לאיור",
+        "ראשון",
+        "רביעי",
+        "שלישי",
+        "בהנחיות"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "48"
+      ],
+      "usd": 0.006855
+    },
+    "49": {
+      "page": 49,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3152,
+        "cached_tokens": 0,
+        "output_tokens": 532,
+        "reasoning_tokens": 0,
+        "usd": 0.005812
+      },
+      "elapsed_sec": 7.58,
+      "detail": "original",
+      "only_vision": [
+        "שני",
+        "מספר",
+        "סעיף",
+        "תנאי",
+        "בארון",
+        "העמוד",
+        "ראשון",
+        "שלישי",
+        "התנאים",
+        "סעיפים",
+        "המפרטים"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "49"
+      ],
+      "usd": 0.005812
+    },
+    "50": {
+      "page": 50,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3134,
+        "cached_tokens": 0,
+        "output_tokens": 411,
+        "reasoning_tokens": 0,
+        "usd": 0.005189
+      },
+      "elapsed_sec": 6.05,
+      "detail": "original",
+      "only_vision": [
+        "מספר",
+        "העמוד"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "50"
+      ],
+      "usd": 0.005189
+    },
+    "53": {
+      "page": 53,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3093,
+        "cached_tokens": 0,
+        "output_tokens": 349,
+        "reasoning_tokens": 0,
+        "usd": 0.004838
+      },
+      "elapsed_sec": 5.49,
+      "detail": "original",
+      "only_vision": [
+        "מספר",
+        "העמוד"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "53"
+      ],
+      "usd": 0.004838
+    },
+    "52": {
+      "page": 52,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3066,
+        "cached_tokens": 0,
+        "output_tokens": 355,
+        "reasoning_tokens": 0,
+        "usd": 0.004841
+      },
+      "elapsed_sec": 6.66,
+      "detail": "original",
+      "only_vision": [
+        "מספר",
+        "העמוד"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "52"
+      ],
+      "usd": 0.004841
+    },
+    "51": {
+      "page": 51,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3162,
+        "cached_tokens": 0,
+        "output_tokens": 472,
+        "reasoning_tokens": 0,
+        "usd": 0.005522
+      },
+      "elapsed_sec": 6.97,
+      "detail": "original",
+      "only_vision": [
+        "מספר",
+        "העמוד",
+        "לסימון",
+        "גסטרונום"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "51"
+      ],
+      "usd": 0.005522
+    },
+    "55": {
+      "page": 55,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3109,
+        "cached_tokens": 0,
+        "output_tokens": 376,
+        "reasoning_tokens": 0,
+        "usd": 0.004989
+      },
+      "elapsed_sec": 6.03,
+      "detail": "original",
+      "only_vision": [
+        "מספר",
+        "העמוד"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "55"
+      ],
+      "usd": 0.004989
+    },
+    "56": {
+      "page": 56,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3138,
+        "cached_tokens": 0,
+        "output_tokens": 393,
+        "reasoning_tokens": 0,
+        "usd": 0.005103
+      },
+      "elapsed_sec": 6.01,
+      "detail": "original",
+      "only_vision": [
+        "מספר",
+        "העמוד"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "56"
+      ],
+      "usd": 0.005103
+    },
+    "58": {
+      "page": 58,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3107,
+        "cached_tokens": 0,
+        "output_tokens": 384,
+        "reasoning_tokens": 0,
+        "usd": 0.005027
+      },
+      "elapsed_sec": 5.73,
+      "detail": "original",
+      "only_vision": [
+        "מספר",
+        "העמוד"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "58"
+      ],
+      "usd": 0.005027
+    },
+    "57": {
+      "page": 57,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3113,
+        "cached_tokens": 0,
+        "output_tokens": 395,
+        "reasoning_tokens": 0,
+        "usd": 0.005088
+      },
+      "elapsed_sec": 6.34,
+      "detail": "original",
+      "only_vision": [
+        "מספר",
+        "העמוד"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "57"
+      ],
+      "usd": 0.005088
+    },
+    "54": {
+      "page": 54,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3462,
+        "cached_tokens": 0,
+        "output_tokens": 988,
+        "reasoning_tokens": 0,
+        "usd": 0.008402
+      },
+      "elapsed_sec": 12.9,
+      "detail": "original",
+      "only_vision": [
+        "מספר",
+        "סעיף",
+        "העמוד",
+        "בהנחיות"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "54"
+      ],
+      "usd": 0.008402
+    },
+    "61": {
+      "page": 61,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3077,
+        "cached_tokens": 0,
+        "output_tokens": 313,
+        "reasoning_tokens": 0,
+        "usd": 0.004642
+      },
+      "elapsed_sec": 5.11,
+      "detail": "original",
+      "only_vision": [
+        "מספר",
+        "העמוד"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "61"
+      ],
+      "usd": 0.004642
+    },
+    "59": {
+      "page": 59,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3123,
+        "cached_tokens": 0,
+        "output_tokens": 400,
+        "reasoning_tokens": 0,
+        "usd": 0.005123
+      },
+      "elapsed_sec": 5.93,
+      "detail": "original",
+      "only_vision": [
+        "מספר",
+        "במזלג",
+        "העמוד",
+        "השיניים"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "59"
+      ],
+      "usd": 0.005123
+    },
+    "62": {
+      "page": 62,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3190,
+        "cached_tokens": 0,
+        "output_tokens": 449,
+        "reasoning_tokens": 0,
+        "usd": 0.005435
+      },
+      "elapsed_sec": 6.67,
+      "detail": "original",
+      "only_vision": [
+        "מספר",
+        "העמוד"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "62"
+      ],
+      "usd": 0.005435
+    },
+    "63": {
+      "page": 63,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3094,
+        "cached_tokens": 0,
+        "output_tokens": 406,
+        "reasoning_tokens": 0,
+        "usd": 0.005124
+      },
+      "elapsed_sec": 6.65,
+      "detail": "original",
+      "only_vision": [
+        "מספר",
+        "העמוד"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "63"
+      ],
+      "usd": 0.005124
+    },
+    "64": {
+      "page": 64,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3138,
+        "cached_tokens": 0,
+        "output_tokens": 419,
+        "reasoning_tokens": 0,
+        "usd": 0.005233
+      },
+      "elapsed_sec": 6.5,
+      "detail": "original",
+      "only_vision": [
+        "מספר",
+        "העמוד",
+        "למכונת"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "64"
+      ],
+      "usd": 0.005233
+    },
+    "65": {
+      "page": 65,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3207,
+        "cached_tokens": 0,
+        "output_tokens": 486,
+        "reasoning_tokens": 0,
+        "usd": 0.005637
+      },
+      "elapsed_sec": 6.81,
+      "detail": "original",
+      "only_vision": [
+        "מספר",
+        "העמוד"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "65"
+      ],
+      "usd": 0.005637
+    },
+    "66": {
+      "page": 66,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3140,
+        "cached_tokens": 0,
+        "output_tokens": 378,
+        "reasoning_tokens": 0,
+        "usd": 0.00503
+      },
+      "elapsed_sec": 5.85,
+      "detail": "original",
+      "only_vision": [
+        "מספר",
+        "העמוד"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "66"
+      ],
+      "usd": 0.00503
+    },
+    "67": {
+      "page": 67,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3281,
+        "cached_tokens": 0,
+        "output_tokens": 587,
+        "reasoning_tokens": 0,
+        "usd": 0.006216
+      },
+      "elapsed_sec": 8.03,
+      "detail": "original",
+      "only_vision": [
+        "שני",
+        "מספר",
+        "סעיף",
+        "העמוד",
+        "ראשון",
+        "בבדיקת"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "67"
+      ],
+      "usd": 0.006216
+    },
+    "68": {
+      "page": 68,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3328,
+        "cached_tokens": 0,
+        "output_tokens": 654,
+        "reasoning_tokens": 0,
+        "usd": 0.006598
+      },
+      "elapsed_sec": 8.83,
+      "detail": "original",
+      "only_vision": [
+        "מספר",
+        "בדיקת",
+        "העמוד",
+        "השפעת"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "68"
+      ],
+      "usd": 0.006598
+    },
+    "69": {
+      "page": 69,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3107,
+        "cached_tokens": 0,
+        "output_tokens": 457,
+        "reasoning_tokens": 0,
+        "usd": 0.005392
+      },
+      "elapsed_sec": 6.61,
+      "detail": "original",
+      "only_vision": [
+        "מספר",
+        "העמוד"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "69"
+      ],
+      "usd": 0.005392
+    },
+    "70": {
+      "page": 70,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3121,
+        "cached_tokens": 0,
+        "output_tokens": 408,
+        "reasoning_tokens": 0,
+        "usd": 0.005161
+      },
+      "elapsed_sec": 6.18,
+      "detail": "original",
+      "only_vision": [
+        "מספר",
+        "העמוד"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "70"
+      ],
+      "usd": 0.005161
+    },
+    "72": {
+      "page": 72,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3155,
+        "cached_tokens": 0,
+        "output_tokens": 422,
+        "reasoning_tokens": 0,
+        "usd": 0.005265
+      },
+      "elapsed_sec": 6.37,
+      "detail": "original",
+      "only_vision": [
+        "מספר",
+        "העמוד"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "72"
+      ],
+      "usd": 0.005265
+    },
+    "73": {
+      "page": 73,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3107,
+        "cached_tokens": 0,
+        "output_tokens": 361,
+        "reasoning_tokens": 0,
+        "usd": 0.004912
+      },
+      "elapsed_sec": 5.71,
+      "detail": "original",
+      "only_vision": [
+        "מספר",
+        "העמוד"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "73"
+      ],
+      "usd": 0.004912
+    },
+    "71": {
+      "page": 71,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3369,
+        "cached_tokens": 0,
+        "output_tokens": 969,
+        "reasoning_tokens": 0,
+        "usd": 0.008214
+      },
+      "elapsed_sec": 12.48,
+      "detail": "original",
+      "only_vision": [
+        "מספר",
+        "סעיף",
+        "העמוד",
+        "בהנחיות"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "71"
+      ],
+      "usd": 0.008214
+    },
+    "74": {
+      "page": 74,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3230,
+        "cached_tokens": 0,
+        "output_tokens": 477,
+        "reasoning_tokens": 0,
+        "usd": 0.005615
+      },
+      "elapsed_sec": 7.02,
+      "detail": "original",
+      "only_vision": [
+        "מספר",
+        "העמוד"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "74"
+      ],
+      "usd": 0.005615
+    },
+    "75": {
+      "page": 75,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3136,
+        "cached_tokens": 0,
+        "output_tokens": 372,
+        "reasoning_tokens": 0,
+        "usd": 0.004996
+      },
+      "elapsed_sec": 5.76,
+      "detail": "original",
+      "only_vision": [
+        "מספר",
+        "העמוד"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "75"
+      ],
+      "usd": 0.004996
+    },
+    "76": {
+      "page": 76,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3111,
+        "cached_tokens": 0,
+        "output_tokens": 370,
+        "reasoning_tokens": 0,
+        "usd": 0.004961
+      },
+      "elapsed_sec": 5.41,
+      "detail": "original",
+      "only_vision": [
+        "מספר",
+        "העמוד"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "76"
+      ],
+      "usd": 0.004961
+    },
+    "77": {
+      "page": 77,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3108,
+        "cached_tokens": 0,
+        "output_tokens": 413,
+        "reasoning_tokens": 0,
+        "usd": 0.005173
+      },
+      "elapsed_sec": 6.0,
+      "detail": "original",
+      "only_vision": [
+        "מספר",
+        "בשרית",
+        "העמוד",
+        "חלבית",
+        "בתבנית",
+        "החורים"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "77"
+      ],
+      "usd": 0.005173
+    },
+    "78": {
+      "page": 78,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3231,
+        "cached_tokens": 0,
+        "output_tokens": 496,
+        "reasoning_tokens": 0,
+        "usd": 0.005711
+      },
+      "elapsed_sec": 7.39,
+      "detail": "original",
+      "only_vision": [
+        "מספר",
+        "העמוד",
+        "התאים",
+        "החשמלי"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "78"
+      ],
+      "usd": 0.005711
+    },
+    "79": {
+      "page": 79,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3167,
+        "cached_tokens": 0,
+        "output_tokens": 459,
+        "reasoning_tokens": 0,
+        "usd": 0.005462
+      },
+      "elapsed_sec": 7.69,
+      "detail": "original",
+      "only_vision": [
+        "בבר",
+        "ללא",
+        "מספר",
+        "העמוד",
+        "הפעלת",
+        "ניתוק",
+        "וכיסוי"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "79"
+      ],
+      "usd": 0.005462
+    },
+    "80": {
+      "page": 80,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3063,
+        "cached_tokens": 0,
+        "output_tokens": 270,
+        "reasoning_tokens": 0,
+        "usd": 0.004413
+      },
+      "elapsed_sec": 4.78,
+      "detail": "original",
+      "only_vision": [
+        "מספר",
+        "העמוד"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "80"
+      ],
+      "usd": 0.004413
+    },
+    "82": {
+      "page": 82,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3163,
+        "cached_tokens": 0,
+        "output_tokens": 463,
+        "reasoning_tokens": 0,
+        "usd": 0.005478
+      },
+      "elapsed_sec": 6.57,
+      "detail": "original",
+      "only_vision": [
+        "מספר",
+        "העמוד"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "82"
+      ],
+      "usd": 0.005478
+    },
+    "83": {
+      "page": 83,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3194,
+        "cached_tokens": 0,
+        "output_tokens": 471,
+        "reasoning_tokens": 0,
+        "usd": 0.005549
+      },
+      "elapsed_sec": 7.03,
+      "detail": "original",
+      "only_vision": [
+        "מספר",
+        "העמוד"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "83"
+      ],
+      "usd": 0.005549
+    },
+    "81": {
+      "page": 81,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3447,
+        "cached_tokens": 0,
+        "output_tokens": 851,
+        "reasoning_tokens": 0,
+        "usd": 0.007702
+      },
+      "elapsed_sec": 11.29,
+      "detail": "original",
+      "only_vision": [
+        "שבת",
+        "שני",
+        "מספר",
+        "תנאי",
+        "העמוד",
+        "ראשון",
+        "שלישי",
+        "להעברת",
+        "לשימוש"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "81"
+      ],
+      "usd": 0.007702
+    },
+    "85": {
+      "page": 85,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3119,
+        "cached_tokens": 0,
+        "output_tokens": 412,
+        "reasoning_tokens": 0,
+        "usd": 0.005179
+      },
+      "elapsed_sec": 6.58,
+      "detail": "original",
+      "only_vision": [
+        "מספר",
+        "העמוד"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "85"
+      ],
+      "usd": 0.005179
+    },
+    "86": {
+      "page": 86,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3065,
+        "cached_tokens": 0,
+        "output_tokens": 361,
+        "reasoning_tokens": 0,
+        "usd": 0.00487
+      },
+      "elapsed_sec": 5.82,
+      "detail": "original",
+      "only_vision": [
+        "מספר",
+        "העמוד"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "86"
+      ],
+      "usd": 0.00487
+    },
+    "84": {
+      "page": 84,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3251,
+        "cached_tokens": 0,
+        "output_tokens": 698,
+        "reasoning_tokens": 0,
+        "usd": 0.006741
+      },
+      "elapsed_sec": 9.61,
+      "detail": "original",
+      "only_vision": [
+        "מספר",
+        "הנחיה",
+        "העמוד"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "84"
+      ],
+      "usd": 0.006741
+    },
+    "87": {
+      "page": 87,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3058,
+        "cached_tokens": 0,
+        "output_tokens": 299,
+        "reasoning_tokens": 0,
+        "usd": 0.004553
+      },
+      "elapsed_sec": 5.32,
+      "detail": "original",
+      "only_vision": [
+        "מספר",
+        "העמוד"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "87"
+      ],
+      "usd": 0.004553
+    },
+    "88": {
+      "page": 88,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3127,
+        "cached_tokens": 0,
+        "output_tokens": 344,
+        "reasoning_tokens": 0,
+        "usd": 0.004847
+      },
+      "elapsed_sec": 5.32,
+      "detail": "original",
+      "only_vision": [
+        "מספר",
+        "העמוד"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "88"
+      ],
+      "usd": 0.004847
+    },
+    "89": {
+      "page": 89,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3148,
+        "cached_tokens": 0,
+        "output_tokens": 458,
+        "reasoning_tokens": 0,
+        "usd": 0.005438
+      },
+      "elapsed_sec": 7.02,
+      "detail": "original",
+      "only_vision": [
+        "מספר",
+        "העמוד",
+        "בכותרת",
+        "הפרוסות"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "89"
+      ],
+      "usd": 0.005438
+    },
+    "91": {
+      "page": 91,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3103,
+        "cached_tokens": 0,
+        "output_tokens": 384,
+        "reasoning_tokens": 0,
+        "usd": 0.005023
+      },
+      "elapsed_sec": 5.78,
+      "detail": "original",
+      "only_vision": [
+        "מספר",
+        "העמוד"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "91"
+      ],
+      "usd": 0.005023
+    },
+    "92": {
+      "page": 92,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3080,
+        "cached_tokens": 0,
+        "output_tokens": 356,
+        "reasoning_tokens": 0,
+        "usd": 0.00486
+      },
+      "elapsed_sec": 5.67,
+      "detail": "original",
+      "only_vision": [
+        "מספר",
+        "העמוד"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "92"
+      ],
+      "usd": 0.00486
+    },
+    "90": {
+      "page": 90,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3449,
+        "cached_tokens": 0,
+        "output_tokens": 829,
+        "reasoning_tokens": 0,
+        "usd": 0.007594
+      },
+      "elapsed_sec": 11.03,
+      "detail": "original",
+      "only_vision": [
+        "מספר",
+        "סעיף",
+        "העמוד",
+        "בהנחיות"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "90"
+      ],
+      "usd": 0.007594
+    },
+    "93": {
+      "page": 93,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3214,
+        "cached_tokens": 0,
+        "output_tokens": 487,
+        "reasoning_tokens": 0,
+        "usd": 0.005649
+      },
+      "elapsed_sec": 7.09,
+      "detail": "original",
+      "only_vision": [
+        "מספר",
+        "העמוד"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "93"
+      ],
+      "usd": 0.005649
+    },
+    "94": {
+      "page": 94,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3103,
+        "cached_tokens": 0,
+        "output_tokens": 531,
+        "reasoning_tokens": 0,
+        "usd": 0.005758
+      },
+      "elapsed_sec": 7.78,
+      "detail": "original",
+      "only_vision": [
+        "מספר",
+        "העמוד"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "94"
+      ],
+      "usd": 0.005758
+    },
+    "96": {
+      "page": 96,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3155,
+        "cached_tokens": 0,
+        "output_tokens": 448,
+        "reasoning_tokens": 0,
+        "usd": 0.005395
+      },
+      "elapsed_sec": 6.99,
+      "detail": "original",
+      "only_vision": [
+        "מספר",
+        "העמוד"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "96"
+      ],
+      "usd": 0.005395
+    },
+    "95": {
+      "page": 95,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3558,
+        "cached_tokens": 0,
+        "output_tokens": 860,
+        "reasoning_tokens": 0,
+        "usd": 0.007858
+      },
+      "elapsed_sec": 11.05,
+      "detail": "original",
+      "only_vision": [
+        "מספר",
+        "העברה",
+        "העמוד",
+        "שימוש",
+        "תנאים",
+        "להעברת",
+        "לשימוש",
+        "מצטברים"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "95"
+      ],
+      "usd": 0.007858
+    },
+    "98": {
+      "page": 98,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3142,
+        "cached_tokens": 0,
+        "output_tokens": 413,
+        "reasoning_tokens": 0,
+        "usd": 0.005207
+      },
+      "elapsed_sec": 6.34,
+      "detail": "original",
+      "only_vision": [
+        "מספר",
+        "העמוד"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "98"
+      ],
+      "usd": 0.005207
+    },
+    "97": {
+      "page": 97,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3348,
+        "cached_tokens": 0,
+        "output_tokens": 717,
+        "reasoning_tokens": 0,
+        "usd": 0.006933
+      },
+      "elapsed_sec": 9.56,
+      "detail": "original",
+      "only_vision": [
+        "הנחת",
+        "מספר",
+        "העמוד",
+        "חיבור",
+        "יחידה",
+        "לפלטה"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "97"
+      ],
+      "usd": 0.006933
+    },
+    "99": {
+      "page": 99,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3080,
+        "cached_tokens": 0,
+        "output_tokens": 384,
+        "reasoning_tokens": 0,
+        "usd": 0.005
+      },
+      "elapsed_sec": 5.82,
+      "detail": "original",
+      "only_vision": [
+        "מספר",
+        "העמוד"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "99"
+      ],
+      "usd": 0.005
+    },
+    "100": {
+      "page": 100,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3124,
+        "cached_tokens": 0,
+        "output_tokens": 391,
+        "reasoning_tokens": 0,
+        "usd": 0.005079
+      },
+      "elapsed_sec": 5.82,
+      "detail": "original",
+      "only_vision": [
+        "מספר",
+        "העמוד"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "100"
+      ],
+      "usd": 0.005079
+    },
+    "102": {
+      "page": 102,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3207,
+        "cached_tokens": 0,
+        "output_tokens": 552,
+        "reasoning_tokens": 0,
+        "usd": 0.005967
+      },
+      "elapsed_sec": 7.72,
+      "detail": "original",
+      "only_vision": [
+        "40",
+        "יא",
+        "יב",
+        "שבה",
+        "מספר",
+        "ביותר",
+        "העמוד",
+        "בקירוב",
+        "המזערי",
+        "המאוחרת",
+        "המוקדמת",
+        "השטיפות"
+      ],
+      "only_pymupdf_numbers": [
+        "4"
+      ],
+      "only_vision_numbers": [
+        "40",
+        "102"
+      ],
+      "usd": 0.005967
+    },
+    "101": {
+      "page": 101,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3667,
+        "cached_tokens": 0,
+        "output_tokens": 1121,
+        "reasoning_tokens": 0,
+        "usd": 0.009272
+      },
+      "elapsed_sec": 14.09,
+      "detail": "original",
+      "only_vision": [
+        "זה",
+        "לחדר",
+        "מועד",
+        "מסוג",
+        "מספר",
+        "סעיף",
+        "צבעי",
+        "אחסון",
+        "המועד",
+        "העמוד",
+        "הפרדת",
+        "התאמת"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "12",
+        "101"
+      ],
+      "usd": 0.009272
+    },
+    "103": {
+      "page": 103,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3530,
+        "cached_tokens": 0,
+        "output_tokens": 887,
+        "reasoning_tokens": 0,
+        "usd": 0.007965
+      },
+      "elapsed_sec": 11.28,
+      "detail": "original",
+      "only_vision": [
+        "משך",
+        "מספר",
+        "נוהל",
+        "סעיף",
+        "ציוד",
+        "אחסון",
+        "במסכת",
+        "המתנה",
+        "העמוד",
+        "הפעלת",
+        "התנור",
+        "כיסוי"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "103"
+      ],
+      "usd": 0.007965
+    },
+    "104": {
+      "page": 104,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3430,
+        "cached_tokens": 0,
+        "output_tokens": 647,
+        "reasoning_tokens": 0,
+        "usd": 0.006665
+      },
+      "elapsed_sec": 8.6,
+      "detail": "original",
+      "only_vision": [
+        "העמוד",
+        "שימוש",
+        "בליבון",
+        "הנקודה",
+        "הפעולה"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "10",
+        "104"
+      ],
+      "usd": 0.006665
+    },
+    "105": {
+      "page": 105,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3191,
+        "cached_tokens": 0,
+        "output_tokens": 492,
+        "reasoning_tokens": 0,
+        "usd": 0.005651
+      },
+      "elapsed_sec": 6.96,
+      "detail": "original",
+      "only_vision": [
+        "מספר",
+        "סעיף",
+        "במועד",
+        "העמוד",
+        "החברות",
+        "החוברת"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "105"
+      ],
+      "usd": 0.005651
+    },
+    "106": {
+      "page": 106,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3488,
+        "cached_tokens": 0,
+        "output_tokens": 1067,
+        "reasoning_tokens": 0,
+        "usd": 0.008823
+      },
+      "elapsed_sec": 13.2,
+      "detail": "original",
+      "only_vision": [
+        "סעיף",
+        "אחסון",
+        "העמוד"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "106"
+      ],
+      "usd": 0.008823
+    },
+    "107": {
+      "page": 107,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3541,
+        "cached_tokens": 0,
+        "output_tokens": 1272,
+        "reasoning_tokens": 0,
+        "usd": 0.009901
+      },
+      "elapsed_sec": 16.18,
+      "detail": "original",
+      "only_vision": [
+        "מספר",
+        "סעיף",
+        "בנהלי",
+        "העמוד",
+        "מספרי",
+        "בטיפול",
+        "להגבהת",
+        "בניקיון",
+        "הסעיפים"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "107"
+      ],
+      "usd": 0.009901
+    },
+    "108": {
+      "page": 108,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3490,
+        "cached_tokens": 0,
+        "output_tokens": 985,
+        "reasoning_tokens": 0,
+        "usd": 0.008415
+      },
+      "elapsed_sec": 12.59,
+      "detail": "original",
+      "only_vision": [
+        "משך",
+        "שבו",
+        "הזמן",
+        "מספר",
+        "סעיף",
+        "העמוד",
+        "סרטון",
+        "המעלית"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "108"
+      ],
+      "usd": 0.008415
+    },
+    "109": {
+      "page": 109,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3297,
+        "cached_tokens": 0,
+        "output_tokens": 491,
+        "reasoning_tokens": 0,
+        "usd": 0.005752
+      },
+      "elapsed_sec": 6.96,
+      "detail": "original",
+      "only_vision": [
+        "להן",
+        "מספר",
+        "שלחם",
+        "המשנה",
+        "העמוד",
+        "מיועד",
+        "להדלקה"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "3",
+        "109"
+      ],
+      "usd": 0.005752
+    },
+    "111": {
+      "page": 111,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3432,
+        "cached_tokens": 0,
+        "output_tokens": 741,
+        "reasoning_tokens": 0,
+        "usd": 0.007137
+      },
+      "elapsed_sec": 9.79,
+      "detail": "original",
+      "only_vision": [
+        "מספר",
+        "סעיף",
+        "העמוד",
+        "סרטון",
+        "במעלות"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "111"
+      ],
+      "usd": 0.007137
+    },
+    "112": {
+      "page": 112,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3245,
+        "cached_tokens": 0,
+        "output_tokens": 561,
+        "reasoning_tokens": 0,
+        "usd": 0.00605
+      },
+      "elapsed_sec": 7.85,
+      "detail": "original",
+      "only_vision": [
+        "48",
+        "נר",
+        "עד",
+        "מספר",
+        "סעיף",
+        "העמוד",
+        "לתכולת",
+        "מינימלי"
+      ],
+      "only_pymupdf_numbers": [
+        "84"
+      ],
+      "only_vision_numbers": [
+        "48",
+        "112"
+      ],
+      "usd": 0.00605
+    },
+    "110": {
+      "page": 110,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3647,
+        "cached_tokens": 0,
+        "output_tokens": 1260,
+        "reasoning_tokens": 0,
+        "usd": 0.009947
+      },
+      "elapsed_sec": 15.62,
+      "detail": "original",
+      "only_vision": [
+        "מספר",
+        "סעיף",
+        "הנשמה",
+        "העמוד",
+        "שמומלץ"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "110"
+      ],
+      "usd": 0.009947
+    },
+    "114": {
+      "page": 114,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3353,
+        "cached_tokens": 0,
+        "output_tokens": 569,
+        "reasoning_tokens": 0,
+        "usd": 0.006198
+      },
+      "elapsed_sec": 7.73,
+      "detail": "original",
+      "only_vision": [
+        "מספר",
+        "העמוד",
+        "להדלקה"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "114"
+      ],
+      "usd": 0.006198
+    },
+    "113": {
+      "page": 113,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3499,
+        "cached_tokens": 0,
+        "output_tokens": 1027,
+        "reasoning_tokens": 0,
+        "usd": 0.008634
+      },
+      "elapsed_sec": 12.75,
+      "detail": "original",
+      "only_vision": [
+        "זמן",
+        "שעה",
+        "הגשת",
+        "הערב",
+        "הקמת",
+        "ושני",
+        "מספר",
+        "בקערת",
+        "הכנות",
+        "העמוד",
+        "טריים",
+        "סגירת"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "113"
+      ],
+      "usd": 0.008634
+    },
+    "115": {
+      "page": 115,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3413,
+        "cached_tokens": 0,
+        "output_tokens": 542,
+        "reasoning_tokens": 0,
+        "usd": 0.006123
+      },
+      "elapsed_sec": 7.64,
+      "detail": "original",
+      "only_vision": [
+        "אשר",
+        "אתה",
+        "יהא",
+        "שני",
+        "ברוך",
+        "מספר",
+        "סעיף",
+        "חמישי",
+        "קדשנו",
+        "ראשון",
+        "רביעי",
+        "שלישי"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "115"
+      ],
+      "usd": 0.006123
+    },
+    "117": {
+      "page": 117,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 2983,
+        "cached_tokens": 0,
+        "output_tokens": 239,
+        "reasoning_tokens": 0,
+        "usd": 0.004178
+      },
+      "elapsed_sec": 4.26,
+      "detail": "original",
+      "only_vision": [
+        "מספר",
+        "סעיף",
+        "בדיקת",
+        "העמוד",
+        "מילוי"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "117"
+      ],
+      "usd": 0.004178
+    },
+    "116": {
+      "page": 116,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3265,
+        "cached_tokens": 0,
+        "output_tokens": 924,
+        "reasoning_tokens": 0,
+        "usd": 0.007885
+      },
+      "elapsed_sec": 12.25,
+      "detail": "original",
+      "only_vision": [
+        "10",
+        "11",
+        "שבת",
+        "מספר",
+        "ברירה",
+        "הוראת",
+        "המזון",
+        "הנחיה",
+        "העמוד",
+        "כללית",
+        "מכונת",
+        "מעבדת"
+      ],
+      "only_pymupdf_numbers": [
+        "0"
+      ],
+      "only_vision_numbers": [
+        "10",
+        "11",
+        "116"
+      ],
+      "usd": 0.007885
+    },
+    "118": {
+      "page": 118,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3430,
+        "cached_tokens": 0,
+        "output_tokens": 882,
+        "reasoning_tokens": 0,
+        "usd": 0.00784
+      },
+      "elapsed_sec": 11.53,
+      "detail": "original",
+      "only_vision": [
+        "לוח",
+        "מספר",
+        "סעיף",
+        "העמוד",
+        "בטרקלין"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "118"
+      ],
+      "usd": 0.00784
+    },
+    "119": {
+      "page": 119,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3461,
+        "cached_tokens": 0,
+        "output_tokens": 796,
+        "reasoning_tokens": 0,
+        "usd": 0.007441
+      },
+      "elapsed_sec": 10.45,
+      "detail": "original",
+      "only_vision": [
+        "מספר",
+        "סעיף",
+        "העמוד"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "119"
+      ],
+      "usd": 0.007441
+    },
+    "120": {
+      "page": 120,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3302,
+        "cached_tokens": 0,
+        "output_tokens": 738,
+        "reasoning_tokens": 0,
+        "usd": 0.006992
+      },
+      "elapsed_sec": 9.34,
+      "detail": "original",
+      "only_vision": [
+        "שני",
+        "מספר",
+        "סעיף",
+        "שישי",
+        "העמוד",
+        "חמישי",
+        "ראשון",
+        "רביעי",
+        "שלישי"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "120"
+      ],
+      "usd": 0.006992
+    },
+    "121": {
+      "page": 121,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3483,
+        "cached_tokens": 0,
+        "output_tokens": 829,
+        "reasoning_tokens": 0,
+        "usd": 0.007628
+      },
+      "elapsed_sec": 10.64,
+      "detail": "original",
+      "only_vision": [
+        "זמן",
+        "משך",
+        "מספר",
+        "סיום",
+        "העמוד",
+        "הפניה",
+        "הרתחת",
+        "סגירת",
+        "פנייה",
+        "פתיחה",
+        "הסגירה",
+        "להפעלת"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "121"
+      ],
+      "usd": 0.007628
+    },
+    "122": {
+      "page": 122,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3801,
+        "cached_tokens": 0,
+        "output_tokens": 1228,
+        "reasoning_tokens": 0,
+        "usd": 0.009941
+      },
+      "elapsed_sec": 15.01,
+      "detail": "original",
+      "only_vision": [
+        "זמן",
+        "משך",
+        "שבו",
+        "הזמן",
+        "מספר",
+        "צריך",
+        "העמוד",
+        "להיות",
+        "להפעלת",
+        "המינימלי"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "122"
+      ],
+      "usd": 0.009941
+    },
+    "123": {
+      "page": 123,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3767,
+        "cached_tokens": 0,
+        "output_tokens": 1129,
+        "reasoning_tokens": 0,
+        "usd": 0.009412
+      },
+      "elapsed_sec": 13.84,
+      "detail": "original",
+      "only_vision": [
+        "מספר",
+        "העמוד",
+        "הפעלת",
+        "וחלבי",
+        "לחייל",
+        "פנייה"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "123"
+      ],
+      "usd": 0.009412
+    },
+    "124": {
+      "page": 124,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3988,
+        "cached_tokens": 0,
+        "output_tokens": 1389,
+        "reasoning_tokens": 0,
+        "usd": 0.010933
+      },
+      "elapsed_sec": 17.42,
+      "detail": "original",
+      "only_vision": [
+        "הקו",
+        "משך",
+        "מספר",
+        "העמוד",
+        "הפעלת",
+        "להכשרתה",
+        "להכשרתן"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "124"
+      ],
+      "usd": 0.010933
+    },
+    "126": {
+      "page": 126,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3458,
+        "cached_tokens": 0,
+        "output_tokens": 933,
+        "reasoning_tokens": 0,
+        "usd": 0.008123
+      },
+      "elapsed_sec": 12.52,
+      "detail": "original",
+      "only_vision": [
+        "וחו",
+        "לפי",
+        "רשת",
+        "וחלב",
+        "לשאר",
+        "מספר",
+        "סעיף",
+        "הוראת",
+        "העמוד",
+        "רכישה",
+        "רשימת",
+        "הנוחות"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "126"
+      ],
+      "usd": 0.008123
+    },
+    "125": {
+      "page": 125,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3972,
+        "cached_tokens": 0,
+        "output_tokens": 1424,
+        "reasoning_tokens": 0,
+        "usd": 0.011092
+      },
+      "elapsed_sec": 17.24,
+      "detail": "original",
+      "only_vision": [
+        "הקו",
+        "משך",
+        "שעד",
+        "מספר",
+        "אליהן",
+        "העמוד",
+        "הפעלת",
+        "השעות"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "125"
+      ],
+      "usd": 0.011092
+    },
+    "127": {
+      "page": 127,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3572,
+        "cached_tokens": 0,
+        "output_tokens": 993,
+        "reasoning_tokens": 0,
+        "usd": 0.008537
+      },
+      "elapsed_sec": 12.57,
+      "detail": "original",
+      "only_vision": [
+        "מספר",
+        "מתחם",
+        "סעיף",
+        "העברת",
+        "העמוד",
+        "ומזון",
+        "טבילת",
+        "ואפייה"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "127"
+      ],
+      "usd": 0.008537
+    },
+    "128": {
+      "page": 128,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3268,
+        "cached_tokens": 0,
+        "output_tokens": 740,
+        "reasoning_tokens": 0,
+        "usd": 0.006968
+      },
+      "elapsed_sec": 9.75,
+      "detail": "original",
+      "only_vision": [
+        "45",
+        "הקמת",
+        "מספר",
+        "סעיף",
+        "דיווח",
+        "העמוד",
+        "סגירת",
+        "סרטון",
+        "ותיעוד"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "45",
+        "128"
+      ],
+      "usd": 0.006968
+    },
+    "129": {
+      "page": 129,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3292,
+        "cached_tokens": 0,
+        "output_tokens": 622,
+        "reasoning_tokens": 0,
+        "usd": 0.006402
+      },
+      "elapsed_sec": 8.5,
+      "detail": "original",
+      "only_vision": [
+        "כלים",
+        "מספר",
+        "סעיף",
+        "אפיון",
+        "הוראת",
+        "העמוד"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "129"
+      ],
+      "usd": 0.006402
+    },
+    "131": {
+      "page": 131,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3102,
+        "cached_tokens": 0,
+        "output_tokens": 414,
+        "reasoning_tokens": 0,
+        "usd": 0.005172
+      },
+      "elapsed_sec": 6.35,
+      "detail": "original",
+      "only_vision": [
+        "קוד",
+        "טבלה",
+        "מספר",
+        "העמוד",
+        "ימנית",
+        "שמאלית"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "131"
+      ],
+      "usd": 0.005172
+    },
+    "130": {
+      "page": 130,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3392,
+        "cached_tokens": 0,
+        "output_tokens": 844,
+        "reasoning_tokens": 0,
+        "usd": 0.007612
+      },
+      "elapsed_sec": 10.74,
+      "detail": "original",
+      "only_vision": [
+        "זמן",
+        "שעת",
+        "בשבת",
+        "מספר",
+        "סיום",
+        "סעיף",
+        "החזרה",
+        "העמוד",
+        "מספור",
+        "פעולה",
+        "קבועה",
+        "בכשרות"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "130"
+      ],
+      "usd": 0.007612
+    },
+    "133": {
+      "page": 133,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3749,
+        "cached_tokens": 0,
+        "output_tokens": 1839,
+        "reasoning_tokens": 0,
+        "usd": 0.012944
+      },
+      "elapsed_sec": 21.9,
+      "detail": "original",
+      "only_vision": [
+        "מספר",
+        "עמוד",
+        "פריט",
+        "העמוד"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "133"
+      ],
+      "usd": 0.012944
+    },
+    "132": {
+      "page": 132,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3734,
+        "cached_tokens": 0,
+        "output_tokens": 2324,
+        "reasoning_tokens": 0,
+        "usd": 0.015354
+      },
+      "elapsed_sec": 27.39,
+      "detail": "original",
+      "only_vision": [
+        "מספר",
+        "העמוד"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "132"
+      ],
+      "usd": 0.015354
+    },
+    "135": {
+      "page": 135,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3794,
+        "cached_tokens": 0,
+        "output_tokens": 1735,
+        "reasoning_tokens": 0,
+        "usd": 0.012469
+      },
+      "elapsed_sec": 20.57,
+      "detail": "original",
+      "only_vision": [
+        "135",
+        "סוג",
+        "גודל",
+        "מספר",
+        "העמוד",
+        "לבדיקה",
+        "והוראות"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [
+        "2",
+        "10",
+        "20",
+        "135"
+      ],
+      "usd": 0.012469
+    },
+    "136": {
+      "page": 136,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 2885,
+        "cached_tokens": 0,
+        "output_tokens": 54,
+        "reasoning_tokens": 0,
+        "usd": 0.003155
+      },
+      "elapsed_sec": 2.13,
+      "detail": "original",
+      "only_vision": [],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [],
+      "usd": 0.003155
+    },
+    "138": {
+      "page": 138,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 2885,
+        "cached_tokens": 0,
+        "output_tokens": 56,
+        "reasoning_tokens": 0,
+        "usd": 0.003165
+      },
+      "elapsed_sec": 2.04,
+      "detail": "original",
+      "only_vision": [],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [],
+      "usd": 0.003165
+    },
+    "137": {
+      "page": 137,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 3004,
+        "cached_tokens": 0,
+        "output_tokens": 164,
+        "reasoning_tokens": 0,
+        "usd": 0.003824
+      },
+      "elapsed_sec": 3.36,
+      "detail": "original",
+      "only_vision": [],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [],
+      "usd": 0.003824
+    },
+    "139": {
+      "page": 139,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 2962,
+        "cached_tokens": 0,
+        "output_tokens": 166,
+        "reasoning_tokens": 0,
+        "usd": 0.003792
+      },
+      "elapsed_sec": 4.1,
+      "detail": "original",
+      "only_vision": [],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [],
+      "usd": 0.003792
+    },
+    "140": {
+      "page": 140,
+      "status": "ok",
+      "reused_sample": false,
+      "usage": {
+        "input_tokens": 2885,
+        "cached_tokens": 0,
+        "output_tokens": 114,
+        "reasoning_tokens": 0,
+        "usd": 0.003455
+      },
+      "elapsed_sec": 3.17,
+      "detail": "original",
+      "only_vision": [
+        "חיל",
+        "הצבאית",
+        "הרבנות"
+      ],
+      "only_pymupdf_numbers": [],
+      "only_vision_numbers": [],
+      "usd": 0.003455
+    }
+  },
+  "total_usd": 0.866042,
+  "failed": []
+}

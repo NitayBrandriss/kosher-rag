@@ -1,0 +1,89 @@
+{
+  "page": 87,
+  "png": "data/pages/page_087.png",
+  "image_size": [
+    1166,
+    1654
+  ],
+  "dpi": 200,
+  "pymupdf_chars": 387,
+  "pymupdf_letters": 301,
+  "vision_chars": 423,
+  "vision_letters": 336,
+  "shared_numbers": [],
+  "only_pymupdf_numbers": [],
+  "only_vision_numbers": [
+    "87"
+  ],
+  "word_diff": {
+    "only_pymupdf": [
+      "ל",
+      "בצה",
+      "השגחת",
+      "כשרות",
+      "מדריך"
+    ],
+    "only_vision": [
+      "מספר",
+      "העמוד"
+    ],
+    "count_gaps": [
+      {
+        "token": "עם",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "ברד",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "קפה",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "הקצפה",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "להכנת",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "מכונת",
+        "pymupdf": 2,
+        "vision": 4
+      },
+      {
+        "token": "מכשיר",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "שייקים",
+        "pymupdf": 1,
+        "vision": 2
+      }
+    ],
+    "pymupdf_token_count": 73,
+    "vision_token_count": 79
+  },
+  "vision_notes": "",
+  "vision_headings": [
+    "מכונת ברד",
+    "מכונת קפה עם הקצפה",
+    "מכשיר להכנת שייקים"
+  ],
+  "vision_card_titles": [
+    "מכונת ברד",
+    "מכונת קפה עם הקצפה",
+    "מכשיר להכנת שייקים"
+  ],
+  "vision_table_titles": [],
+  "vision_figure_count": 3,
+  "full_text": "מכונת ברד\nמכונת קפה עם הקצפה\nמכשיר להכנת שייקים\nמכונת ברד\nהוראות אפיון: אין צורך בסימון.\nהנחיות לשבת ויו״ט: אין להשתמש בשבת ויו״ט.\nמכונת קפה עם הקצפה\nהוראות אפיון: חלבי. סימון באמצעות מדבקה בהתאם לאפיון במקום בולט לעין.\nהנחיות לשבת ויו״ט: אין להשתמש בשבת ויו״ט.\nמכשיר להכנת שייקים\nהוראות אפיון: פרווה. סימון באמצעות מדבקה בהתאם לאפיון, גם על המכשיר וגם על הכלי קיבול.\nהנחיות לשבת ויו״ט: אין להשתמש בשבת ויו״ט.\n87 מספר העמוד"
+}

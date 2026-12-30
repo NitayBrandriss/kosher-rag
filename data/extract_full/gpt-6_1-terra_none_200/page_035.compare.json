@@ -1,0 +1,189 @@
+{
+  "page": 35,
+  "png": "data/pages/page_035.png",
+  "image_size": [
+    1166,
+    1654
+  ],
+  "dpi": 200,
+  "pymupdf_chars": 520,
+  "pymupdf_letters": 396,
+  "vision_chars": 713,
+  "vision_letters": 567,
+  "shared_numbers": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "427000000"
+  ],
+  "only_pymupdf_numbers": [],
+  "only_vision_numbers": [
+    "35"
+  ],
+  "word_diff": {
+    "only_pymupdf": [],
+    "only_vision": [
+      "מספר",
+      "העמוד",
+      "במכונה",
+      "ובורגול"
+    ],
+    "count_gaps": [
+      {
+        "token": "1",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "2",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "3",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "4",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "ט",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "דק",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "מק",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "קצח",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "האור",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "סולת",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "ברירת",
+        "pymupdf": 5,
+        "vision": 9
+      },
+      {
+        "token": "יבשים",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "כשאין",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "מכונה",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "פסולת",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "שולחן",
+        "pymupdf": 2,
+        "vision": 3
+      },
+      {
+        "token": "תפעול",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "ביחידה",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "הוראות",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "הקטנית",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "לברירת",
+        "pymupdf": 2,
+        "vision": 3
+      },
+      {
+        "token": "קוסקוס",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "קטניות",
+        "pymupdf": 2,
+        "vision": 4
+      },
+      {
+        "token": "קינואה",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "שומשום",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "שנבררה",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "תבלינים",
+        "pymupdf": 1,
+        "vision": 2
+      },
+      {
+        "token": "427000000",
+        "pymupdf": 1,
+        "vision": 2
+      }
+    ],
+    "pymupdf_token_count": 90,
+    "vision_token_count": 126
+  },
+  "vision_notes": "",
+  "vision_headings": [
+    "מדריך השגחת כשרות בצה״ל",
+    "שולחן אור/משטח אור",
+    "הוראות תפעול"
+  ],
+  "vision_card_titles": [
+    "הוראות תפעול"
+  ],
+  "vision_table_titles": [],
+  "vision_figure_count": 1,
+  "full_text": "מדריך השגחת כשרות בצה״ל\nשולחן אור/משטח אור\nהוראות תפעול\nהוראות תפעול\nשולחן האור ישמש לתהליך ברירת מוצרי מזון.\nאין להשתמש בשולחן אור כשולחן עבודה לפעולות אחרות, ואין להניח עליו חפצים וציוד.\nלהלן הפעולות שניתן לבצע על גבי השולחן אור:\n1. ברירת תבלינים יבשים.\n2. ברירת קוסקוס, שומשום, קצח, סולת, קינואה, בורגול דק.\n3. ברירת פסולת הקטנית שנבררה על ידי המכונה לברירת קטניות.\n4. כשאין ביחידה מכונה לברירת קטניות, יש לבצע את ברירת הקטניות על גבי השולחן אור.\nבסוף יום עבודה, נדרש לבצע ניקיון יסודי לשולחן אור.\nמק״ט 427000000\n35 מספר העמוד\n427000000 מק״ט שולחן האור\n1 ברירת תבלינים יבשים\n2 ברירת קוסקוס, שומשום, קצח, סולת, קינואה ובורגול דק\n3 ברירת פסולת הקטנית שנבררה במכונה\n4 ברירת קטניות כשאין ביחידה מכונה לברירת קטניות"
+}
