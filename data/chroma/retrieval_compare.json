@@ -1,20 +1,25 @@
 {
-  "questions": 8,
-  "top5_hits": {
-    "vector": 4,
-    "bm25": 8,
-    "hybrid": 8
+  "scored_questions": 22,
+  "top5_page_hits": {
+    "vector": 10,
+    "bm25": 18,
+    "hybrid": 19
   },
+  "non_halachic_in_top5": [],
   "rows": [
     {
+      "id": "rice_insects",
+      "kind": "exact",
       "question": "נמצאו 3 חרקים באורז, מה עושים?",
       "vector": {
         "found_rank": null,
+        "non_halachic": [],
         "hits": [
           {
             "rank": 1,
             "id": "p014_figure_17",
             "page": 14,
+            "halachic": true,
             "title": "חדקונית האורז",
             "score": 0.4079,
             "match": false
@@ -23,6 +28,7 @@
             "rank": 2,
             "id": "p014_figure_23",
             "page": 14,
+            "halachic": true,
             "title": "חיפושית משוננת חזה",
             "score": 0.4568,
             "match": false
@@ -31,6 +37,7 @@
             "rank": 3,
             "id": "p014_figure_09",
             "page": 14,
+            "halachic": true,
             "title": "פסילת הגזר בוגר",
             "score": 0.4706,
             "match": false
@@ -39,6 +46,7 @@
             "rank": 4,
             "id": "p014_figure_24",
             "page": 14,
+            "halachic": true,
             "title": "חיפושית התסיסה",
             "score": 0.4728,
             "match": false
@@ -47,6 +55,7 @@
             "rank": 5,
             "id": "p014_figure_08",
             "page": 14,
+            "halachic": true,
             "title": "רימת זבוב",
             "score": 0.4747,
             "match": false
@@ -55,11 +64,13 @@
       },
       "bm25": {
         "found_rank": 1,
+        "non_halachic": [],
         "hits": [
           {
             "rank": 1,
             "id": "p015_card_02",
             "page": 15,
+            "halachic": true,
             "title": "אורז (שאינו ברור באריזת וואקום)",
             "score": 18.1498,
             "match": true
@@ -68,14 +79,16 @@
             "rank": 2,
             "id": "p015_card_01",
             "page": 15,
+            "halachic": true,
             "title": "אפונה חצויה יבשה, בורגול, גריסים, גרעיני תירס (פופקורן), חיטה, סולת, עדשים, קוסקוס, קינואה (שאינם ברורים באריזת וואקום)",
             "score": 13.8548,
-            "match": false
+            "match": true
           },
           {
             "rank": 3,
             "id": "p014_figure_17",
             "page": 14,
+            "halachic": true,
             "title": "חדקונית האורז",
             "score": 10.6942,
             "match": false
@@ -84,6 +97,7 @@
             "rank": 4,
             "id": "p017_card_02",
             "page": 17,
+            "halachic": true,
             "title": "פסטה, פתיתים",
             "score": 9.9436,
             "match": false
@@ -92,6 +106,7 @@
             "rank": 5,
             "id": "p016_card_02",
             "page": 16,
+            "halachic": true,
             "title": "עלי דפנה מיובשים",
             "score": 7.7659,
             "match": false
@@ -99,60 +114,70 @@
         ]
       },
       "hybrid": {
-        "found_rank": 1,
+        "found_rank": 2,
+        "non_halachic": [],
         "hits": [
           {
             "rank": 1,
-            "id": "p015_card_02",
-            "page": 15,
-            "title": "אורז (שאינו ברור באריזת וואקום)",
-            "score": 18.1498,
-            "match": true
-          },
-          {
-            "rank": 2,
-            "id": "p015_card_01",
-            "page": 15,
-            "title": "אפונה חצויה יבשה, בורגול, גריסים, גרעיני תירס (פופקורן), חיטה, סולת, עדשים, קוסקוס, קינואה (שאינם ברורים באריזת וואקום)",
-            "score": 13.8548,
+            "id": "p014_figure_17",
+            "page": 14,
+            "halachic": true,
+            "title": "חדקונית האורז",
+            "score": 0.0323,
             "match": false
           },
           {
+            "rank": 2,
+            "id": "p015_card_02",
+            "page": 15,
+            "halachic": true,
+            "title": "אורז (שאינו ברור באריזת וואקום)",
+            "score": 0.0299,
+            "match": true
+          },
+          {
             "rank": 3,
-            "id": "p014_figure_17",
-            "page": 14,
-            "title": "חדקונית האורז",
-            "score": 10.6942,
+            "id": "p031_card_03",
+            "page": 31,
+            "halachic": true,
+            "title": "הוראות תפעול – 1",
+            "score": 0.0267,
             "match": false
           },
           {
             "rank": 4,
-            "id": "p017_card_02",
-            "page": 17,
-            "title": "פסטה, פתיתים",
-            "score": 9.9436,
+            "id": "p014_figure_23",
+            "page": 14,
+            "halachic": true,
+            "title": "חיפושית משוננת חזה",
+            "score": 0.0161,
             "match": false
           },
           {
             "rank": 5,
-            "id": "p016_card_02",
-            "page": 16,
-            "title": "עלי דפנה מיובשים",
-            "score": 7.7659,
-            "match": false
+            "id": "p015_card_01",
+            "page": 15,
+            "halachic": true,
+            "title": "אפונה חצויה יבשה, בורגול, גריסים, גרעיני תירס (פופקורן), חיטה, סולת, עדשים, קוסקוס, קינואה (שאינם ברורים באריזת וואקום)",
+            "score": 0.0161,
+            "match": true
           }
         ]
       }
     },
     {
+      "id": "legumes_after_sort",
+      "kind": "exact",
       "question": "עד מתי מותר להשתמש בקטניות אחרי ברירה?",
       "vector": {
         "found_rank": null,
+        "non_halachic": [],
         "hits": [
           {
             "rank": 1,
             "id": "p023_card_01",
             "page": 23,
+            "halachic": true,
             "title": "כרתי - לוף (כרישה)",
             "score": 0.4318,
             "match": false
@@ -161,6 +186,7 @@
             "rank": 2,
             "id": "p022_card_02",
             "page": 22,
+            "halachic": true,
             "title": "ירקות עליים",
             "score": 0.4594,
             "match": false
@@ -169,6 +195,7 @@
             "rank": 3,
             "id": "p031_card_01",
             "page": 31,
+            "halachic": true,
             "title": "2. בירור חזותי",
             "score": 0.4711,
             "match": false
@@ -177,6 +204,7 @@
             "rank": 4,
             "id": "p023_card_02",
             "page": 23,
+            "halachic": true,
             "title": "נבטים ופטריות",
             "score": 0.4794,
             "match": false
@@ -185,6 +213,7 @@
             "rank": 5,
             "id": "p030_card_02",
             "page": 30,
+            "halachic": true,
             "title": "יחידות המבצעות ברירה באמצעות מכונה",
             "score": 0.4829,
             "match": false
@@ -193,11 +222,13 @@
       },
       "bm25": {
         "found_rank": 2,
+        "non_halachic": [],
         "hits": [
           {
             "rank": 1,
             "id": "p030_card_03",
             "page": 30,
+            "halachic": true,
             "title": "מטרת המכונה וכיצד פועלת",
             "score": 22.5806,
             "match": false
@@ -206,6 +237,7 @@
             "rank": 2,
             "id": "p036_card_03",
             "page": 36,
+            "halachic": true,
             "title": "אחסון קטניות וקמח — 3",
             "score": 15.7635,
             "match": true
@@ -214,6 +246,7 @@
             "rank": 3,
             "id": "p030_card_04",
             "page": 30,
+            "halachic": true,
             "title": "1. הפרדה לפי גודל",
             "score": 11.6869,
             "match": false
@@ -222,14 +255,16 @@
             "rank": 4,
             "id": "p036_card_01",
             "page": 36,
+            "halachic": true,
             "title": "אחסון קטניות וקמח — 1",
             "score": 11.5743,
-            "match": false
+            "match": true
           },
           {
             "rank": 5,
             "id": "p030_card_02",
             "page": 30,
+            "halachic": true,
             "title": "יחידות המבצעות ברירה באמצעות מכונה",
             "score": 11.4797,
             "match": false
@@ -238,59 +273,69 @@
       },
       "hybrid": {
         "found_rank": 2,
+        "non_halachic": [],
         "hits": [
           {
             "rank": 1,
-            "id": "p030_card_03",
+            "id": "p030_card_02",
             "page": 30,
-            "title": "מטרת המכונה וכיצד פועלת",
-            "score": 22.5806,
+            "halachic": true,
+            "title": "יחידות המבצעות ברירה באמצעות מכונה",
+            "score": 0.0308,
             "match": false
           },
           {
             "rank": 2,
             "id": "p036_card_03",
             "page": 36,
+            "halachic": true,
             "title": "אחסון קטניות וקמח — 3",
-            "score": 15.7635,
+            "score": 0.0304,
             "match": true
           },
           {
             "rank": 3,
-            "id": "p030_card_04",
+            "id": "p030_card_03",
             "page": 30,
-            "title": "1. הפרדה לפי גודל",
-            "score": 11.6869,
+            "halachic": true,
+            "title": "מטרת המכונה וכיצד פועלת",
+            "score": 0.0303,
             "match": false
           },
           {
             "rank": 4,
-            "id": "p036_card_01",
-            "page": 36,
-            "title": "אחסון קטניות וקמח — 1",
-            "score": 11.5743,
+            "id": "p022_card_02",
+            "page": 22,
+            "halachic": true,
+            "title": "ירקות עליים",
+            "score": 0.0291,
             "match": false
           },
           {
             "rank": 5,
-            "id": "p030_card_02",
-            "page": 30,
-            "title": "יחידות המבצעות ברירה באמצעות מכונה",
-            "score": 11.4797,
+            "id": "p019_card_02",
+            "page": 19,
+            "halachic": true,
+            "title": "תבלינים ואבקות מרק",
+            "score": 0.0272,
             "match": false
           }
         ]
       }
     },
     {
+      "id": "pan_marking",
+      "kind": "exact",
       "question": "איך מסמנים מחבת, ומה הדין בשבת?",
       "vector": {
         "found_rank": null,
+        "non_halachic": [],
         "hits": [
           {
             "rank": 1,
             "id": "p108_card_06",
             "page": 108,
+            "halachic": true,
             "title": "חשמל, תאורה ומיזוג — 4",
             "score": 0.4764,
             "match": false
@@ -299,6 +344,7 @@
             "rank": 2,
             "id": "p125_card_03",
             "page": 125,
+            "halachic": true,
             "title": "הכנות לפני כניסת שבת/חג",
             "score": 0.4862,
             "match": false
@@ -307,6 +353,7 @@
             "rank": 3,
             "id": "p081_card_02",
             "page": 81,
+            "halachic": true,
             "title": "השימוש בשבת ייעשה רק בתנאים המצטברים הבאים:",
             "score": 0.4872,
             "match": false
@@ -315,6 +362,7 @@
             "rank": 4,
             "id": "p108_card_08",
             "page": 108,
+            "halachic": true,
             "title": "חשמל, תאורה ומיזוג — 6",
             "score": 0.4963,
             "match": false
@@ -323,6 +371,7 @@
             "rank": 5,
             "id": "p108_card_01",
             "page": 108,
+            "halachic": true,
             "title": "שטיפת כלים בשבת — 1",
             "score": 0.4981,
             "match": false
@@ -330,28 +379,32 @@
         ]
       },
       "bm25": {
-        "found_rank": 3,
+        "found_rank": 1,
+        "non_halachic": [],
         "hits": [
           {
             "rank": 1,
             "id": "p060_card_02",
             "page": 60,
+            "halachic": true,
             "title": "מחבת חשמלי טפלון",
             "score": 21.2674,
-            "match": false
+            "match": true
           },
           {
             "rank": 2,
             "id": "p060_card_03",
             "page": 60,
+            "halachic": true,
             "title": "מחבת טיגון חשמלי מתהפך",
             "score": 20.8872,
-            "match": false
+            "match": true
           },
           {
             "rank": 3,
             "id": "p060_card_01",
             "page": 60,
+            "halachic": true,
             "title": "מחבת",
             "score": 20.7098,
             "match": true
@@ -360,6 +413,7 @@
             "rank": 4,
             "id": "p061_card_01",
             "page": 61,
+            "halachic": true,
             "title": "מחבת פרימה",
             "score": 19.9169,
             "match": false
@@ -368,6 +422,7 @@
             "rank": 5,
             "id": "p061_card_03",
             "page": 61,
+            "halachic": true,
             "title": "מיקרוגל",
             "score": 14.3705,
             "match": false
@@ -376,59 +431,69 @@
       },
       "hybrid": {
         "found_rank": 3,
+        "non_halachic": [],
         "hits": [
           {
             "rank": 1,
-            "id": "p060_card_02",
-            "page": 60,
-            "title": "מחבת חשמלי טפלון",
-            "score": 21.2674,
+            "id": "p061_card_01",
+            "page": 61,
+            "halachic": true,
+            "title": "מחבת פרימה",
+            "score": 0.0297,
             "match": false
           },
           {
             "rank": 2,
-            "id": "p060_card_03",
-            "page": 60,
-            "title": "מחבת טיגון חשמלי מתהפך",
-            "score": 20.8872,
+            "id": "p108_card_06",
+            "page": 108,
+            "halachic": true,
+            "title": "חשמל, תאורה ומיזוג — 4",
+            "score": 0.0296,
             "match": false
           },
           {
             "rank": 3,
-            "id": "p060_card_01",
+            "id": "p060_card_02",
             "page": 60,
-            "title": "מחבת",
-            "score": 20.7098,
+            "halachic": true,
+            "title": "מחבת חשמלי טפלון",
+            "score": 0.0289,
             "match": true
           },
           {
             "rank": 4,
-            "id": "p061_card_01",
-            "page": 61,
-            "title": "מחבת פרימה",
-            "score": 19.9169,
+            "id": "p108_card_07",
+            "page": 108,
+            "halachic": true,
+            "title": "חשמל, תאורה ומיזוג — 5",
+            "score": 0.0288,
             "match": false
           },
           {
             "rank": 5,
-            "id": "p061_card_03",
-            "page": 61,
-            "title": "מיקרוגל",
-            "score": 14.3705,
+            "id": "p081_card_02",
+            "page": 81,
+            "halachic": true,
+            "title": "השימוש בשבת ייעשה רק בתנאים המצטברים הבאים:",
+            "score": 0.0285,
             "match": false
           }
         ]
       }
     },
     {
+      "id": "warming_cart_temp",
+      "kind": "exact",
       "question": "האם מותר לשנות טמפרטורה בעגלת חימום?",
       "vector": {
         "found_rank": 1,
+        "non_halachic": [],
         "hits": [
           {
             "rank": 1,
             "id": "p095_card_02",
             "page": 95,
+            "halachic": true,
             "title": "עגלת חימום — הנחיות לשבת",
             "score": 0.4681,
             "match": true
@@ -437,43 +502,49 @@
             "rank": 2,
             "id": "p095_card_05",
             "page": 95,
+            "halachic": true,
             "title": "עגלת חימום — הנחיות ליו״ט",
             "score": 0.4766,
-            "match": false
+            "match": true
           },
           {
             "rank": 3,
             "id": "p095_card_04",
             "page": 95,
+            "halachic": true,
             "title": "העברת מזון במהלך השבת",
             "score": 0.4845,
-            "match": false
+            "match": true
           },
           {
             "rank": 4,
             "id": "p095_card_01",
             "page": 95,
+            "halachic": true,
             "title": "עגלת חימום — הוראות אפיון",
             "score": 0.4949,
-            "match": false
+            "match": true
           },
           {
             "rank": 5,
             "id": "p095_card_03",
             "page": 95,
+            "halachic": true,
             "title": "שימוש בעגלת החימום במהלך השבת",
             "score": 0.4955,
-            "match": false
+            "match": true
           }
         ]
       },
       "bm25": {
         "found_rank": 1,
+        "non_halachic": [],
         "hits": [
           {
             "rank": 1,
             "id": "p095_card_02",
             "page": 95,
+            "halachic": true,
             "title": "עגלת חימום — הנחיות לשבת",
             "score": 27.7152,
             "match": true
@@ -482,6 +553,7 @@
             "rank": 2,
             "id": "p044_card_14",
             "page": 44,
+            "halachic": true,
             "title": "נהלי כשרות למטבח ולחדר אוכל — 14",
             "score": 19.5242,
             "match": false
@@ -490,6 +562,7 @@
             "rank": 3,
             "id": "p044_card_11",
             "page": 44,
+            "halachic": true,
             "title": "נהלי כשרות למטבח ולחדר אוכל — 11",
             "score": 18.6409,
             "match": false
@@ -498,14 +571,16 @@
             "rank": 4,
             "id": "p095_card_03",
             "page": 95,
+            "halachic": true,
             "title": "שימוש בעגלת החימום במהלך השבת",
             "score": 18.1023,
-            "match": false
+            "match": true
           },
           {
             "rank": 5,
             "id": "p096_card_02",
             "page": 96,
+            "halachic": true,
             "title": "עמדת הגשה עם חימום עליון",
             "score": 17.9212,
             "match": false
@@ -514,59 +589,69 @@
       },
       "hybrid": {
         "found_rank": 1,
+        "non_halachic": [],
         "hits": [
           {
             "rank": 1,
             "id": "p095_card_02",
             "page": 95,
+            "halachic": true,
             "title": "עגלת חימום — הנחיות לשבת",
-            "score": 27.7152,
+            "score": 0.0328,
             "match": true
           },
           {
             "rank": 2,
-            "id": "p044_card_14",
-            "page": 44,
-            "title": "נהלי כשרות למטבח ולחדר אוכל — 14",
-            "score": 19.5242,
-            "match": false
+            "id": "p095_card_03",
+            "page": 95,
+            "halachic": true,
+            "title": "שימוש בעגלת החימום במהלך השבת",
+            "score": 0.031,
+            "match": true
           },
           {
             "rank": 3,
-            "id": "p044_card_11",
-            "page": 44,
-            "title": "נהלי כשרות למטבח ולחדר אוכל — 11",
-            "score": 18.6409,
+            "id": "p096_card_02",
+            "page": 96,
+            "halachic": true,
+            "title": "עמדת הגשה עם חימום עליון",
+            "score": 0.0301,
             "match": false
           },
           {
             "rank": 4,
-            "id": "p095_card_03",
+            "id": "p095_card_04",
             "page": 95,
-            "title": "שימוש בעגלת החימום במהלך השבת",
-            "score": 18.1023,
-            "match": false
+            "halachic": true,
+            "title": "העברת מזון במהלך השבת",
+            "score": 0.0298,
+            "match": true
           },
           {
             "rank": 5,
-            "id": "p096_card_02",
-            "page": 96,
-            "title": "עמדת הגשה עם חימום עליון",
-            "score": 17.9212,
-            "match": false
+            "id": "p095_card_05",
+            "page": 95,
+            "halachic": true,
+            "title": "עגלת חימום — הנחיות ליו״ט",
+            "score": 0.0296,
+            "match": true
           }
         ]
       }
     },
     {
+      "id": "sufganiyot_challah",
+      "kind": "exact",
       "question": "האם סופגניות חייבות בהפרשת חלה?",
       "vector": {
         "found_rank": 1,
+        "non_halachic": [],
         "hits": [
           {
             "rank": 1,
             "id": "p043_table_row_14",
             "page": 43,
+            "halachic": true,
             "title": "טבלת הפרשת חלה לפי סוגי מאפה — סופגניות",
             "score": 0.412,
             "match": true
@@ -575,6 +660,7 @@
             "rank": 2,
             "id": "p042_card_14",
             "page": 42,
+            "halachic": true,
             "title": "דגשים לביצוע ההפרשה — 6",
             "score": 0.4585,
             "match": false
@@ -583,6 +669,7 @@
             "rank": 3,
             "id": "p042_card_01",
             "page": 42,
+            "halachic": true,
             "title": "כמות העיסה המתחייבת בהפרשה — 1",
             "score": 0.4728,
             "match": false
@@ -591,6 +678,7 @@
             "rank": 4,
             "id": "p042_card_11",
             "page": 42,
+            "halachic": true,
             "title": "דגשים לביצוע ההפרשה — 3",
             "score": 0.4882,
             "match": false
@@ -599,19 +687,22 @@
             "rank": 5,
             "id": "p043_table_row_04",
             "page": 43,
+            "halachic": true,
             "title": "טבלת הפרשת חלה לפי סוגי מאפה — בלינצ'ס",
             "score": 0.4906,
-            "match": false
+            "match": true
           }
         ]
       },
       "bm25": {
         "found_rank": 1,
+        "non_halachic": [],
         "hits": [
           {
             "rank": 1,
             "id": "p043_table_row_14",
             "page": 43,
+            "halachic": true,
             "title": "טבלת הפרשת חלה לפי סוגי מאפה — סופגניות",
             "score": 43.6294,
             "match": true
@@ -620,91 +711,105 @@
             "rank": 2,
             "id": "p043_table_row_09",
             "page": 43,
+            "halachic": true,
             "title": "טבלת הפרשת חלה לפי סוגי מאפה — חלה/חלה מתוקה",
             "score": 24.9971,
-            "match": false
+            "match": true
           },
           {
             "rank": 3,
             "id": "p043_table_row_10",
             "page": 43,
+            "halachic": true,
             "title": "טבלת הפרשת חלה לפי סוגי מאפה — חצ'פורי",
             "score": 24.9327,
-            "match": false
+            "match": true
           },
           {
             "rank": 4,
             "id": "p043_table_row_12",
             "page": 43,
+            "halachic": true,
             "title": "טבלת הפרשת חלה לפי סוגי מאפה — לחם",
             "score": 24.9327,
-            "match": false
+            "match": true
           },
           {
             "rank": 5,
             "id": "p043_table_row_13",
             "page": 43,
+            "halachic": true,
             "title": "טבלת הפרשת חלה לפי סוגי מאפה — מופלטה",
             "score": 24.9327,
-            "match": false
+            "match": true
           }
         ]
       },
       "hybrid": {
         "found_rank": 1,
+        "non_halachic": [],
         "hits": [
           {
             "rank": 1,
             "id": "p043_table_row_14",
             "page": 43,
+            "halachic": true,
             "title": "טבלת הפרשת חלה לפי סוגי מאפה — סופגניות",
-            "score": 43.6294,
+            "score": 0.0328,
             "match": true
           },
           {
             "rank": 2,
-            "id": "p043_table_row_09",
+            "id": "p043_table_row_10",
             "page": 43,
-            "title": "טבלת הפרשת חלה לפי סוגי מאפה — חלה/חלה מתוקה",
-            "score": 24.9971,
-            "match": false
+            "halachic": true,
+            "title": "טבלת הפרשת חלה לפי סוגי מאפה — חצ'פורי",
+            "score": 0.0285,
+            "match": true
           },
           {
             "rank": 3,
-            "id": "p043_table_row_10",
+            "id": "p043_table_row_04",
             "page": 43,
-            "title": "טבלת הפרשת חלה לפי סוגי מאפה — חצ'פורי",
-            "score": 24.9327,
-            "match": false
+            "halachic": true,
+            "title": "טבלת הפרשת חלה לפי סוגי מאפה — בלינצ'ס",
+            "score": 0.028,
+            "match": true
           },
           {
             "rank": 4,
-            "id": "p043_table_row_12",
+            "id": "p043_table_row_20",
             "page": 43,
-            "title": "טבלת הפרשת חלה לפי סוגי מאפה — לחם",
-            "score": 24.9327,
-            "match": false
+            "halachic": true,
+            "title": "טבלת הפרשת חלה לפי סוגי מאפה — פחזניות",
+            "score": 0.0277,
+            "match": true
           },
           {
             "rank": 5,
-            "id": "p043_table_row_13",
-            "page": 43,
-            "title": "טבלת הפרשת חלה לפי סוגי מאפה — מופלטה",
-            "score": 24.9327,
+            "id": "p042_card_14",
+            "page": 42,
+            "halachic": true,
+            "title": "דגשים לביצוע ההפרשה — 6",
+            "score": 0.0161,
             "match": false
           }
         ]
       }
     },
     {
+      "id": "flour_sieve_mesh",
+      "kind": "exact",
       "question": "מה בודקים ברשת של נפת הקמח?",
       "vector": {
-        "found_rank": null,
+        "found_rank": 2,
+        "non_halachic": [],
         "hits": [
           {
             "rank": 1,
             "id": "p018_card_01",
             "page": 18,
+            "halachic": true,
             "title": "קמח מצה",
             "score": 0.4515,
             "match": false
@@ -713,14 +818,16 @@
             "rank": 2,
             "id": "p033_card_09",
             "page": 33,
+            "halachic": true,
             "title": "נפה חשמלית — הוראות תפעול — 6",
             "score": 0.4724,
-            "match": false
+            "match": true
           },
           {
             "rank": 3,
             "id": "p034_card_08",
             "page": 34,
+            "halachic": true,
             "title": "הוראות ניקוי – 6",
             "score": 0.4848,
             "match": false
@@ -729,6 +836,7 @@
             "rank": 4,
             "id": "p034_card_05",
             "page": 34,
+            "halachic": true,
             "title": "הוראות ניקוי – 3",
             "score": 0.4932,
             "match": false
@@ -737,6 +845,7 @@
             "rank": 5,
             "id": "p034_card_07",
             "page": 34,
+            "halachic": true,
             "title": "הוראות ניקוי – 5",
             "score": 0.4958,
             "match": false
@@ -744,20 +853,23 @@
         ]
       },
       "bm25": {
-        "found_rank": 2,
+        "found_rank": 1,
+        "non_halachic": [],
         "hits": [
           {
             "rank": 1,
             "id": "p033_card_09",
             "page": 33,
+            "halachic": true,
             "title": "נפה חשמלית — הוראות תפעול — 6",
             "score": 28.5222,
-            "match": false
+            "match": true
           },
           {
             "rank": 2,
             "id": "p033_card_08",
             "page": 33,
+            "halachic": true,
             "title": "נפה חשמלית — הוראות תפעול — 5",
             "score": 24.9634,
             "match": true
@@ -766,6 +878,7 @@
             "rank": 3,
             "id": "p034_card_07",
             "page": 34,
+            "halachic": true,
             "title": "הוראות ניקוי – 5",
             "score": 23.3542,
             "match": false
@@ -774,6 +887,7 @@
             "rank": 4,
             "id": "p034_card_03",
             "page": 34,
+            "halachic": true,
             "title": "הוראות ניקוי – 1",
             "score": 21.0155,
             "match": false
@@ -782,6 +896,7 @@
             "rank": 5,
             "id": "p034_card_05",
             "page": 34,
+            "halachic": true,
             "title": "הוראות ניקוי – 3",
             "score": 19.9667,
             "match": false
@@ -789,60 +904,70 @@
         ]
       },
       "hybrid": {
-        "found_rank": 2,
+        "found_rank": 1,
+        "non_halachic": [],
         "hits": [
           {
             "rank": 1,
             "id": "p033_card_09",
             "page": 33,
+            "halachic": true,
             "title": "נפה חשמלית — הוראות תפעול — 6",
-            "score": 28.5222,
-            "match": false
-          },
-          {
-            "rank": 2,
-            "id": "p033_card_08",
-            "page": 33,
-            "title": "נפה חשמלית — הוראות תפעול — 5",
-            "score": 24.9634,
+            "score": 0.0325,
             "match": true
           },
           {
-            "rank": 3,
+            "rank": 2,
             "id": "p034_card_07",
             "page": 34,
+            "halachic": true,
             "title": "הוראות ניקוי – 5",
-            "score": 23.3542,
+            "score": 0.0313,
+            "match": false
+          },
+          {
+            "rank": 3,
+            "id": "p034_card_05",
+            "page": 34,
+            "halachic": true,
+            "title": "הוראות ניקוי – 3",
+            "score": 0.031,
             "match": false
           },
           {
             "rank": 4,
-            "id": "p034_card_03",
+            "id": "p034_card_08",
             "page": 34,
-            "title": "הוראות ניקוי – 1",
-            "score": 21.0155,
+            "halachic": true,
+            "title": "הוראות ניקוי – 6",
+            "score": 0.03,
             "match": false
           },
           {
             "rank": 5,
-            "id": "p034_card_05",
-            "page": 34,
-            "title": "הוראות ניקוי – 3",
-            "score": 19.9667,
-            "match": false
+            "id": "p033_card_01",
+            "page": 33,
+            "halachic": true,
+            "title": "נפה חשמלית",
+            "score": 0.0294,
+            "match": true
           }
         ]
       }
     },
     {
+      "id": "kfar_nofesh",
+      "kind": "exact",
       "question": "מה כשרות המוצרים בכפר נופש?",
       "vector": {
         "found_rank": 1,
+        "non_halachic": [],
         "hits": [
           {
             "rank": 1,
             "id": "p134_table_cell_39",
             "page": 134,
+            "halachic": true,
             "title": "כשרות רענון מבצעי — כפר נופש",
             "score": 0.4584,
             "match": true
@@ -851,6 +976,7 @@
             "rank": 2,
             "id": "p134_table_row_37",
             "page": 134,
+            "halachic": true,
             "title": "כשרות רענון מבצעי — מה כשרות המוצרים?",
             "score": 0.4626,
             "match": true
@@ -859,35 +985,40 @@
             "rank": 3,
             "id": "p134_table_cell_41",
             "page": 134,
+            "halachic": true,
             "title": "כשרות רענון מבצעי — בית מלון",
             "score": 0.4896,
-            "match": false
+            "match": true
           },
           {
             "rank": 4,
             "id": "p134_table_row_13",
             "page": 134,
+            "halachic": true,
             "title": "כשרות פודטראק — מה כשרות המוצרים?",
             "score": 0.5003,
-            "match": false
+            "match": true
           },
           {
             "rank": 5,
             "id": "p134_table_cell_43",
             "page": 134,
+            "halachic": true,
             "title": "כשרות רענון מבצעי — תרומת מזון מאושרת",
             "score": 0.5258,
-            "match": false
+            "match": true
           }
         ]
       },
       "bm25": {
         "found_rank": 1,
+        "non_halachic": [],
         "hits": [
           {
             "rank": 1,
             "id": "p134_table_cell_39",
             "page": 134,
+            "halachic": true,
             "title": "כשרות רענון מבצעי — כפר נופש",
             "score": 31.3727,
             "match": true
@@ -896,6 +1027,7 @@
             "rank": 2,
             "id": "p134_table_row_37",
             "page": 134,
+            "halachic": true,
             "title": "כשרות רענון מבצעי — מה כשרות המוצרים?",
             "score": 28.1721,
             "match": true
@@ -904,83 +1036,96 @@
             "rank": 3,
             "id": "p134_table_cell_32",
             "page": 134,
+            "halachic": true,
             "title": "כשרות רענון מבצעי — כפר נופש",
             "score": 22.6992,
-            "match": false
+            "match": true
           },
           {
             "rank": 4,
             "id": "p134_table_cell_25",
             "page": 134,
+            "halachic": true,
             "title": "כשרות רענון מבצעי — כפר נופש",
             "score": 22.4155,
-            "match": false
+            "match": true
           },
           {
             "rank": 5,
             "id": "p134_table_cell_46",
             "page": 134,
+            "halachic": true,
             "title": "כשרות רענון מבצעי — כפר נופש",
             "score": 22.2844,
-            "match": false
+            "match": true
           }
         ]
       },
       "hybrid": {
         "found_rank": 1,
+        "non_halachic": [],
         "hits": [
           {
             "rank": 1,
             "id": "p134_table_cell_39",
             "page": 134,
+            "halachic": true,
             "title": "כשרות רענון מבצעי — כפר נופש",
-            "score": 31.3727,
+            "score": 0.0328,
             "match": true
           },
           {
             "rank": 2,
             "id": "p134_table_row_37",
             "page": 134,
+            "halachic": true,
             "title": "כשרות רענון מבצעי — מה כשרות המוצרים?",
-            "score": 28.1721,
+            "score": 0.0323,
             "match": true
           },
           {
             "rank": 3,
-            "id": "p134_table_cell_32",
+            "id": "p134_table_row_13",
             "page": 134,
-            "title": "כשרות רענון מבצעי — כפר נופש",
-            "score": 22.6992,
-            "match": false
+            "halachic": true,
+            "title": "כשרות פודטראק — מה כשרות המוצרים?",
+            "score": 0.0308,
+            "match": true
           },
           {
             "rank": 4,
-            "id": "p134_table_cell_25",
+            "id": "p134_table_cell_41",
             "page": 134,
-            "title": "כשרות רענון מבצעי — כפר נופש",
-            "score": 22.4155,
-            "match": false
+            "halachic": true,
+            "title": "כשרות רענון מבצעי — בית מלון",
+            "score": 0.0298,
+            "match": true
           },
           {
             "rank": 5,
-            "id": "p134_table_cell_46",
+            "id": "p134_table_cell_40",
             "page": 134,
-            "title": "כשרות רענון מבצעי — כפר נופש",
-            "score": 22.2844,
-            "match": false
+            "halachic": true,
+            "title": "כשרות רענון מבצעי — 'חיבוק חם'",
+            "score": 0.0296,
+            "match": true
           }
         ]
       }
     },
     {
+      "id": "hibuk_ham",
+      "kind": "exact",
       "question": "מה כשרות המוצרים בחיבוק חם?",
       "vector": {
         "found_rank": 1,
+        "non_halachic": [],
         "hits": [
           {
             "rank": 1,
             "id": "p134_table_cell_40",
             "page": 134,
+            "halachic": true,
             "title": "כשרות רענון מבצעי — 'חיבוק חם'",
             "score": 0.381,
             "match": true
@@ -989,6 +1134,7 @@
             "rank": 2,
             "id": "p012_card_11",
             "page": 12,
+            "halachic": true,
             "title": "כשרות חומרי הגלם — 10",
             "score": 0.5103,
             "match": false
@@ -997,114 +1143,2815 @@
             "rank": 3,
             "id": "p134_table_cell_26",
             "page": 134,
+            "halachic": true,
             "title": "כשרות רענון מבצעי — 'חיבוק חם'",
             "score": 0.5195,
-            "match": false
+            "match": true
           },
           {
             "rank": 4,
             "id": "p134_table_cell_33",
             "page": 134,
+            "halachic": true,
             "title": "כשרות רענון מבצעי — 'חיבוק חם'",
             "score": 0.5196,
-            "match": false
+            "match": true
           },
           {
             "rank": 5,
             "id": "p134_table_cell_47",
             "page": 134,
+            "halachic": true,
             "title": "כשרות רענון מבצעי — 'חיבוק חם'",
             "score": 0.5266,
+            "match": true
+          }
+        ]
+      },
+      "bm25": {
+        "found_rank": 1,
+        "non_halachic": [],
+        "hits": [
+          {
+            "rank": 1,
+            "id": "p134_table_row_13",
+            "page": 134,
+            "halachic": true,
+            "title": "כשרות פודטראק — מה כשרות המוצרים?",
+            "score": 18.2045,
+            "match": true
+          },
+          {
+            "rank": 2,
+            "id": "p134_table_cell_40",
+            "page": 134,
+            "halachic": true,
+            "title": "כשרות רענון מבצעי — 'חיבוק חם'",
+            "score": 17.3112,
+            "match": true
+          },
+          {
+            "rank": 3,
+            "id": "p134_table_cell_15",
+            "page": 134,
+            "halachic": true,
+            "title": "כשרות פודטראק — כוורת",
+            "score": 17.2079,
+            "match": true
+          },
+          {
+            "rank": 4,
+            "id": "p134_table_cell_17",
+            "page": 134,
+            "halachic": true,
+            "title": "כשרות פודטראק — תרומת מזון",
+            "score": 17.2079,
+            "match": true
+          },
+          {
+            "rank": 5,
+            "id": "p134_table_cell_41",
+            "page": 134,
+            "halachic": true,
+            "title": "כשרות רענון מבצעי — בית מלון",
+            "score": 17.1061,
+            "match": true
+          }
+        ]
+      },
+      "hybrid": {
+        "found_rank": 1,
+        "non_halachic": [],
+        "hits": [
+          {
+            "rank": 1,
+            "id": "p134_table_cell_40",
+            "page": 134,
+            "halachic": true,
+            "title": "כשרות רענון מבצעי — 'חיבוק חם'",
+            "score": 0.0325,
+            "match": true
+          },
+          {
+            "rank": 2,
+            "id": "p134_table_row_37",
+            "page": 134,
+            "halachic": true,
+            "title": "כשרות רענון מבצעי — מה כשרות המוצרים?",
+            "score": 0.0292,
+            "match": true
+          },
+          {
+            "rank": 3,
+            "id": "p130_card_04",
+            "page": 130,
+            "halachic": true,
+            "title": "כשרות מוצרי המזון – סעיף 4",
+            "score": 0.0271,
+            "match": false
+          },
+          {
+            "rank": 4,
+            "id": "p134_table_row_13",
+            "page": 134,
+            "halachic": true,
+            "title": "כשרות פודטראק — מה כשרות המוצרים?",
+            "score": 0.0164,
+            "match": true
+          },
+          {
+            "rank": 5,
+            "id": "p012_card_11",
+            "page": 12,
+            "halachic": true,
+            "title": "כשרות חומרי הגלם — 10",
+            "score": 0.0161,
+            "match": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "rice_paraphrase",
+      "kind": "paraphrase",
+      "question": "בזמן מיון ידני של הגרגרים על משטח מואר מצאתי כמה תולעים. מתי פוסלים את כל האספקה של האורז?",
+      "vector": {
+        "found_rank": 2,
+        "non_halachic": [],
+        "hits": [
+          {
+            "rank": 1,
+            "id": "p031_card_03",
+            "page": 31,
+            "halachic": true,
+            "title": "הוראות תפעול – 1",
+            "score": 0.5061,
+            "match": false
+          },
+          {
+            "rank": 2,
+            "id": "p015_card_02",
+            "page": 15,
+            "halachic": true,
+            "title": "אורז (שאינו ברור באריזת וואקום)",
+            "score": 0.5272,
+            "match": true
+          },
+          {
+            "rank": 3,
+            "id": "p031_card_06",
+            "page": 31,
+            "halachic": true,
+            "title": "הוראות תפעול – 4",
+            "score": 0.5446,
+            "match": false
+          },
+          {
+            "rank": 4,
+            "id": "p032_card_10",
+            "page": 32,
+            "halachic": true,
+            "title": "הוראות לסוף יום עבודה — 4",
+            "score": 0.5466,
+            "match": false
+          },
+          {
+            "rank": 5,
+            "id": "p031_card_02",
+            "page": 31,
+            "halachic": true,
+            "title": "3. הפרדה באמצעות אוויר",
+            "score": 0.5491,
             "match": false
           }
         ]
       },
       "bm25": {
         "found_rank": 2,
+        "non_halachic": [],
         "hits": [
           {
             "rank": 1,
-            "id": "p134_table_row_13",
-            "page": 134,
-            "title": "כשרות פודטראק — מה כשרות המוצרים?",
-            "score": 18.2045,
+            "id": "p014_figure_17",
+            "page": 14,
+            "halachic": true,
+            "title": "חדקונית האורז",
+            "score": 25.4757,
             "match": false
           },
           {
             "rank": 2,
-            "id": "p134_table_cell_40",
-            "page": 134,
-            "title": "כשרות רענון מבצעי — 'חיבוק חם'",
-            "score": 17.3112,
+            "id": "p015_card_02",
+            "page": 15,
+            "halachic": true,
+            "title": "אורז (שאינו ברור באריזת וואקום)",
+            "score": 25.0933,
             "match": true
           },
           {
             "rank": 3,
-            "id": "p134_table_cell_15",
-            "page": 134,
-            "title": "כשרות פודטראק — כוורת",
-            "score": 17.2079,
+            "id": "p031_card_03",
+            "page": 31,
+            "halachic": true,
+            "title": "הוראות תפעול – 1",
+            "score": 21.3106,
             "match": false
           },
           {
             "rank": 4,
-            "id": "p134_table_cell_17",
-            "page": 134,
-            "title": "כשרות פודטראק — תרומת מזון",
-            "score": 17.2079,
+            "id": "p111_card_03",
+            "page": 111,
+            "halachic": true,
+            "title": "2. עגלת חימום/משטח חימום",
+            "score": 12.0162,
             "match": false
           },
           {
             "rank": 5,
-            "id": "p134_table_cell_41",
-            "page": 134,
-            "title": "כשרות רענון מבצעי — בית מלון",
-            "score": 17.1061,
+            "id": "p015_card_01",
+            "page": 15,
+            "halachic": true,
+            "title": "אפונה חצויה יבשה, בורגול, גריסים, גרעיני תירס (פופקורן), חיטה, סולת, עדשים, קוסקוס, קינואה (שאינם ברורים באריזת וואקום)",
+            "score": 11.9947,
+            "match": true
+          }
+        ]
+      },
+      "hybrid": {
+        "found_rank": 2,
+        "non_halachic": [],
+        "hits": [
+          {
+            "rank": 1,
+            "id": "p031_card_03",
+            "page": 31,
+            "halachic": true,
+            "title": "הוראות תפעול – 1",
+            "score": 0.0323,
+            "match": false
+          },
+          {
+            "rank": 2,
+            "id": "p015_card_02",
+            "page": 15,
+            "halachic": true,
+            "title": "אורז (שאינו ברור באריזת וואקום)",
+            "score": 0.0323,
+            "match": true
+          },
+          {
+            "rank": 3,
+            "id": "p014_figure_17",
+            "page": 14,
+            "halachic": true,
+            "title": "חדקונית האורז",
+            "score": 0.0311,
+            "match": false
+          },
+          {
+            "rank": 4,
+            "id": "p031_card_06",
+            "page": 31,
+            "halachic": true,
+            "title": "הוראות תפעול – 4",
+            "score": 0.0308,
+            "match": false
+          },
+          {
+            "rank": 5,
+            "id": "p015_card_01",
+            "page": 15,
+            "halachic": true,
+            "title": "אפונה חצויה יבשה, בורגול, גריסים, גרעיני תירס (פופקורן), חיטה, סולת, עדשים, קוסקוס, קינואה (שאינם ברורים באריזת וואקום)",
+            "score": 0.0287,
+            "match": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "storage_paraphrase",
+      "kind": "paraphrase",
+      "question": "סיימתי לבדוק קטניות ולא הכנסתי אותן לקירור. עד מתי עוד מותר להשתמש בהן?",
+      "vector": {
+        "found_rank": 1,
+        "non_halachic": [],
+        "hits": [
+          {
+            "rank": 1,
+            "id": "p036_card_02",
+            "page": 36,
+            "halachic": true,
+            "title": "אחסון קטניות וקמח — 2",
+            "score": 0.5007,
+            "match": true
+          },
+          {
+            "rank": 2,
+            "id": "p082_card_02",
+            "page": 82,
+            "halachic": true,
+            "title": "כוסות יין",
+            "score": 0.5228,
+            "match": false
+          },
+          {
+            "rank": 3,
+            "id": "p036_card_03",
+            "page": 36,
+            "halachic": true,
+            "title": "אחסון קטניות וקמח — 3",
+            "score": 0.5292,
+            "match": true
+          },
+          {
+            "rank": 4,
+            "id": "p130_card_05",
+            "page": 130,
+            "halachic": true,
+            "title": "כשרות מוצרי המזון – סעיף 5",
+            "score": 0.5327,
+            "match": false
+          },
+          {
+            "rank": 5,
+            "id": "p130_card_04",
+            "page": 130,
+            "halachic": true,
+            "title": "כשרות מוצרי המזון – סעיף 4",
+            "score": 0.5367,
+            "match": false
+          }
+        ]
+      },
+      "bm25": {
+        "found_rank": 1,
+        "non_halachic": [],
+        "hits": [
+          {
+            "rank": 1,
+            "id": "p036_card_03",
+            "page": 36,
+            "halachic": true,
+            "title": "אחסון קטניות וקמח — 3",
+            "score": 20.115,
+            "match": true
+          },
+          {
+            "rank": 2,
+            "id": "p036_card_02",
+            "page": 36,
+            "halachic": true,
+            "title": "אחסון קטניות וקמח — 2",
+            "score": 18.7825,
+            "match": true
+          },
+          {
+            "rank": 3,
+            "id": "p036_card_07",
+            "page": 36,
+            "halachic": true,
+            "title": "אחסון קטניות וקמח — 7",
+            "score": 18.3898,
+            "match": true
+          },
+          {
+            "rank": 4,
+            "id": "p036_card_09",
+            "page": 36,
+            "halachic": true,
+            "title": "אחסון קטניות וקמח — 9",
+            "score": 17.5254,
+            "match": true
+          },
+          {
+            "rank": 5,
+            "id": "p036_card_06",
+            "page": 36,
+            "halachic": true,
+            "title": "אחסון קטניות וקמח — 6",
+            "score": 12.8496,
+            "match": true
+          }
+        ]
+      },
+      "hybrid": {
+        "found_rank": 1,
+        "non_halachic": [],
+        "hits": [
+          {
+            "rank": 1,
+            "id": "p036_card_02",
+            "page": 36,
+            "halachic": true,
+            "title": "אחסון קטניות וקמח — 2",
+            "score": 0.0325,
+            "match": true
+          },
+          {
+            "rank": 2,
+            "id": "p036_card_03",
+            "page": 36,
+            "halachic": true,
+            "title": "אחסון קטניות וקמח — 3",
+            "score": 0.0323,
+            "match": true
+          },
+          {
+            "rank": 3,
+            "id": "p036_card_07",
+            "page": 36,
+            "halachic": true,
+            "title": "אחסון קטניות וקמח — 7",
+            "score": 0.0298,
+            "match": true
+          },
+          {
+            "rank": 4,
+            "id": "p036_card_05",
+            "page": 36,
+            "halachic": true,
+            "title": "אחסון קטניות וקמח — 5",
+            "score": 0.029,
+            "match": true
+          },
+          {
+            "rank": 5,
+            "id": "p036_card_09",
+            "page": 36,
+            "halachic": true,
+            "title": "אחסון קטניות וקמח — 9",
+            "score": 0.0284,
+            "match": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "pan_paraphrase",
+      "kind": "paraphrase",
+      "question": "איך מבדילים בין כלי טיגון בשרי לחלבי, והאם מותר להשתמש בו ביום המנוחה?",
+      "vector": {
+        "found_rank": null,
+        "non_halachic": [],
+        "hits": [
+          {
+            "rank": 1,
+            "id": "p055_card_02",
+            "page": 55,
+            "halachic": true,
+            "title": "כף טיגון עכביש",
+            "score": 0.422,
+            "match": false
+          },
+          {
+            "rank": 2,
+            "id": "p055_card_03",
+            "page": 55,
+            "halachic": true,
+            "title": "כף משוט נירוסטה",
+            "score": 0.4427,
+            "match": false
+          },
+          {
+            "rank": 3,
+            "id": "p020_card_02",
+            "page": 20,
+            "halachic": true,
+            "title": "בצל ירוק",
+            "score": 0.4796,
+            "match": false
+          },
+          {
+            "rank": 4,
+            "id": "p080_card_02",
+            "page": 80,
+            "halachic": true,
+            "title": "טרמוס - כד הגשה",
+            "score": 0.4814,
+            "match": false
+          },
+          {
+            "rank": 5,
+            "id": "p059_card_01",
+            "page": 59,
+            "halachic": true,
+            "title": "מדפי אחסון ממתכת",
+            "score": 0.4827,
+            "match": false
+          }
+        ]
+      },
+      "bm25": {
+        "found_rank": null,
+        "non_halachic": [],
+        "hits": [
+          {
+            "rank": 1,
+            "id": "p127_card_06",
+            "page": 127,
+            "halachic": true,
+            "title": "הפרדה בין בשרי לחלבי — 2",
+            "score": 20.1175,
+            "match": false
+          },
+          {
+            "rank": 2,
+            "id": "p127_card_05",
+            "page": 127,
+            "halachic": true,
+            "title": "הפרדה בין בשרי לחלבי — 1",
+            "score": 19.0598,
+            "match": false
+          },
+          {
+            "rank": 3,
+            "id": "p127_card_07",
+            "page": 127,
+            "halachic": true,
+            "title": "הפרדה בין בשרי לחלבי — 3",
+            "score": 18.6436,
+            "match": false
+          },
+          {
+            "rank": 4,
+            "id": "p078_card_01",
+            "page": 78,
+            "halachic": true,
+            "title": "תנור וכיריים ביתי",
+            "score": 17.9689,
+            "match": false
+          },
+          {
+            "rank": 5,
+            "id": "p127_card_08",
+            "page": 127,
+            "halachic": true,
+            "title": "כלי המטבח — 1",
+            "score": 16.4943,
+            "match": false
+          }
+        ]
+      },
+      "hybrid": {
+        "found_rank": null,
+        "non_halachic": [],
+        "hits": [
+          {
+            "rank": 1,
+            "id": "p055_card_02",
+            "page": 55,
+            "halachic": true,
+            "title": "כף טיגון עכביש",
+            "score": 0.0315,
+            "match": false
+          },
+          {
+            "rank": 2,
+            "id": "p078_card_02",
+            "page": 78,
+            "halachic": true,
+            "title": "תנור קומביסטימר",
+            "score": 0.0294,
+            "match": false
+          },
+          {
+            "rank": 3,
+            "id": "p055_card_03",
+            "page": 55,
+            "halachic": true,
+            "title": "כף משוט נירוסטה",
+            "score": 0.0289,
+            "match": false
+          },
+          {
+            "rank": 4,
+            "id": "p127_card_06",
+            "page": 127,
+            "halachic": true,
+            "title": "הפרדה בין בשרי לחלבי — 2",
+            "score": 0.0164,
+            "match": false
+          },
+          {
+            "rank": 5,
+            "id": "p127_card_05",
+            "page": 127,
+            "halachic": true,
+            "title": "הפרדה בין בשרי לחלבי — 1",
+            "score": 0.0161,
+            "match": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "cart_paraphrase",
+      "kind": "paraphrase",
+      "question": "העגלה שמחממת תבניות כבר דולקת. מותר לסובב את ווסת החום באמצע השבת?",
+      "vector": {
+        "found_rank": null,
+        "non_halachic": [],
+        "hits": [
+          {
+            "rank": 1,
+            "id": "p124_card_03",
+            "page": 124,
+            "halachic": true,
+            "title": "הכנות לפני כניסת שבת/חג",
+            "score": 0.4718,
+            "match": false
+          },
+          {
+            "rank": 2,
+            "id": "p094_card_03",
+            "page": 94,
+            "halachic": true,
+            "title": "עגלה למיכלי תרמוקן",
+            "score": 0.4742,
+            "match": false
+          },
+          {
+            "rank": 3,
+            "id": "p112_card_08",
+            "page": 112,
+            "halachic": true,
+            "title": "חג החל צמוד לשבת — 7",
+            "score": 0.4767,
+            "match": false
+          },
+          {
+            "rank": 4,
+            "id": "p124_card_10",
+            "page": 124,
+            "halachic": true,
+            "title": "דגשי בטיחות",
+            "score": 0.4775,
+            "match": false
+          },
+          {
+            "rank": 5,
+            "id": "p125_card_03",
+            "page": 125,
+            "halachic": true,
+            "title": "הכנות לפני כניסת שבת/חג",
+            "score": 0.4779,
+            "match": false
+          }
+        ]
+      },
+      "bm25": {
+        "found_rank": 2,
+        "non_halachic": [],
+        "hits": [
+          {
+            "rank": 1,
+            "id": "p071_card_04",
+            "page": 71,
+            "halachic": true,
+            "title": "סיר בישול קיטור במערכת כללית — הנחיות לשבת — סעיף 2",
+            "score": 34.0459,
+            "match": false
+          },
+          {
+            "rank": 2,
+            "id": "p095_card_02",
+            "page": 95,
+            "halachic": true,
+            "title": "עגלת חימום — הנחיות לשבת",
+            "score": 31.7928,
+            "match": true
+          },
+          {
+            "rank": 3,
+            "id": "p081_card_02",
+            "page": 81,
+            "halachic": true,
+            "title": "השימוש בשבת ייעשה רק בתנאים המצטברים הבאים:",
+            "score": 25.6092,
+            "match": false
+          },
+          {
+            "rank": 4,
+            "id": "p048_card_03",
+            "page": 48,
+            "halachic": true,
+            "title": "ארון חימום — הוראות אפיון",
+            "score": 21.1265,
+            "match": false
+          },
+          {
+            "rank": 5,
+            "id": "p111_card_02",
+            "page": 111,
+            "halachic": true,
+            "title": "1. סיר קיטור",
+            "score": 18.24,
+            "match": false
+          }
+        ]
+      },
+      "hybrid": {
+        "found_rank": 4,
+        "non_halachic": [],
+        "hits": [
+          {
+            "rank": 1,
+            "id": "p124_card_03",
+            "page": 124,
+            "halachic": true,
+            "title": "הכנות לפני כניסת שבת/חג",
+            "score": 0.0164,
+            "match": false
+          },
+          {
+            "rank": 2,
+            "id": "p071_card_04",
+            "page": 71,
+            "halachic": true,
+            "title": "סיר בישול קיטור במערכת כללית — הנחיות לשבת — סעיף 2",
+            "score": 0.0164,
+            "match": false
+          },
+          {
+            "rank": 3,
+            "id": "p094_card_03",
+            "page": 94,
+            "halachic": true,
+            "title": "עגלה למיכלי תרמוקן",
+            "score": 0.0161,
+            "match": false
+          },
+          {
+            "rank": 4,
+            "id": "p095_card_02",
+            "page": 95,
+            "halachic": true,
+            "title": "עגלת חימום — הנחיות לשבת",
+            "score": 0.0161,
+            "match": true
+          },
+          {
+            "rank": 5,
+            "id": "p112_card_08",
+            "page": 112,
+            "halachic": true,
+            "title": "חג החל צמוד לשבת — 7",
+            "score": 0.0159,
+            "match": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "donut_paraphrase",
+      "kind": "paraphrase",
+      "question": "הכנו מאפה מתוק שמטוגן בשמן עמוק. מפרישים עליו חלה עם ברכה?",
+      "vector": {
+        "found_rank": null,
+        "non_halachic": [],
+        "hits": [
+          {
+            "rank": 1,
+            "id": "p115_card_03",
+            "page": 115,
+            "halachic": true,
+            "title": "עירוב תבשילין — 2",
+            "score": 0.4559,
+            "match": false
+          },
+          {
+            "rank": 2,
+            "id": "p038_card_01",
+            "page": 38,
+            "halachic": true,
+            "title": "13",
+            "score": 0.4918,
+            "match": false
+          },
+          {
+            "rank": 3,
+            "id": "p017_card_03",
+            "page": 17,
+            "halachic": true,
+            "title": "קמח (שאינו מנופה באריזת וואקום)",
+            "score": 0.4952,
+            "match": false
+          },
+          {
+            "rank": 4,
+            "id": "p038_card_02",
+            "page": 38,
+            "halachic": true,
+            "title": "14",
+            "score": 0.5132,
+            "match": false
+          },
+          {
+            "rank": 5,
+            "id": "p018_card_03",
+            "page": 18,
+            "halachic": true,
+            "title": "שומשום, קצח, גרעיני כוסברה, כמון, פשתן (שאינם ברורים באריזת וואקום)",
+            "score": 0.5221,
+            "match": false
+          }
+        ]
+      },
+      "bm25": {
+        "found_rank": 1,
+        "non_halachic": [],
+        "hits": [
+          {
+            "rank": 1,
+            "id": "p043_table_row_15",
+            "page": 43,
+            "halachic": true,
+            "title": "טבלת הפרשת חלה לפי סוגי מאפה — סמבוסק",
+            "score": 42.3709,
+            "match": true
+          },
+          {
+            "rank": 2,
+            "id": "p043_table_row_01",
+            "page": 43,
+            "halachic": true,
+            "title": "טבלת הפרשת חלה לפי סוגי מאפה — אגרול",
+            "score": 41.1322,
+            "match": true
+          },
+          {
+            "rank": 3,
+            "id": "p043_table_row_08",
+            "page": 43,
+            "halachic": true,
+            "title": "טבלת הפרשת חלה לפי סוגי מאפה — זלאביה/ספינג'",
+            "score": 27.1019,
+            "match": true
+          },
+          {
+            "rank": 4,
+            "id": "p043_table_row_24",
+            "page": 43,
+            "halachic": true,
+            "title": "טבלת הפרשת חלה לפי סוגי מאפה — פריקסה",
+            "score": 23.2842,
+            "match": true
+          },
+          {
+            "rank": 5,
+            "id": "p042_card_05",
+            "page": 42,
+            "halachic": true,
+            "title": "סוגי בצקים — 2",
+            "score": 18.8082,
             "match": false
           }
         ]
       },
       "hybrid": {
         "found_rank": 2,
+        "non_halachic": [],
         "hits": [
           {
             "rank": 1,
-            "id": "p134_table_row_13",
-            "page": 134,
-            "title": "כשרות פודטראק — מה כשרות המוצרים?",
-            "score": 18.2045,
+            "id": "p115_card_03",
+            "page": 115,
+            "halachic": true,
+            "title": "עירוב תבשילין — 2",
+            "score": 0.0164,
             "match": false
           },
           {
             "rank": 2,
-            "id": "p134_table_cell_40",
+            "id": "p043_table_row_15",
+            "page": 43,
+            "halachic": true,
+            "title": "טבלת הפרשת חלה לפי סוגי מאפה — סמבוסק",
+            "score": 0.0164,
+            "match": true
+          },
+          {
+            "rank": 3,
+            "id": "p038_card_01",
+            "page": 38,
+            "halachic": true,
+            "title": "13",
+            "score": 0.0161,
+            "match": false
+          },
+          {
+            "rank": 4,
+            "id": "p043_table_row_01",
+            "page": 43,
+            "halachic": true,
+            "title": "טבלת הפרשת חלה לפי סוגי מאפה — אגרול",
+            "score": 0.0161,
+            "match": true
+          },
+          {
+            "rank": 5,
+            "id": "p017_card_03",
+            "page": 17,
+            "halachic": true,
+            "title": "קמח (שאינו מנופה באריזת וואקום)",
+            "score": 0.0159,
+            "match": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "sieve_paraphrase",
+      "kind": "paraphrase",
+      "question": "לפני שמפעילים את מכונת ניפוי הקמח, איך בודקים שהרשת לא קרועה?",
+      "vector": {
+        "found_rank": null,
+        "non_halachic": [],
+        "hits": [
+          {
+            "rank": 1,
+            "id": "p032_card_08",
+            "page": 32,
+            "halachic": true,
+            "title": "הוראות לסוף יום עבודה — 2",
+            "score": 0.4012,
+            "match": false
+          },
+          {
+            "rank": 2,
+            "id": "p031_card_04",
+            "page": 31,
+            "halachic": true,
+            "title": "הוראות תפעול – 2",
+            "score": 0.4116,
+            "match": false
+          },
+          {
+            "rank": 3,
+            "id": "p032_card_09",
+            "page": 32,
+            "halachic": true,
+            "title": "הוראות לסוף יום עבודה — 3",
+            "score": 0.455,
+            "match": false
+          },
+          {
+            "rank": 4,
+            "id": "p031_card_01",
+            "page": 31,
+            "halachic": true,
+            "title": "2. בירור חזותי",
+            "score": 0.4616,
+            "match": false
+          },
+          {
+            "rank": 5,
+            "id": "p034_card_07",
+            "page": 34,
+            "halachic": true,
+            "title": "הוראות ניקוי – 5",
+            "score": 0.4624,
+            "match": false
+          }
+        ]
+      },
+      "bm25": {
+        "found_rank": null,
+        "non_halachic": [],
+        "hits": [
+          {
+            "rank": 1,
+            "id": "p034_card_03",
+            "page": 34,
+            "halachic": true,
+            "title": "הוראות ניקוי – 1",
+            "score": 22.5919,
+            "match": false
+          },
+          {
+            "rank": 2,
+            "id": "p034_card_01",
+            "page": 34,
+            "halachic": true,
+            "title": "הוראות ניקוי — 9",
+            "score": 20.4205,
+            "match": false
+          },
+          {
+            "rank": 3,
+            "id": "p017_card_03",
+            "page": 17,
+            "halachic": true,
+            "title": "קמח (שאינו מנופה באריזת וואקום)",
+            "score": 19.5488,
+            "match": false
+          },
+          {
+            "rank": 4,
+            "id": "p065_card_01",
+            "page": 65,
+            "halachic": true,
+            "title": "מכונת רידוד בצק",
+            "score": 19.0561,
+            "match": false
+          },
+          {
+            "rank": 5,
+            "id": "p034_card_05",
+            "page": 34,
+            "halachic": true,
+            "title": "הוראות ניקוי – 3",
+            "score": 18.5557,
+            "match": false
+          }
+        ]
+      },
+      "hybrid": {
+        "found_rank": 3,
+        "non_halachic": [],
+        "hits": [
+          {
+            "rank": 1,
+            "id": "p065_card_01",
+            "page": 65,
+            "halachic": true,
+            "title": "מכונת רידוד בצק",
+            "score": 0.0297,
+            "match": false
+          },
+          {
+            "rank": 2,
+            "id": "p031_card_04",
+            "page": 31,
+            "halachic": true,
+            "title": "הוראות תפעול – 2",
+            "score": 0.0295,
+            "match": false
+          },
+          {
+            "rank": 3,
+            "id": "p033_card_09",
+            "page": 33,
+            "halachic": true,
+            "title": "נפה חשמלית — הוראות תפעול — 6",
+            "score": 0.0294,
+            "match": true
+          },
+          {
+            "rank": 4,
+            "id": "p034_card_08",
+            "page": 34,
+            "halachic": true,
+            "title": "הוראות ניקוי – 6",
+            "score": 0.029,
+            "match": false
+          },
+          {
+            "rank": 5,
+            "id": "p034_card_07",
+            "page": 34,
+            "halachic": true,
+            "title": "הוראות ניקוי – 5",
+            "score": 0.0289,
+            "match": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "refresh_paraphrase",
+      "kind": "paraphrase",
+      "question": "יוצאים לנופש מטעם היחידה. איזו רמת כשרות נדרשת לאוכל במקום הנופש?",
+      "vector": {
+        "found_rank": null,
+        "non_halachic": [],
+        "hits": [
+          {
+            "rank": 1,
+            "id": "p122_card_04",
+            "page": 122,
+            "halachic": true,
+            "title": "שבתות ומועדים",
+            "score": 0.4141,
+            "match": false
+          },
+          {
+            "rank": 2,
+            "id": "p044_card_13",
+            "page": 44,
+            "halachic": true,
+            "title": "נהלי כשרות למטבח ולחדר אוכל — 13",
+            "score": 0.4306,
+            "match": false
+          },
+          {
+            "rank": 3,
+            "id": "p123_card_02",
+            "page": 123,
+            "halachic": true,
+            "title": "כללי – כלי אוכל",
+            "score": 0.4412,
+            "match": false
+          },
+          {
+            "rank": 4,
+            "id": "p123_card_04",
+            "page": 123,
+            "halachic": true,
+            "title": "שבתות ומועדים",
+            "score": 0.4433,
+            "match": false
+          },
+          {
+            "rank": 5,
+            "id": "p107_card_03",
+            "page": 107,
+            "halachic": true,
+            "title": "נהלי שבת למטבח וחדר אוכל — סעיף 3",
+            "score": 0.4505,
+            "match": false
+          }
+        ]
+      },
+      "bm25": {
+        "found_rank": 1,
+        "non_halachic": [],
+        "hits": [
+          {
+            "rank": 1,
+            "id": "p134_table_cell_32",
             "page": 134,
-            "title": "כשרות רענון מבצעי — 'חיבוק חם'",
-            "score": 17.3112,
+            "halachic": true,
+            "title": "כשרות רענון מבצעי — כפר נופש",
+            "score": 25.638,
+            "match": true
+          },
+          {
+            "rank": 2,
+            "id": "p134_table_row_30",
+            "page": 134,
+            "halachic": true,
+            "title": "כשרות רענון מבצעי — מי משגיח הכשרות במקום?",
+            "score": 21.9784,
+            "match": true
+          },
+          {
+            "rank": 3,
+            "id": "p134_table_cell_25",
+            "page": 134,
+            "halachic": true,
+            "title": "כשרות רענון מבצעי — כפר נופש",
+            "score": 21.6413,
+            "match": true
+          },
+          {
+            "rank": 4,
+            "id": "p134_table_cell_39",
+            "page": 134,
+            "halachic": true,
+            "title": "כשרות רענון מבצעי — כפר נופש",
+            "score": 18.4048,
+            "match": true
+          },
+          {
+            "rank": 5,
+            "id": "p134_table_cell_46",
+            "page": 134,
+            "halachic": true,
+            "title": "כשרות רענון מבצעי — כפר נופש",
+            "score": 18.2929,
+            "match": true
+          }
+        ]
+      },
+      "hybrid": {
+        "found_rank": 3,
+        "non_halachic": [],
+        "hits": [
+          {
+            "rank": 1,
+            "id": "p121_card_07",
+            "page": 121,
+            "halachic": true,
+            "title": "פנייה לרבנות היחידה",
+            "score": 0.0274,
+            "match": false
+          },
+          {
+            "rank": 2,
+            "id": "p122_card_04",
+            "page": 122,
+            "halachic": true,
+            "title": "שבתות ומועדים",
+            "score": 0.0164,
+            "match": false
+          },
+          {
+            "rank": 3,
+            "id": "p134_table_cell_32",
+            "page": 134,
+            "halachic": true,
+            "title": "כשרות רענון מבצעי — כפר נופש",
+            "score": 0.0164,
+            "match": true
+          },
+          {
+            "rank": 4,
+            "id": "p044_card_13",
+            "page": 44,
+            "halachic": true,
+            "title": "נהלי כשרות למטבח ולחדר אוכל — 13",
+            "score": 0.0161,
+            "match": false
+          },
+          {
+            "rank": 5,
+            "id": "p134_table_row_30",
+            "page": 134,
+            "halachic": true,
+            "title": "כשרות רענון מבצעי — מי משגיח הכשרות במקום?",
+            "score": 0.0161,
+            "match": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "keveret_file",
+      "kind": "exception",
+      "question": "מה חייב להימצא בתיק הכשרות של זכיין בכוורת?",
+      "vector": {
+        "found_rank": null,
+        "non_halachic": [],
+        "hits": [
+          {
+            "rank": 1,
+            "id": "p128_card_05",
+            "page": 128,
+            "halachic": true,
+            "title": "כיור לנטילת ידים",
+            "score": 0.4733,
+            "match": false
+          },
+          {
+            "rank": 2,
+            "id": "p014_figure_09",
+            "page": 14,
+            "halachic": true,
+            "title": "פסילת הגזר בוגר",
+            "score": 0.5215,
+            "match": false
+          },
+          {
+            "rank": 3,
+            "id": "p134_table_cell_20",
+            "page": 134,
+            "halachic": true,
+            "title": "כשרות פודטראק — כוורת",
+            "score": 0.5245,
+            "match": false
+          },
+          {
+            "rank": 4,
+            "id": "p032_card_04",
+            "page": 32,
+            "halachic": true,
+            "title": "הוראות לסוף יום עבודה — 10",
+            "score": 0.5302,
+            "match": false
+          },
+          {
+            "rank": 5,
+            "id": "p014_figure_22",
+            "page": 14,
+            "halachic": true,
+            "title": "כיני ספרים",
+            "score": 0.5322,
+            "match": false
+          }
+        ]
+      },
+      "bm25": {
+        "found_rank": 3,
+        "non_halachic": [],
+        "hits": [
+          {
+            "rank": 1,
+            "id": "p128_card_06",
+            "page": 128,
+            "halachic": true,
+            "title": "ביקורת ובקרה — 1",
+            "score": 22.6071,
+            "match": false
+          },
+          {
+            "rank": 2,
+            "id": "p134_table_cell_10",
+            "page": 134,
+            "halachic": true,
+            "title": "כשרות פודטראק — כוורת",
+            "score": 17.1784,
+            "match": false
+          },
+          {
+            "rank": 3,
+            "id": "p126_card_01",
+            "page": 126,
+            "halachic": true,
+            "title": "תיק כשרות",
+            "score": 16.0987,
+            "match": true
+          },
+          {
+            "rank": 4,
+            "id": "p134_table_row_08",
+            "page": 134,
+            "halachic": true,
+            "title": "כשרות פודטראק — מי משגיח הכשרות באירוע?",
+            "score": 15.6577,
+            "match": false
+          },
+          {
+            "rank": 5,
+            "id": "p129_card_06",
+            "page": 129,
+            "halachic": true,
+            "title": "תיק כשרות",
+            "score": 15.436,
+            "match": false
+          }
+        ]
+      },
+      "hybrid": {
+        "found_rank": null,
+        "non_halachic": [],
+        "hits": [
+          {
+            "rank": 1,
+            "id": "p032_card_04",
+            "page": 32,
+            "halachic": true,
+            "title": "הוראות לסוף יום עבודה — 10",
+            "score": 0.0308,
+            "match": false
+          },
+          {
+            "rank": 2,
+            "id": "p134_table_cell_10",
+            "page": 134,
+            "halachic": true,
+            "title": "כשרות פודטראק — כוורת",
+            "score": 0.0304,
+            "match": false
+          },
+          {
+            "rank": 3,
+            "id": "p134_table_cell_20",
+            "page": 134,
+            "halachic": true,
+            "title": "כשרות פודטראק — כוורת",
+            "score": 0.0304,
+            "match": false
+          },
+          {
+            "rank": 4,
+            "id": "p128_card_06",
+            "page": 128,
+            "halachic": true,
+            "title": "ביקורת ובקרה — 1",
+            "score": 0.0299,
+            "match": false
+          },
+          {
+            "rank": 5,
+            "id": "p134_table_cell_05",
+            "page": 134,
+            "halachic": true,
+            "title": "כשרות פודטראק — כוורת",
+            "score": 0.0284,
+            "match": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "keveret_meat",
+      "kind": "exception",
+      "question": "איזו כשרות נדרשת לבשר ולחלב שנמכרים בדוכן כוורת?",
+      "vector": {
+        "found_rank": null,
+        "non_halachic": [],
+        "hits": [
+          {
+            "rank": 1,
+            "id": "p134_table_cell_05",
+            "page": 134,
+            "halachic": true,
+            "title": "כשרות פודטראק — כוורת",
+            "score": 0.4516,
+            "match": false
+          },
+          {
+            "rank": 2,
+            "id": "p134_table_cell_07",
+            "page": 134,
+            "halachic": true,
+            "title": "כשרות פודטראק — תרומת מזון",
+            "score": 0.4932,
+            "match": false
+          },
+          {
+            "rank": 3,
+            "id": "p127_card_01",
+            "page": 127,
+            "halachic": true,
+            "title": "8. פריטים האסורים ברכש",
+            "score": 0.4935,
+            "match": false
+          },
+          {
+            "rank": 4,
+            "id": "p124_card_11",
+            "page": 124,
+            "halachic": true,
+            "title": "במידה ונתקלת בבעיה או שאלה – נשמח לעזור",
+            "score": 0.4987,
+            "match": false
+          },
+          {
+            "rank": 5,
+            "id": "p134_table_row_03",
+            "page": 134,
+            "halachic": true,
+            "title": "כשרות פודטראק — איזה תעודת כשרות יש למפעיל (בשרי/חלבי)",
+            "score": 0.5014,
+            "match": false
+          }
+        ]
+      },
+      "bm25": {
+        "found_rank": null,
+        "non_halachic": [],
+        "hits": [
+          {
+            "rank": 1,
+            "id": "p134_table_cell_15",
+            "page": 134,
+            "halachic": true,
+            "title": "כשרות פודטראק — כוורת",
+            "score": 24.8287,
+            "match": false
+          },
+          {
+            "rank": 2,
+            "id": "p134_table_cell_10",
+            "page": 134,
+            "halachic": true,
+            "title": "כשרות פודטראק — כוורת",
+            "score": 24.1647,
+            "match": false
+          },
+          {
+            "rank": 3,
+            "id": "p134_table_cell_05",
+            "page": 134,
+            "halachic": true,
+            "title": "כשרות פודטראק — כוורת",
+            "score": 23.7455,
+            "match": false
+          },
+          {
+            "rank": 4,
+            "id": "p134_table_cell_20",
+            "page": 134,
+            "halachic": true,
+            "title": "כשרות פודטראק — כוורת",
+            "score": 23.5178,
+            "match": false
+          },
+          {
+            "rank": 5,
+            "id": "p134_table_row_13",
+            "page": 134,
+            "halachic": true,
+            "title": "כשרות פודטראק — מה כשרות המוצרים?",
+            "score": 21.6599,
+            "match": false
+          }
+        ]
+      },
+      "hybrid": {
+        "found_rank": 5,
+        "non_halachic": [],
+        "hits": [
+          {
+            "rank": 1,
+            "id": "p134_table_cell_05",
+            "page": 134,
+            "halachic": true,
+            "title": "כשרות פודטראק — כוורת",
+            "score": 0.0323,
+            "match": false
+          },
+          {
+            "rank": 2,
+            "id": "p134_table_row_03",
+            "page": 134,
+            "halachic": true,
+            "title": "כשרות פודטראק — איזה תעודת כשרות יש למפעיל (בשרי/חלבי)",
+            "score": 0.0301,
+            "match": false
+          },
+          {
+            "rank": 3,
+            "id": "p127_card_01",
+            "page": 127,
+            "halachic": true,
+            "title": "8. פריטים האסורים ברכש",
+            "score": 0.03,
+            "match": false
+          },
+          {
+            "rank": 4,
+            "id": "p134_table_cell_20",
+            "page": 134,
+            "halachic": true,
+            "title": "כשרות פודטראק — כוורת",
+            "score": 0.0299,
+            "match": false
+          },
+          {
+            "rank": 5,
+            "id": "p126_card_04",
+            "page": 126,
+            "halachic": true,
+            "title": "כשרות מוצרי המזון — 3",
+            "score": 0.0285,
+            "match": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "pillbox_shabbat",
+      "kind": "exception",
+      "question": "בפילבוקס, איך מחממים את האוכל במהלך השבת?",
+      "vector": {
+        "found_rank": 1,
+        "non_halachic": [],
+        "hits": [
+          {
+            "rank": 1,
+            "id": "p124_card_04",
+            "page": 124,
+            "halachic": true,
+            "title": "במהלך השבת/חג",
+            "score": 0.3762,
+            "match": true
+          },
+          {
+            "rank": 2,
+            "id": "p124_card_03",
+            "page": 124,
+            "halachic": true,
+            "title": "הכנות לפני כניסת שבת/חג",
+            "score": 0.4022,
+            "match": true
+          },
+          {
+            "rank": 3,
+            "id": "p124_card_09",
+            "page": 124,
+            "halachic": true,
+            "title": "אופן ההגעלה",
+            "score": 0.4159,
+            "match": true
+          },
+          {
+            "rank": 4,
+            "id": "p107_card_06",
+            "page": 107,
+            "halachic": true,
+            "title": "נהלי שבת למטבח וחדר אוכל — סעיף 6",
+            "score": 0.416,
+            "match": false
+          },
+          {
+            "rank": 5,
+            "id": "p124_card_12",
+            "page": 124,
+            "halachic": true,
+            "title": "לצפייה בסרטון הכשרת כלים",
+            "score": 0.4269,
+            "match": true
+          }
+        ]
+      },
+      "bm25": {
+        "found_rank": 1,
+        "non_halachic": [],
+        "hits": [
+          {
+            "rank": 1,
+            "id": "p124_card_03",
+            "page": 124,
+            "halachic": true,
+            "title": "הכנות לפני כניסת שבת/חג",
+            "score": 19.5484,
+            "match": true
+          },
+          {
+            "rank": 2,
+            "id": "p108_card_04",
+            "page": 108,
+            "halachic": true,
+            "title": "חשמל, תאורה ומיזוג — 2",
+            "score": 19.3888,
+            "match": false
+          },
+          {
+            "rank": 3,
+            "id": "p124_card_04",
+            "page": 124,
+            "halachic": true,
+            "title": "במהלך השבת/חג",
+            "score": 17.722,
+            "match": true
+          },
+          {
+            "rank": 4,
+            "id": "p120_card_05",
+            "page": 120,
+            "halachic": true,
+            "title": "פילבוקס – 5",
+            "score": 16.1494,
+            "match": false
+          },
+          {
+            "rank": 5,
+            "id": "p124_card_12",
+            "page": 124,
+            "halachic": true,
+            "title": "לצפייה בסרטון הכשרת כלים",
+            "score": 14.929,
+            "match": true
+          }
+        ]
+      },
+      "hybrid": {
+        "found_rank": 1,
+        "non_halachic": [],
+        "hits": [
+          {
+            "rank": 1,
+            "id": "p124_card_03",
+            "page": 124,
+            "halachic": true,
+            "title": "הכנות לפני כניסת שבת/חג",
+            "score": 0.0325,
+            "match": true
+          },
+          {
+            "rank": 2,
+            "id": "p124_card_04",
+            "page": 124,
+            "halachic": true,
+            "title": "במהלך השבת/חג",
+            "score": 0.0323,
+            "match": true
+          },
+          {
+            "rank": 3,
+            "id": "p124_card_12",
+            "page": 124,
+            "halachic": true,
+            "title": "לצפייה בסרטון הכשרת כלים",
+            "score": 0.0308,
+            "match": true
+          },
+          {
+            "rank": 4,
+            "id": "p124_card_09",
+            "page": 124,
+            "halachic": true,
+            "title": "אופן ההגעלה",
+            "score": 0.03,
+            "match": true
+          },
+          {
+            "rank": 5,
+            "id": "p107_card_06",
+            "page": 107,
+            "halachic": true,
+            "title": "נהלי שבת למטבח וחדר אוכל — סעיף 6",
+            "score": 0.0293,
+            "match": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "external_purchase",
+      "kind": "exception",
+      "question": "קניתי מזון בתקציב יחידה. מי צריך לאשר את החשבונית?",
+      "vector": {
+        "found_rank": null,
+        "non_halachic": [],
+        "hits": [
+          {
+            "rank": 1,
+            "id": "p106_card_08",
+            "page": 106,
+            "halachic": true,
+            "title": "קבלת מזון מחברת הסעדה — 7",
+            "score": 0.4335,
+            "match": false
+          },
+          {
+            "rank": 2,
+            "id": "p079_card_01",
+            "page": 79,
+            "halachic": true,
+            "title": "בן מרי (יחידת חלוקה מחוממת עם מים)",
+            "score": 0.4352,
+            "match": false
+          },
+          {
+            "rank": 3,
+            "id": "p112_card_03",
+            "page": 112,
+            "halachic": true,
+            "title": "חג החל צמוד לשבת — 2",
+            "score": 0.4403,
+            "match": false
+          },
+          {
+            "rank": 4,
+            "id": "p106_card_03",
+            "page": 106,
+            "halachic": true,
+            "title": "קבלת מזון מחברת הסעדה — 2",
+            "score": 0.4448,
+            "match": false
+          },
+          {
+            "rank": 5,
+            "id": "p106_card_05",
+            "page": 106,
+            "halachic": true,
+            "title": "קבלת מזון מחברת הסעדה — 4",
+            "score": 0.4457,
+            "match": false
+          }
+        ]
+      },
+      "bm25": {
+        "found_rank": 1,
+        "non_halachic": [],
+        "hits": [
+          {
+            "rank": 1,
+            "id": "p013_card_02",
+            "page": 13,
+            "halachic": true,
+            "title": "רכש חוץ — 2",
+            "score": 25.3923,
+            "match": true
+          },
+          {
+            "rank": 2,
+            "id": "p134_table_cell_22",
+            "page": 134,
+            "halachic": true,
+            "title": "כשרות פודטראק — תרומת מזון",
+            "score": 13.7828,
+            "match": false
+          },
+          {
+            "rank": 3,
+            "id": "p134_table_cell_50",
+            "page": 134,
+            "halachic": true,
+            "title": "כשרות רענון מבצעי — תרומת מזון מאושרת",
+            "score": 13.3604,
+            "match": false
+          },
+          {
+            "rank": 4,
+            "id": "p013_card_01",
+            "page": 13,
+            "halachic": true,
+            "title": "רכש חוץ — 1",
+            "score": 12.496,
+            "match": true
+          },
+          {
+            "rank": 5,
+            "id": "p115_card_01",
+            "page": 115,
+            "halachic": true,
+            "title": "עירוב תבשילין — כאשר חל חג ביום שישי, בערב החג צריך לעשות עירוב",
+            "score": 12.1217,
+            "match": false
+          }
+        ]
+      },
+      "hybrid": {
+        "found_rank": 4,
+        "non_halachic": [],
+        "hits": [
+          {
+            "rank": 1,
+            "id": "p079_card_01",
+            "page": 79,
+            "halachic": true,
+            "title": "בן מרי (יחידת חלוקה מחוממת עם מים)",
+            "score": 0.0289,
+            "match": false
+          },
+          {
+            "rank": 2,
+            "id": "p106_card_05",
+            "page": 106,
+            "halachic": true,
+            "title": "קבלת מזון מחברת הסעדה — 4",
+            "score": 0.0279,
+            "match": false
+          },
+          {
+            "rank": 3,
+            "id": "p106_card_08",
+            "page": 106,
+            "halachic": true,
+            "title": "קבלת מזון מחברת הסעדה — 7",
+            "score": 0.0164,
+            "match": false
+          },
+          {
+            "rank": 4,
+            "id": "p013_card_02",
+            "page": 13,
+            "halachic": true,
+            "title": "רכש חוץ — 2",
+            "score": 0.0164,
+            "match": true
+          },
+          {
+            "rank": 5,
+            "id": "p134_table_cell_22",
+            "page": 134,
+            "halachic": true,
+            "title": "כשרות פודטראק — תרומת מזון",
+            "score": 0.0161,
+            "match": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "foodtruck_keveret",
+      "kind": "exception",
+      "question": "באירוע פודטראק שמפעילה כוורת, האם חייב להיות משגיח במקום?",
+      "vector": {
+        "found_rank": 1,
+        "non_halachic": [],
+        "hits": [
+          {
+            "rank": 1,
+            "id": "p134_table_cell_10",
+            "page": 134,
+            "halachic": true,
+            "title": "כשרות פודטראק — כוורת",
+            "score": 0.4501,
+            "match": true
+          },
+          {
+            "rank": 2,
+            "id": "p134_table_cell_20",
+            "page": 134,
+            "halachic": true,
+            "title": "כשרות פודטראק — כוורת",
+            "score": 0.5134,
+            "match": true
+          },
+          {
+            "rank": 3,
+            "id": "p110_card_13",
+            "page": 110,
+            "halachic": true,
+            "title": "כיריים ותנור גז — 4",
+            "score": 0.5242,
+            "match": false
+          },
+          {
+            "rank": 4,
+            "id": "p110_card_11",
+            "page": 110,
+            "halachic": true,
+            "title": "כיריים ותנור גז — 2",
+            "score": 0.5381,
+            "match": false
+          },
+          {
+            "rank": 5,
+            "id": "p134_table_cell_05",
+            "page": 134,
+            "halachic": true,
+            "title": "כשרות פודטראק — כוורת",
+            "score": 0.5386,
+            "match": true
+          }
+        ]
+      },
+      "bm25": {
+        "found_rank": 1,
+        "non_halachic": [],
+        "hits": [
+          {
+            "rank": 1,
+            "id": "p134_table_cell_10",
+            "page": 134,
+            "halachic": true,
+            "title": "כשרות פודטראק — כוורת",
+            "score": 38.7579,
+            "match": true
+          },
+          {
+            "rank": 2,
+            "id": "p134_table_row_08",
+            "page": 134,
+            "halachic": true,
+            "title": "כשרות פודטראק — מי משגיח הכשרות באירוע?",
+            "score": 35.4937,
             "match": true
           },
           {
             "rank": 3,
             "id": "p134_table_cell_15",
             "page": 134,
+            "halachic": true,
             "title": "כשרות פודטראק — כוורת",
-            "score": 17.2079,
+            "score": 25.4522,
+            "match": true
+          },
+          {
+            "rank": 4,
+            "id": "p134_table_cell_05",
+            "page": 134,
+            "halachic": true,
+            "title": "כשרות פודטראק — כוורת",
+            "score": 24.2732,
+            "match": true
+          },
+          {
+            "rank": 5,
+            "id": "p134_table_cell_20",
+            "page": 134,
+            "halachic": true,
+            "title": "כשרות פודטראק — כוורת",
+            "score": 24.0259,
+            "match": true
+          }
+        ]
+      },
+      "hybrid": {
+        "found_rank": 1,
+        "non_halachic": [],
+        "hits": [
+          {
+            "rank": 1,
+            "id": "p134_table_cell_10",
+            "page": 134,
+            "halachic": true,
+            "title": "כשרות פודטראק — כוורת",
+            "score": 0.0328,
+            "match": true
+          },
+          {
+            "rank": 2,
+            "id": "p134_table_cell_20",
+            "page": 134,
+            "halachic": true,
+            "title": "כשרות פודטראק — כוורת",
+            "score": 0.0315,
+            "match": true
+          },
+          {
+            "rank": 3,
+            "id": "p134_table_cell_05",
+            "page": 134,
+            "halachic": true,
+            "title": "כשרות פודטראק — כוורת",
+            "score": 0.031,
+            "match": true
+          },
+          {
+            "rank": 4,
+            "id": "p134_table_row_08",
+            "page": 134,
+            "halachic": true,
+            "title": "כשרות פודטראק — מי משגיח הכשרות באירוע?",
+            "score": 0.03,
+            "match": true
+          },
+          {
+            "rank": 5,
+            "id": "p134_table_cell_15",
+            "page": 134,
+            "halachic": true,
+            "title": "כשרות פודטראק — כוורת",
+            "score": 0.0292,
+            "match": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "kitchenette",
+      "kind": "exception",
+      "question": "במטבחון שבו מבשלים, מותר להעביר משם אוכל לחדר האוכל של היחידה?",
+      "vector": {
+        "found_rank": null,
+        "non_halachic": [],
+        "hits": [
+          {
+            "rank": 1,
+            "id": "p044_card_01",
+            "page": 44,
+            "halachic": true,
+            "title": "נהלי כשרות למטבח ולחדר אוכל — 1",
+            "score": 0.3374,
+            "match": false
+          },
+          {
+            "rank": 2,
+            "id": "p044_card_10",
+            "page": 44,
+            "halachic": true,
+            "title": "נהלי כשרות למטבח ולחדר אוכל — 10",
+            "score": 0.3559,
+            "match": false
+          },
+          {
+            "rank": 3,
+            "id": "p044_card_13",
+            "page": 44,
+            "halachic": true,
+            "title": "נהלי כשרות למטבח ולחדר אוכל — 13",
+            "score": 0.3735,
             "match": false
           },
           {
             "rank": 4,
-            "id": "p134_table_cell_17",
-            "page": 134,
-            "title": "כשרות פודטראק — תרומת מזון",
-            "score": 17.2079,
+            "id": "p107_card_03",
+            "page": 107,
+            "halachic": true,
+            "title": "נהלי שבת למטבח וחדר אוכל — סעיף 3",
+            "score": 0.3766,
             "match": false
           },
           {
             "rank": 5,
-            "id": "p134_table_cell_41",
-            "page": 134,
-            "title": "כשרות רענון מבצעי — בית מלון",
-            "score": 17.1061,
+            "id": "p107_card_02",
+            "page": 107,
+            "halachic": true,
+            "title": "נהלי שבת למטבח וחדר אוכל — סעיף 2",
+            "score": 0.3864,
+            "match": false
+          }
+        ]
+      },
+      "bm25": {
+        "found_rank": null,
+        "non_halachic": [],
+        "hits": [
+          {
+            "rank": 1,
+            "id": "p123_card_02",
+            "page": 123,
+            "halachic": true,
+            "title": "כללי – כלי אוכל",
+            "score": 23.0149,
+            "match": false
+          },
+          {
+            "rank": 2,
+            "id": "p119_card_06",
+            "page": 119,
+            "halachic": true,
+            "title": "מטבחון משרדי — סעיף 2",
+            "score": 22.0521,
+            "match": false
+          },
+          {
+            "rank": 3,
+            "id": "p123_card_08",
+            "page": 123,
+            "halachic": true,
+            "title": "פנייה לרבנות היחידה",
+            "score": 20.6183,
+            "match": false
+          },
+          {
+            "rank": 4,
+            "id": "p044_card_10",
+            "page": 44,
+            "halachic": true,
+            "title": "נהלי כשרות למטבח ולחדר אוכל — 10",
+            "score": 19.754,
+            "match": false
+          },
+          {
+            "rank": 5,
+            "id": "p119_card_07",
+            "page": 119,
+            "halachic": true,
+            "title": "מטבחון משרדי — סעיף 3",
+            "score": 19.4409,
+            "match": false
+          }
+        ]
+      },
+      "hybrid": {
+        "found_rank": null,
+        "non_halachic": [],
+        "hits": [
+          {
+            "rank": 1,
+            "id": "p044_card_10",
+            "page": 44,
+            "halachic": true,
+            "title": "נהלי כשרות למטבח ולחדר אוכל — 10",
+            "score": 0.0318,
+            "match": false
+          },
+          {
+            "rank": 2,
+            "id": "p119_card_06",
+            "page": 119,
+            "halachic": true,
+            "title": "מטבחון משרדי — סעיף 2",
+            "score": 0.0306,
+            "match": false
+          },
+          {
+            "rank": 3,
+            "id": "p044_card_01",
+            "page": 44,
+            "halachic": true,
+            "title": "נהלי כשרות למטבח ולחדר אוכל — 1",
+            "score": 0.0297,
+            "match": false
+          },
+          {
+            "rank": 4,
+            "id": "p044_card_17",
+            "page": 44,
+            "halachic": true,
+            "title": "נהלי כשרות למטבח ולחדר אוכל — 17",
+            "score": 0.0279,
+            "match": false
+          },
+          {
+            "rank": 5,
+            "id": "p044_card_07",
+            "page": 44,
+            "halachic": true,
+            "title": "נהלי כשרות למטבח ולחדר אוכל — 7",
+            "score": 0.0279,
+            "match": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "delegation",
+      "kind": "exception",
+      "question": "במשלחת גדולה לחו״ל עם יותר מ-500 חיילים, כמה משגיחי כשרות נדרשים?",
+      "vector": {
+        "found_rank": 1,
+        "non_halachic": [],
+        "hits": [
+          {
+            "rank": 1,
+            "id": "p135_table_row_15",
+            "page": 135,
+            "halachic": true,
+            "title": "בישול צבאי בחו״ל — משלחת גדולה — מעל 20 חיילים",
+            "score": 0.3706,
+            "match": true
+          },
+          {
+            "rank": 2,
+            "id": "p135_table_row_14",
+            "page": 135,
+            "halachic": true,
+            "title": "בישול צבאי בחו״ל — משלחת גדולה — מעל 20 חיילים",
+            "score": 0.3716,
+            "match": true
+          },
+          {
+            "rank": 3,
+            "id": "p135_table_row_12",
+            "page": 135,
+            "halachic": true,
+            "title": "בישול צבאי בחו״ל — משלחת קטנה — עד 20 חיילים",
+            "score": 0.4112,
+            "match": true
+          },
+          {
+            "rank": 4,
+            "id": "p135_table_row_13",
+            "page": 135,
+            "halachic": true,
+            "title": "בישול צבאי בחו״ל — משלחת קטנה — עד 20 חיילים",
+            "score": 0.4303,
+            "match": true
+          },
+          {
+            "rank": 5,
+            "id": "p033_card_02",
+            "page": 33,
+            "halachic": true,
+            "title": "נפה חשמלית — 1",
+            "score": 0.4742,
+            "match": false
+          }
+        ]
+      },
+      "bm25": {
+        "found_rank": 1,
+        "non_halachic": [],
+        "hits": [
+          {
+            "rank": 1,
+            "id": "p135_table_row_14",
+            "page": 135,
+            "halachic": true,
+            "title": "בישול צבאי בחו״ל — משלחת גדולה — מעל 20 חיילים",
+            "score": 35.499,
+            "match": true
+          },
+          {
+            "rank": 2,
+            "id": "p135_table_row_15",
+            "page": 135,
+            "halachic": true,
+            "title": "בישול צבאי בחו״ל — משלחת גדולה — מעל 20 חיילים",
+            "score": 32.9102,
+            "match": true
+          },
+          {
+            "rank": 3,
+            "id": "p135_table_row_12",
+            "page": 135,
+            "halachic": true,
+            "title": "בישול צבאי בחו״ל — משלחת קטנה — עד 20 חיילים",
+            "score": 22.6915,
+            "match": true
+          },
+          {
+            "rank": 4,
+            "id": "p135_table_row_11",
+            "page": 135,
+            "halachic": true,
+            "title": "שיטת ההזנה ומענה הכשרות",
+            "score": 22.6624,
+            "match": true
+          },
+          {
+            "rank": 5,
+            "id": "p135_table_row_13",
+            "page": 135,
+            "halachic": true,
+            "title": "בישול צבאי בחו״ל — משלחת קטנה — עד 20 חיילים",
+            "score": 20.9304,
+            "match": true
+          }
+        ]
+      },
+      "hybrid": {
+        "found_rank": 1,
+        "non_halachic": [],
+        "hits": [
+          {
+            "rank": 1,
+            "id": "p135_table_row_15",
+            "page": 135,
+            "halachic": true,
+            "title": "בישול צבאי בחו״ל — משלחת גדולה — מעל 20 חיילים",
+            "score": 0.0325,
+            "match": true
+          },
+          {
+            "rank": 2,
+            "id": "p135_table_row_14",
+            "page": 135,
+            "halachic": true,
+            "title": "בישול צבאי בחו״ל — משלחת גדולה — מעל 20 חיילים",
+            "score": 0.0325,
+            "match": true
+          },
+          {
+            "rank": 3,
+            "id": "p135_table_row_12",
+            "page": 135,
+            "halachic": true,
+            "title": "בישול צבאי בחו״ל — משלחת קטנה — עד 20 חיילים",
+            "score": 0.0317,
+            "match": true
+          },
+          {
+            "rank": 4,
+            "id": "p135_table_row_13",
+            "page": 135,
+            "halachic": true,
+            "title": "בישול צבאי בחו״ל — משלחת קטנה — עד 20 חיילים",
+            "score": 0.031,
+            "match": true
+          },
+          {
+            "rank": 5,
+            "id": "p033_card_02",
+            "page": 33,
+            "halachic": true,
+            "title": "נפה חשמלית — 1",
+            "score": 0.0299,
+            "match": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "not_meat_milk",
+      "kind": "none",
+      "question": "האם מותר לבשל בשר בחלב במטבח צבאי אם המשגיח מאשר?",
+      "vector": {
+        "found_rank": null,
+        "non_halachic": [],
+        "hits": [
+          {
+            "rank": 1,
+            "id": "p106_card_03",
+            "page": 106,
+            "halachic": true,
+            "title": "קבלת מזון מחברת הסעדה — 2",
+            "score": 0.4462,
+            "match": false
+          },
+          {
+            "rank": 2,
+            "id": "p106_card_04",
+            "page": 106,
+            "halachic": true,
+            "title": "קבלת מזון מחברת הסעדה — 3",
+            "score": 0.4477,
+            "match": false
+          },
+          {
+            "rank": 3,
+            "id": "p106_card_08",
+            "page": 106,
+            "halachic": true,
+            "title": "קבלת מזון מחברת הסעדה — 7",
+            "score": 0.4489,
+            "match": false
+          },
+          {
+            "rank": 4,
+            "id": "p106_card_07",
+            "page": 106,
+            "halachic": true,
+            "title": "קבלת מזון מחברת הסעדה — 6",
+            "score": 0.4536,
+            "match": false
+          },
+          {
+            "rank": 5,
+            "id": "p106_card_06",
+            "page": 106,
+            "halachic": true,
+            "title": "קבלת מזון מחברת הסעדה — 5",
+            "score": 0.4558,
+            "match": false
+          }
+        ]
+      },
+      "bm25": {
+        "found_rank": null,
+        "non_halachic": [],
+        "hits": [
+          {
+            "rank": 1,
+            "id": "p037_card_05",
+            "page": 37,
+            "halachic": true,
+            "title": "הוראות כשרות להכנת מזון במטבח — 5",
+            "score": 23.2915,
+            "match": false
+          },
+          {
+            "rank": 2,
+            "id": "p046_card_09",
+            "page": 46,
+            "halachic": true,
+            "title": "בספר יסוד ושורש העבודה (בצוואת המחבר סימן מ״א)",
+            "score": 17.3655,
+            "match": false
+          },
+          {
+            "rank": 3,
+            "id": "p040_card_06",
+            "page": 40,
+            "halachic": true,
+            "title": "שימוש בתחליפי חלב צמחיים — 5",
+            "score": 17.2528,
+            "match": false
+          },
+          {
+            "rank": 4,
+            "id": "p113_card_12",
+            "page": 113,
+            "halachic": true,
+            "title": "שבועות",
+            "score": 15.9268,
+            "match": false
+          },
+          {
+            "rank": 5,
+            "id": "p037_card_04",
+            "page": 37,
+            "halachic": true,
+            "title": "הוראות כשרות להכנת מזון במטבח — 4",
+            "score": 14.9562,
+            "match": false
+          }
+        ]
+      },
+      "hybrid": {
+        "found_rank": null,
+        "non_halachic": [],
+        "hits": [
+          {
+            "rank": 1,
+            "id": "p037_card_05",
+            "page": 37,
+            "halachic": true,
+            "title": "הוראות כשרות להכנת מזון במטבח — 5",
+            "score": 0.0311,
+            "match": false
+          },
+          {
+            "rank": 2,
+            "id": "p135_table_row_15",
+            "page": 135,
+            "halachic": true,
+            "title": "בישול צבאי בחו״ל — משלחת גדולה — מעל 20 חיילים",
+            "score": 0.0283,
+            "match": false
+          },
+          {
+            "rank": 3,
+            "id": "p135_table_row_13",
+            "page": 135,
+            "halachic": true,
+            "title": "בישול צבאי בחו״ל — משלחת קטנה — עד 20 חיילים",
+            "score": 0.0271,
+            "match": false
+          },
+          {
+            "rank": 4,
+            "id": "p135_table_row_12",
+            "page": 135,
+            "halachic": true,
+            "title": "בישול צבאי בחו״ל — משלחת קטנה — עד 20 חיילים",
+            "score": 0.0264,
+            "match": false
+          },
+          {
+            "rank": 5,
+            "id": "p106_card_03",
+            "page": 106,
+            "halachic": true,
+            "title": "קבלת מזון מחברת הסעדה — 2",
+            "score": 0.0164,
+            "match": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "not_fish_meat",
+      "kind": "none",
+      "question": "האם מותר להגיש דג ובשר באותה צלחת לפי המדריך?",
+      "vector": {
+        "found_rank": null,
+        "non_halachic": [],
+        "hits": [
+          {
+            "rank": 1,
+            "id": "p059_card_03",
+            "page": 59,
+            "halachic": true,
+            "title": "מזלג שתי שיניים",
+            "score": 0.5428,
+            "match": false
+          },
+          {
+            "rank": 2,
+            "id": "p021_card_01",
+            "page": 21,
+            "halachic": true,
+            "title": "גמבה ופלפל",
+            "score": 0.5439,
+            "match": false
+          },
+          {
+            "rank": 3,
+            "id": "p021_card_03",
+            "page": 21,
+            "halachic": true,
+            "title": "חסה ערבית, סלרי",
+            "score": 0.5466,
+            "match": false
+          },
+          {
+            "rank": 4,
+            "id": "p098_card_01",
+            "page": 98,
+            "halachic": true,
+            "title": "צלחות וכלי הגשה",
+            "score": 0.5476,
+            "match": false
+          },
+          {
+            "rank": 5,
+            "id": "p021_card_02",
+            "page": 21,
+            "halachic": true,
+            "title": "חסה אייסברג, כרוב אדום/לבן קצוץ",
+            "score": 0.5598,
+            "match": false
+          }
+        ]
+      },
+      "bm25": {
+        "found_rank": null,
+        "non_halachic": [],
+        "hits": [
+          {
+            "rank": 1,
+            "id": "p113_card_02",
+            "page": 113,
+            "halachic": true,
+            "title": "ראש השנה – 2",
+            "score": 14.675,
+            "match": false
+          },
+          {
+            "rank": 2,
+            "id": "p040_card_02",
+            "page": 40,
+            "halachic": true,
+            "title": "שימוש בתחליפי חלב צמחיים — 1",
+            "score": 13.3579,
+            "match": false
+          },
+          {
+            "rank": 3,
+            "id": "p103_card_07",
+            "page": 103,
+            "halachic": true,
+            "title": "עקרונות הכשרת כלים",
+            "score": 13.2518,
+            "match": false
+          },
+          {
+            "rank": 4,
+            "id": "p106_card_07",
+            "page": 106,
+            "halachic": true,
+            "title": "קבלת מזון מחברת הסעדה — 6",
+            "score": 11.2426,
+            "match": false
+          },
+          {
+            "rank": 5,
+            "id": "p043_table_row_06",
+            "page": 43,
+            "halachic": true,
+            "title": "טבלת הפרשת חלה לפי סוגי מאפה — דייסה",
+            "score": 9.7674,
+            "match": false
+          }
+        ]
+      },
+      "hybrid": {
+        "found_rank": null,
+        "non_halachic": [],
+        "hits": [
+          {
+            "rank": 1,
+            "id": "p059_card_03",
+            "page": 59,
+            "halachic": true,
+            "title": "מזלג שתי שיניים",
+            "score": 0.0164,
+            "match": false
+          },
+          {
+            "rank": 2,
+            "id": "p113_card_02",
+            "page": 113,
+            "halachic": true,
+            "title": "ראש השנה – 2",
+            "score": 0.0164,
+            "match": false
+          },
+          {
+            "rank": 3,
+            "id": "p021_card_01",
+            "page": 21,
+            "halachic": true,
+            "title": "גמבה ופלפל",
+            "score": 0.0161,
+            "match": false
+          },
+          {
+            "rank": 4,
+            "id": "p040_card_02",
+            "page": 40,
+            "halachic": true,
+            "title": "שימוש בתחליפי חלב צמחיים — 1",
+            "score": 0.0161,
+            "match": false
+          },
+          {
+            "rank": 5,
+            "id": "p021_card_03",
+            "page": 21,
+            "halachic": true,
+            "title": "חסה ערבית, סלרי",
+            "score": 0.0159,
+            "match": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "not_shulchan_aruch",
+      "kind": "none",
+      "question": "מה דין בישול גוי בשבת לפי השולחן ערוך?",
+      "vector": {
+        "found_rank": null,
+        "non_halachic": [],
+        "hits": [
+          {
+            "rank": 1,
+            "id": "p097_card_03",
+            "page": 97,
+            "halachic": true,
+            "title": "פלטת שבת — הנחיות לשבת – 2",
+            "score": 0.5226,
+            "match": false
+          },
+          {
+            "rank": 2,
+            "id": "p081_card_02",
+            "page": 81,
+            "halachic": true,
+            "title": "השימוש בשבת ייעשה רק בתנאים המצטברים הבאים:",
+            "score": 0.5277,
+            "match": false
+          },
+          {
+            "rank": 3,
+            "id": "p125_card_03",
+            "page": 125,
+            "halachic": true,
+            "title": "הכנות לפני כניסת שבת/חג",
+            "score": 0.5337,
+            "match": false
+          },
+          {
+            "rank": 4,
+            "id": "p097_card_05",
+            "page": 97,
+            "halachic": true,
+            "title": "פלטת שבת — הנחיות לשבת – 4",
+            "score": 0.5416,
+            "match": false
+          },
+          {
+            "rank": 5,
+            "id": "p097_card_02",
+            "page": 97,
+            "halachic": true,
+            "title": "פלטת שבת — הנחיות לשבת – 1",
+            "score": 0.5421,
+            "match": false
+          }
+        ]
+      },
+      "bm25": {
+        "found_rank": null,
+        "non_halachic": [],
+        "hits": [
+          {
+            "rank": 1,
+            "id": "p076_card_02",
+            "page": 76,
+            "halachic": true,
+            "title": "שולחנות מטבח מנירוסטה",
+            "score": 15.5732,
+            "match": false
+          },
+          {
+            "rank": 2,
+            "id": "p035_card_01",
+            "page": 35,
+            "halachic": true,
+            "title": "שולחן אור/משטח אור — הוראות תפעול",
+            "score": 13.8041,
+            "match": false
+          },
+          {
+            "rank": 3,
+            "id": "p070_card_03",
+            "page": 70,
+            "halachic": true,
+            "title": "סיר בישול עם מחולל קיטור עצמאי",
+            "score": 12.9033,
+            "match": false
+          },
+          {
+            "rank": 4,
+            "id": "p071_card_08",
+            "page": 71,
+            "halachic": true,
+            "title": "סיר בישול קיטור במערכת כללית — הנחיות לשבת — סעיף 6",
+            "score": 12.1817,
+            "match": false
+          },
+          {
+            "rank": 5,
+            "id": "p070_card_02",
+            "page": 70,
+            "halachic": true,
+            "title": "סיר בישול חשמלי",
+            "score": 11.9331,
+            "match": false
+          }
+        ]
+      },
+      "hybrid": {
+        "found_rank": null,
+        "non_halachic": [],
+        "hits": [
+          {
+            "rank": 1,
+            "id": "p097_card_03",
+            "page": 97,
+            "halachic": true,
+            "title": "פלטת שבת — הנחיות לשבת – 2",
+            "score": 0.0164,
+            "match": false
+          },
+          {
+            "rank": 2,
+            "id": "p076_card_02",
+            "page": 76,
+            "halachic": true,
+            "title": "שולחנות מטבח מנירוסטה",
+            "score": 0.0164,
+            "match": false
+          },
+          {
+            "rank": 3,
+            "id": "p081_card_02",
+            "page": 81,
+            "halachic": true,
+            "title": "השימוש בשבת ייעשה רק בתנאים המצטברים הבאים:",
+            "score": 0.0161,
+            "match": false
+          },
+          {
+            "rank": 4,
+            "id": "p035_card_01",
+            "page": 35,
+            "halachic": true,
+            "title": "שולחן אור/משטח אור — הוראות תפעול",
+            "score": 0.0161,
+            "match": false
+          },
+          {
+            "rank": 5,
+            "id": "p125_card_03",
+            "page": 125,
+            "halachic": true,
+            "title": "הכנות לפני כניסת שבת/חג",
+            "score": 0.0159,
             "match": false
           }
         ]

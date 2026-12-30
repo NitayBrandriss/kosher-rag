@@ -1,4 +1,6 @@
-pymupdf
-pillow
+streamlit
+chromadb
+rank_bm25
+numpy
 openai
 python-dotenv

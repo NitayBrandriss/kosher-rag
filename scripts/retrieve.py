@@ -67,26 +67,28 @@ class Retriever:
         self.bm25 = BM25Okapi([tokenize(chunk["search_text"]) for chunk in self.search_chunks])
         self.openai = OpenAI(api_key=os.getenv("OPENAI_API_KEY"))
         self.collection = chromadb.PersistentClient(path=str(CHROMA_DIR)).get_collection(COLLECTION_NAME)
+        self._embeddings: dict[str, list[float]] = {}
 
     def embed(self, text: str) -> list[float]:
+        cached = self._embeddings.get(text)
+        if cached is not None:
+            return cached
         response = self.openai.embeddings.create(model=EMBED_MODEL, input=text)
-        return response.data[0].embedding
+        vector = response.data[0].embedding
+        self._embeddings[text] = vector
+        return vector
 
     def vector_search(self, query: str, k: int = 20) -> list[tuple[str, float]]:
         result = self.collection.query(
             query_embeddings=[self.embed(query)],
-            n_results=min(max(k * 3, k), 60),
+            n_results=k,
+            where={"halachic": True},
             include=["distances", "metadatas"],
         )
-        hits = []
-        for chunk_id, distance, meta in zip(
-            result["ids"][0], result["distances"][0], result["metadatas"][0]
-        ):
-            if meta.get("halachic"):
-                hits.append((chunk_id, float(distance)))
-            if len(hits) >= k:
-                break
-        return hits
+        return [
+            (chunk_id, float(distance))
+            for chunk_id, distance in zip(result["ids"][0], result["distances"][0])
+        ]
 
     def bm25_search(self, query: str, k: int = 20) -> list[tuple[str, float]]:
         scores = self.bm25.get_scores(tokenize(query))
@@ -94,20 +96,13 @@ class Retriever:
         return [(self.search_chunks[index]["id"], float(score)) for index, score in ranked]
 
     def hybrid_search(self, query: str, k: int = 20, rrf_k: int = 60) -> list[tuple[str, float]]:
-        # On this short Hebrew guide, BM25 ranking is kept first; vectors only fill gaps.
-        ordered: list[tuple[str, float]] = []
-        seen: set[str] = set()
-        for rank, (chunk_id, score) in enumerate(self.bm25_search(query, k=k), start=1):
-            ordered.append((chunk_id, float(score)))
-            seen.add(chunk_id)
-        for chunk_id, distance in self.vector_search(query, k=k):
-            if chunk_id in seen:
-                continue
-            ordered.append((chunk_id, float(distance)))
-            seen.add(chunk_id)
-            if len(ordered) >= k:
-                break
-        return ordered[:k]
+        fused: dict[str, float] = {}
+        for rank, (chunk_id, _) in enumerate(self.vector_search(query, k=k), start=1):
+            fused[chunk_id] = fused.get(chunk_id, 0.0) + 1.0 / (rrf_k + rank)
+        for rank, (chunk_id, _) in enumerate(self.bm25_search(query, k=k), start=1):
+            fused[chunk_id] = fused.get(chunk_id, 0.0) + 1.0 / (rrf_k + rank)
+        ranked = sorted(fused.items(), key=lambda item: item[1], reverse=True)
+        return ranked[:k]
 
     def expand_pages(self, ranked: list[tuple[str, float]], page_limit: int = 2) -> list[dict]:
         pages: list[int] = []

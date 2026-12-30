@@ -1,47 +1,30 @@
 [
-  {
-    "id": "rice_insects",
-    "question": "נמצאו 3 חרקים באורז, מה עושים?",
-    "expect_page": 15
-  },
-  {
-    "id": "legumes_after_sort",
-    "question": "עד מתי מותר להשתמש בקטניות אחרי ברירה?",
-    "expect_page": 36
-  },
-  {
-    "id": "pan_marking",
-    "question": "איך מסמנים מחבת, ומה הדין בשבת?",
-    "expect_page": 60
-  },
-  {
-    "id": "warming_cart_temp",
-    "question": "האם מותר לשנות טמפרטורה בעגלת חימום?",
-    "expect_page": 95
-  },
-  {
-    "id": "sufganiyot_challah",
-    "question": "האם סופגניות חייבות בהפרשת חלה?",
-    "expect_page": 43
-  },
-  {
-    "id": "flour_sieve_mesh",
-    "question": "מה בודקים ברשת של נפת הקמח?",
-    "expect_page": 33
-  },
-  {
-    "id": "kfar_nofesh",
-    "question": "מה כשרות המוצרים בכפר נופש?",
-    "expect_page": 134
-  },
-  {
-    "id": "hibuk_ham",
-    "question": "מה כשרות המוצרים בחיבוק חם?",
-    "expect_page": 134
-  },
-  {
-    "id": "not_in_guide",
-    "question": "האם מותר לבשל בשר בחלב במטבח צבאי אם המשגיח מאשר?",
-    "expect_page": null
-  }
+  {"id": "rice_insects", "kind": "exact", "question": "נמצאו 3 חרקים באורז, מה עושים?", "expect_page": 15},
+  {"id": "legumes_after_sort", "kind": "exact", "question": "עד מתי מותר להשתמש בקטניות אחרי ברירה?", "expect_page": 36},
+  {"id": "pan_marking", "kind": "exact", "question": "איך מסמנים מחבת, ומה הדין בשבת?", "expect_page": 60},
+  {"id": "warming_cart_temp", "kind": "exact", "question": "האם מותר לשנות טמפרטורה בעגלת חימום?", "expect_page": 95},
+  {"id": "sufganiyot_challah", "kind": "exact", "question": "האם סופגניות חייבות בהפרשת חלה?", "expect_page": 43},
+  {"id": "flour_sieve_mesh", "kind": "exact", "question": "מה בודקים ברשת של נפת הקמח?", "expect_page": 33},
+  {"id": "kfar_nofesh", "kind": "exact", "question": "מה כשרות המוצרים בכפר נופש?", "expect_page": 134},
+  {"id": "hibuk_ham", "kind": "exact", "question": "מה כשרות המוצרים בחיבוק חם?", "expect_page": 134},
+
+  {"id": "rice_paraphrase", "kind": "paraphrase", "question": "בזמן מיון ידני של הגרגרים על משטח מואר מצאתי כמה תולעים. מתי פוסלים את כל האספקה של האורז?", "expect_page": 15},
+  {"id": "storage_paraphrase", "kind": "paraphrase", "question": "סיימתי לבדוק קטניות ולא הכנסתי אותן לקירור. עד מתי עוד מותר להשתמש בהן?", "expect_page": 36},
+  {"id": "pan_paraphrase", "kind": "paraphrase", "question": "איך מבדילים בין כלי טיגון בשרי לחלבי, והאם מותר להשתמש בו ביום המנוחה?", "expect_page": 60},
+  {"id": "cart_paraphrase", "kind": "paraphrase", "question": "העגלה שמחממת תבניות כבר דולקת. מותר לסובב את ווסת החום באמצע השבת?", "expect_page": 95},
+  {"id": "donut_paraphrase", "kind": "paraphrase", "question": "הכנו מאפה מתוק שמטוגן בשמן עמוק. מפרישים עליו חלה עם ברכה?", "expect_page": 43},
+  {"id": "sieve_paraphrase", "kind": "paraphrase", "question": "לפני שמפעילים את מכונת ניפוי הקמח, איך בודקים שהרשת לא קרועה?", "expect_page": 33},
+  {"id": "refresh_paraphrase", "kind": "paraphrase", "question": "יוצאים לנופש מטעם היחידה. איזו רמת כשרות נדרשת לאוכל במקום הנופש?", "expect_page": 134},
+
+  {"id": "keveret_file", "kind": "exception", "question": "מה חייב להימצא בתיק הכשרות של זכיין בכוורת?", "expect_page": 126},
+  {"id": "keveret_meat", "kind": "exception", "question": "איזו כשרות נדרשת לבשר ולחלב שנמכרים בדוכן כוורת?", "expect_page": 126},
+  {"id": "pillbox_shabbat", "kind": "exception", "question": "בפילבוקס, איך מחממים את האוכל במהלך השבת?", "expect_page": 124},
+  {"id": "external_purchase", "kind": "exception", "question": "קניתי מזון בתקציב יחידה. מי צריך לאשר את החשבונית?", "expect_page": 13},
+  {"id": "foodtruck_keveret", "kind": "exception", "question": "באירוע פודטראק שמפעילה כוורת, האם חייב להיות משגיח במקום?", "expect_page": 134},
+  {"id": "kitchenette", "kind": "exception", "question": "במטבחון שבו מבשלים, מותר להעביר משם אוכל לחדר האוכל של היחידה?", "expect_page": 122},
+  {"id": "delegation", "kind": "exception", "question": "במשלחת גדולה לחו״ל עם יותר מ-500 חיילים, כמה משגיחי כשרות נדרשים?", "expect_page": 135},
+
+  {"id": "not_meat_milk", "kind": "none", "question": "האם מותר לבשל בשר בחלב במטבח צבאי אם המשגיח מאשר?", "expect_page": null},
+  {"id": "not_fish_meat", "kind": "none", "question": "האם מותר להגיש דג ובשר באותה צלחת לפי המדריך?", "expect_page": null},
+  {"id": "not_shulchan_aruch", "kind": "none", "question": "מה דין בישול גוי בשבת לפי השולחן ערוך?", "expect_page": null}
 ]
