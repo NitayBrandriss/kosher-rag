@@ -1,0 +1,47 @@
+[
+  {
+    "id": "rice_insects",
+    "question": "נמצאו 3 חרקים באורז, מה עושים?",
+    "expect_page": 15
+  },
+  {
+    "id": "legumes_after_sort",
+    "question": "עד מתי מותר להשתמש בקטניות אחרי ברירה?",
+    "expect_page": 36
+  },
+  {
+    "id": "pan_marking",
+    "question": "איך מסמנים מחבת, ומה הדין בשבת?",
+    "expect_page": 60
+  },
+  {
+    "id": "warming_cart_temp",
+    "question": "האם מותר לשנות טמפרטורה בעגלת חימום?",
+    "expect_page": 95
+  },
+  {
+    "id": "sufganiyot_challah",
+    "question": "האם סופגניות חייבות בהפרשת חלה?",
+    "expect_page": 43
+  },
+  {
+    "id": "flour_sieve_mesh",
+    "question": "מה בודקים ברשת של נפת הקמח?",
+    "expect_page": 33
+  },
+  {
+    "id": "kfar_nofesh",
+    "question": "מה כשרות המוצרים בכפר נופש?",
+    "expect_page": 134
+  },
+  {
+    "id": "hibuk_ham",
+    "question": "מה כשרות המוצרים בחיבוק חם?",
+    "expect_page": 134
+  },
+  {
+    "id": "not_in_guide",
+    "question": "האם מותר לבשל בשר בחלב במטבח צבאי אם המשגיח מאשר?",
+    "expect_page": null
+  }
+]

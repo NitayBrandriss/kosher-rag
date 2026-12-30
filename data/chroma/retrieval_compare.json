@@ -1,0 +1,1114 @@
+{
+  "questions": 8,
+  "top5_hits": {
+    "vector": 4,
+    "bm25": 8,
+    "hybrid": 8
+  },
+  "rows": [
+    {
+      "question": "נמצאו 3 חרקים באורז, מה עושים?",
+      "vector": {
+        "found_rank": null,
+        "hits": [
+          {
+            "rank": 1,
+            "id": "p014_figure_17",
+            "page": 14,
+            "title": "חדקונית האורז",
+            "score": 0.4079,
+            "match": false
+          },
+          {
+            "rank": 2,
+            "id": "p014_figure_23",
+            "page": 14,
+            "title": "חיפושית משוננת חזה",
+            "score": 0.4568,
+            "match": false
+          },
+          {
+            "rank": 3,
+            "id": "p014_figure_09",
+            "page": 14,
+            "title": "פסילת הגזר בוגר",
+            "score": 0.4706,
+            "match": false
+          },
+          {
+            "rank": 4,
+            "id": "p014_figure_24",
+            "page": 14,
+            "title": "חיפושית התסיסה",
+            "score": 0.4728,
+            "match": false
+          },
+          {
+            "rank": 5,
+            "id": "p014_figure_08",
+            "page": 14,
+            "title": "רימת זבוב",
+            "score": 0.4747,
+            "match": false
+          }
+        ]
+      },
+      "bm25": {
+        "found_rank": 1,
+        "hits": [
+          {
+            "rank": 1,
+            "id": "p015_card_02",
+            "page": 15,
+            "title": "אורז (שאינו ברור באריזת וואקום)",
+            "score": 18.1498,
+            "match": true
+          },
+          {
+            "rank": 2,
+            "id": "p015_card_01",
+            "page": 15,
+            "title": "אפונה חצויה יבשה, בורגול, גריסים, גרעיני תירס (פופקורן), חיטה, סולת, עדשים, קוסקוס, קינואה (שאינם ברורים באריזת וואקום)",
+            "score": 13.8548,
+            "match": false
+          },
+          {
+            "rank": 3,
+            "id": "p014_figure_17",
+            "page": 14,
+            "title": "חדקונית האורז",
+            "score": 10.6942,
+            "match": false
+          },
+          {
+            "rank": 4,
+            "id": "p017_card_02",
+            "page": 17,
+            "title": "פסטה, פתיתים",
+            "score": 9.9436,
+            "match": false
+          },
+          {
+            "rank": 5,
+            "id": "p016_card_02",
+            "page": 16,
+            "title": "עלי דפנה מיובשים",
+            "score": 7.7659,
+            "match": false
+          }
+        ]
+      },
+      "hybrid": {
+        "found_rank": 1,
+        "hits": [
+          {
+            "rank": 1,
+            "id": "p015_card_02",
+            "page": 15,
+            "title": "אורז (שאינו ברור באריזת וואקום)",
+            "score": 18.1498,
+            "match": true
+          },
+          {
+            "rank": 2,
+            "id": "p015_card_01",
+            "page": 15,
+            "title": "אפונה חצויה יבשה, בורגול, גריסים, גרעיני תירס (פופקורן), חיטה, סולת, עדשים, קוסקוס, קינואה (שאינם ברורים באריזת וואקום)",
+            "score": 13.8548,
+            "match": false
+          },
+          {
+            "rank": 3,
+            "id": "p014_figure_17",
+            "page": 14,
+            "title": "חדקונית האורז",
+            "score": 10.6942,
+            "match": false
+          },
+          {
+            "rank": 4,
+            "id": "p017_card_02",
+            "page": 17,
+            "title": "פסטה, פתיתים",
+            "score": 9.9436,
+            "match": false
+          },
+          {
+            "rank": 5,
+            "id": "p016_card_02",
+            "page": 16,
+            "title": "עלי דפנה מיובשים",
+            "score": 7.7659,
+            "match": false
+          }
+        ]
+      }
+    },
+    {
+      "question": "עד מתי מותר להשתמש בקטניות אחרי ברירה?",
+      "vector": {
+        "found_rank": null,
+        "hits": [
+          {
+            "rank": 1,
+            "id": "p023_card_01",
+            "page": 23,
+            "title": "כרתי - לוף (כרישה)",
+            "score": 0.4318,
+            "match": false
+          },
+          {
+            "rank": 2,
+            "id": "p022_card_02",
+            "page": 22,
+            "title": "ירקות עליים",
+            "score": 0.4594,
+            "match": false
+          },
+          {
+            "rank": 3,
+            "id": "p031_card_01",
+            "page": 31,
+            "title": "2. בירור חזותי",
+            "score": 0.4711,
+            "match": false
+          },
+          {
+            "rank": 4,
+            "id": "p023_card_02",
+            "page": 23,
+            "title": "נבטים ופטריות",
+            "score": 0.4794,
+            "match": false
+          },
+          {
+            "rank": 5,
+            "id": "p030_card_02",
+            "page": 30,
+            "title": "יחידות המבצעות ברירה באמצעות מכונה",
+            "score": 0.4829,
+            "match": false
+          }
+        ]
+      },
+      "bm25": {
+        "found_rank": 2,
+        "hits": [
+          {
+            "rank": 1,
+            "id": "p030_card_03",
+            "page": 30,
+            "title": "מטרת המכונה וכיצד פועלת",
+            "score": 22.5806,
+            "match": false
+          },
+          {
+            "rank": 2,
+            "id": "p036_card_03",
+            "page": 36,
+            "title": "אחסון קטניות וקמח — 3",
+            "score": 15.7635,
+            "match": true
+          },
+          {
+            "rank": 3,
+            "id": "p030_card_04",
+            "page": 30,
+            "title": "1. הפרדה לפי גודל",
+            "score": 11.6869,
+            "match": false
+          },
+          {
+            "rank": 4,
+            "id": "p036_card_01",
+            "page": 36,
+            "title": "אחסון קטניות וקמח — 1",
+            "score": 11.5743,
+            "match": false
+          },
+          {
+            "rank": 5,
+            "id": "p030_card_02",
+            "page": 30,
+            "title": "יחידות המבצעות ברירה באמצעות מכונה",
+            "score": 11.4797,
+            "match": false
+          }
+        ]
+      },
+      "hybrid": {
+        "found_rank": 2,
+        "hits": [
+          {
+            "rank": 1,
+            "id": "p030_card_03",
+            "page": 30,
+            "title": "מטרת המכונה וכיצד פועלת",
+            "score": 22.5806,
+            "match": false
+          },
+          {
+            "rank": 2,
+            "id": "p036_card_03",
+            "page": 36,
+            "title": "אחסון קטניות וקמח — 3",
+            "score": 15.7635,
+            "match": true
+          },
+          {
+            "rank": 3,
+            "id": "p030_card_04",
+            "page": 30,
+            "title": "1. הפרדה לפי גודל",
+            "score": 11.6869,
+            "match": false
+          },
+          {
+            "rank": 4,
+            "id": "p036_card_01",
+            "page": 36,
+            "title": "אחסון קטניות וקמח — 1",
+            "score": 11.5743,
+            "match": false
+          },
+          {
+            "rank": 5,
+            "id": "p030_card_02",
+            "page": 30,
+            "title": "יחידות המבצעות ברירה באמצעות מכונה",
+            "score": 11.4797,
+            "match": false
+          }
+        ]
+      }
+    },
+    {
+      "question": "איך מסמנים מחבת, ומה הדין בשבת?",
+      "vector": {
+        "found_rank": null,
+        "hits": [
+          {
+            "rank": 1,
+            "id": "p108_card_06",
+            "page": 108,
+            "title": "חשמל, תאורה ומיזוג — 4",
+            "score": 0.4764,
+            "match": false
+          },
+          {
+            "rank": 2,
+            "id": "p125_card_03",
+            "page": 125,
+            "title": "הכנות לפני כניסת שבת/חג",
+            "score": 0.4862,
+            "match": false
+          },
+          {
+            "rank": 3,
+            "id": "p081_card_02",
+            "page": 81,
+            "title": "השימוש בשבת ייעשה רק בתנאים המצטברים הבאים:",
+            "score": 0.4872,
+            "match": false
+          },
+          {
+            "rank": 4,
+            "id": "p108_card_08",
+            "page": 108,
+            "title": "חשמל, תאורה ומיזוג — 6",
+            "score": 0.4963,
+            "match": false
+          },
+          {
+            "rank": 5,
+            "id": "p108_card_01",
+            "page": 108,
+            "title": "שטיפת כלים בשבת — 1",
+            "score": 0.4981,
+            "match": false
+          }
+        ]
+      },
+      "bm25": {
+        "found_rank": 3,
+        "hits": [
+          {
+            "rank": 1,
+            "id": "p060_card_02",
+            "page": 60,
+            "title": "מחבת חשמלי טפלון",
+            "score": 21.2674,
+            "match": false
+          },
+          {
+            "rank": 2,
+            "id": "p060_card_03",
+            "page": 60,
+            "title": "מחבת טיגון חשמלי מתהפך",
+            "score": 20.8872,
+            "match": false
+          },
+          {
+            "rank": 3,
+            "id": "p060_card_01",
+            "page": 60,
+            "title": "מחבת",
+            "score": 20.7098,
+            "match": true
+          },
+          {
+            "rank": 4,
+            "id": "p061_card_01",
+            "page": 61,
+            "title": "מחבת פרימה",
+            "score": 19.9169,
+            "match": false
+          },
+          {
+            "rank": 5,
+            "id": "p061_card_03",
+            "page": 61,
+            "title": "מיקרוגל",
+            "score": 14.3705,
+            "match": false
+          }
+        ]
+      },
+      "hybrid": {
+        "found_rank": 3,
+        "hits": [
+          {
+            "rank": 1,
+            "id": "p060_card_02",
+            "page": 60,
+            "title": "מחבת חשמלי טפלון",
+            "score": 21.2674,
+            "match": false
+          },
+          {
+            "rank": 2,
+            "id": "p060_card_03",
+            "page": 60,
+            "title": "מחבת טיגון חשמלי מתהפך",
+            "score": 20.8872,
+            "match": false
+          },
+          {
+            "rank": 3,
+            "id": "p060_card_01",
+            "page": 60,
+            "title": "מחבת",
+            "score": 20.7098,
+            "match": true
+          },
+          {
+            "rank": 4,
+            "id": "p061_card_01",
+            "page": 61,
+            "title": "מחבת פרימה",
+            "score": 19.9169,
+            "match": false
+          },
+          {
+            "rank": 5,
+            "id": "p061_card_03",
+            "page": 61,
+            "title": "מיקרוגל",
+            "score": 14.3705,
+            "match": false
+          }
+        ]
+      }
+    },
+    {
+      "question": "האם מותר לשנות טמפרטורה בעגלת חימום?",
+      "vector": {
+        "found_rank": 1,
+        "hits": [
+          {
+            "rank": 1,
+            "id": "p095_card_02",
+            "page": 95,
+            "title": "עגלת חימום — הנחיות לשבת",
+            "score": 0.4681,
+            "match": true
+          },
+          {
+            "rank": 2,
+            "id": "p095_card_05",
+            "page": 95,
+            "title": "עגלת חימום — הנחיות ליו״ט",
+            "score": 0.4766,
+            "match": false
+          },
+          {
+            "rank": 3,
+            "id": "p095_card_04",
+            "page": 95,
+            "title": "העברת מזון במהלך השבת",
+            "score": 0.4845,
+            "match": false
+          },
+          {
+            "rank": 4,
+            "id": "p095_card_01",
+            "page": 95,
+            "title": "עגלת חימום — הוראות אפיון",
+            "score": 0.4949,
+            "match": false
+          },
+          {
+            "rank": 5,
+            "id": "p095_card_03",
+            "page": 95,
+            "title": "שימוש בעגלת החימום במהלך השבת",
+            "score": 0.4955,
+            "match": false
+          }
+        ]
+      },
+      "bm25": {
+        "found_rank": 1,
+        "hits": [
+          {
+            "rank": 1,
+            "id": "p095_card_02",
+            "page": 95,
+            "title": "עגלת חימום — הנחיות לשבת",
+            "score": 27.7152,
+            "match": true
+          },
+          {
+            "rank": 2,
+            "id": "p044_card_14",
+            "page": 44,
+            "title": "נהלי כשרות למטבח ולחדר אוכל — 14",
+            "score": 19.5242,
+            "match": false
+          },
+          {
+            "rank": 3,
+            "id": "p044_card_11",
+            "page": 44,
+            "title": "נהלי כשרות למטבח ולחדר אוכל — 11",
+            "score": 18.6409,
+            "match": false
+          },
+          {
+            "rank": 4,
+            "id": "p095_card_03",
+            "page": 95,
+            "title": "שימוש בעגלת החימום במהלך השבת",
+            "score": 18.1023,
+            "match": false
+          },
+          {
+            "rank": 5,
+            "id": "p096_card_02",
+            "page": 96,
+            "title": "עמדת הגשה עם חימום עליון",
+            "score": 17.9212,
+            "match": false
+          }
+        ]
+      },
+      "hybrid": {
+        "found_rank": 1,
+        "hits": [
+          {
+            "rank": 1,
+            "id": "p095_card_02",
+            "page": 95,
+            "title": "עגלת חימום — הנחיות לשבת",
+            "score": 27.7152,
+            "match": true
+          },
+          {
+            "rank": 2,
+            "id": "p044_card_14",
+            "page": 44,
+            "title": "נהלי כשרות למטבח ולחדר אוכל — 14",
+            "score": 19.5242,
+            "match": false
+          },
+          {
+            "rank": 3,
+            "id": "p044_card_11",
+            "page": 44,
+            "title": "נהלי כשרות למטבח ולחדר אוכל — 11",
+            "score": 18.6409,
+            "match": false
+          },
+          {
+            "rank": 4,
+            "id": "p095_card_03",
+            "page": 95,
+            "title": "שימוש בעגלת החימום במהלך השבת",
+            "score": 18.1023,
+            "match": false
+          },
+          {
+            "rank": 5,
+            "id": "p096_card_02",
+            "page": 96,
+            "title": "עמדת הגשה עם חימום עליון",
+            "score": 17.9212,
+            "match": false
+          }
+        ]
+      }
+    },
+    {
+      "question": "האם סופגניות חייבות בהפרשת חלה?",
+      "vector": {
+        "found_rank": 1,
+        "hits": [
+          {
+            "rank": 1,
+            "id": "p043_table_row_14",
+            "page": 43,
+            "title": "טבלת הפרשת חלה לפי סוגי מאפה — סופגניות",
+            "score": 0.412,
+            "match": true
+          },
+          {
+            "rank": 2,
+            "id": "p042_card_14",
+            "page": 42,
+            "title": "דגשים לביצוע ההפרשה — 6",
+            "score": 0.4585,
+            "match": false
+          },
+          {
+            "rank": 3,
+            "id": "p042_card_01",
+            "page": 42,
+            "title": "כמות העיסה המתחייבת בהפרשה — 1",
+            "score": 0.4728,
+            "match": false
+          },
+          {
+            "rank": 4,
+            "id": "p042_card_11",
+            "page": 42,
+            "title": "דגשים לביצוע ההפרשה — 3",
+            "score": 0.4882,
+            "match": false
+          },
+          {
+            "rank": 5,
+            "id": "p043_table_row_04",
+            "page": 43,
+            "title": "טבלת הפרשת חלה לפי סוגי מאפה — בלינצ'ס",
+            "score": 0.4906,
+            "match": false
+          }
+        ]
+      },
+      "bm25": {
+        "found_rank": 1,
+        "hits": [
+          {
+            "rank": 1,
+            "id": "p043_table_row_14",
+            "page": 43,
+            "title": "טבלת הפרשת חלה לפי סוגי מאפה — סופגניות",
+            "score": 43.6294,
+            "match": true
+          },
+          {
+            "rank": 2,
+            "id": "p043_table_row_09",
+            "page": 43,
+            "title": "טבלת הפרשת חלה לפי סוגי מאפה — חלה/חלה מתוקה",
+            "score": 24.9971,
+            "match": false
+          },
+          {
+            "rank": 3,
+            "id": "p043_table_row_10",
+            "page": 43,
+            "title": "טבלת הפרשת חלה לפי סוגי מאפה — חצ'פורי",
+            "score": 24.9327,
+            "match": false
+          },
+          {
+            "rank": 4,
+            "id": "p043_table_row_12",
+            "page": 43,
+            "title": "טבלת הפרשת חלה לפי סוגי מאפה — לחם",
+            "score": 24.9327,
+            "match": false
+          },
+          {
+            "rank": 5,
+            "id": "p043_table_row_13",
+            "page": 43,
+            "title": "טבלת הפרשת חלה לפי סוגי מאפה — מופלטה",
+            "score": 24.9327,
+            "match": false
+          }
+        ]
+      },
+      "hybrid": {
+        "found_rank": 1,
+        "hits": [
+          {
+            "rank": 1,
+            "id": "p043_table_row_14",
+            "page": 43,
+            "title": "טבלת הפרשת חלה לפי סוגי מאפה — סופגניות",
+            "score": 43.6294,
+            "match": true
+          },
+          {
+            "rank": 2,
+            "id": "p043_table_row_09",
+            "page": 43,
+            "title": "טבלת הפרשת חלה לפי סוגי מאפה — חלה/חלה מתוקה",
+            "score": 24.9971,
+            "match": false
+          },
+          {
+            "rank": 3,
+            "id": "p043_table_row_10",
+            "page": 43,
+            "title": "טבלת הפרשת חלה לפי סוגי מאפה — חצ'פורי",
+            "score": 24.9327,
+            "match": false
+          },
+          {
+            "rank": 4,
+            "id": "p043_table_row_12",
+            "page": 43,
+            "title": "טבלת הפרשת חלה לפי סוגי מאפה — לחם",
+            "score": 24.9327,
+            "match": false
+          },
+          {
+            "rank": 5,
+            "id": "p043_table_row_13",
+            "page": 43,
+            "title": "טבלת הפרשת חלה לפי סוגי מאפה — מופלטה",
+            "score": 24.9327,
+            "match": false
+          }
+        ]
+      }
+    },
+    {
+      "question": "מה בודקים ברשת של נפת הקמח?",
+      "vector": {
+        "found_rank": null,
+        "hits": [
+          {
+            "rank": 1,
+            "id": "p018_card_01",
+            "page": 18,
+            "title": "קמח מצה",
+            "score": 0.4515,
+            "match": false
+          },
+          {
+            "rank": 2,
+            "id": "p033_card_09",
+            "page": 33,
+            "title": "נפה חשמלית — הוראות תפעול — 6",
+            "score": 0.4724,
+            "match": false
+          },
+          {
+            "rank": 3,
+            "id": "p034_card_08",
+            "page": 34,
+            "title": "הוראות ניקוי – 6",
+            "score": 0.4848,
+            "match": false
+          },
+          {
+            "rank": 4,
+            "id": "p034_card_05",
+            "page": 34,
+            "title": "הוראות ניקוי – 3",
+            "score": 0.4932,
+            "match": false
+          },
+          {
+            "rank": 5,
+            "id": "p034_card_07",
+            "page": 34,
+            "title": "הוראות ניקוי – 5",
+            "score": 0.4958,
+            "match": false
+          }
+        ]
+      },
+      "bm25": {
+        "found_rank": 2,
+        "hits": [
+          {
+            "rank": 1,
+            "id": "p033_card_09",
+            "page": 33,
+            "title": "נפה חשמלית — הוראות תפעול — 6",
+            "score": 28.5222,
+            "match": false
+          },
+          {
+            "rank": 2,
+            "id": "p033_card_08",
+            "page": 33,
+            "title": "נפה חשמלית — הוראות תפעול — 5",
+            "score": 24.9634,
+            "match": true
+          },
+          {
+            "rank": 3,
+            "id": "p034_card_07",
+            "page": 34,
+            "title": "הוראות ניקוי – 5",
+            "score": 23.3542,
+            "match": false
+          },
+          {
+            "rank": 4,
+            "id": "p034_card_03",
+            "page": 34,
+            "title": "הוראות ניקוי – 1",
+            "score": 21.0155,
+            "match": false
+          },
+          {
+            "rank": 5,
+            "id": "p034_card_05",
+            "page": 34,
+            "title": "הוראות ניקוי – 3",
+            "score": 19.9667,
+            "match": false
+          }
+        ]
+      },
+      "hybrid": {
+        "found_rank": 2,
+        "hits": [
+          {
+            "rank": 1,
+            "id": "p033_card_09",
+            "page": 33,
+            "title": "נפה חשמלית — הוראות תפעול — 6",
+            "score": 28.5222,
+            "match": false
+          },
+          {
+            "rank": 2,
+            "id": "p033_card_08",
+            "page": 33,
+            "title": "נפה חשמלית — הוראות תפעול — 5",
+            "score": 24.9634,
+            "match": true
+          },
+          {
+            "rank": 3,
+            "id": "p034_card_07",
+            "page": 34,
+            "title": "הוראות ניקוי – 5",
+            "score": 23.3542,
+            "match": false
+          },
+          {
+            "rank": 4,
+            "id": "p034_card_03",
+            "page": 34,
+            "title": "הוראות ניקוי – 1",
+            "score": 21.0155,
+            "match": false
+          },
+          {
+            "rank": 5,
+            "id": "p034_card_05",
+            "page": 34,
+            "title": "הוראות ניקוי – 3",
+            "score": 19.9667,
+            "match": false
+          }
+        ]
+      }
+    },
+    {
+      "question": "מה כשרות המוצרים בכפר נופש?",
+      "vector": {
+        "found_rank": 1,
+        "hits": [
+          {
+            "rank": 1,
+            "id": "p134_table_cell_39",
+            "page": 134,
+            "title": "כשרות רענון מבצעי — כפר נופש",
+            "score": 0.4584,
+            "match": true
+          },
+          {
+            "rank": 2,
+            "id": "p134_table_row_37",
+            "page": 134,
+            "title": "כשרות רענון מבצעי — מה כשרות המוצרים?",
+            "score": 0.4626,
+            "match": true
+          },
+          {
+            "rank": 3,
+            "id": "p134_table_cell_41",
+            "page": 134,
+            "title": "כשרות רענון מבצעי — בית מלון",
+            "score": 0.4896,
+            "match": false
+          },
+          {
+            "rank": 4,
+            "id": "p134_table_row_13",
+            "page": 134,
+            "title": "כשרות פודטראק — מה כשרות המוצרים?",
+            "score": 0.5003,
+            "match": false
+          },
+          {
+            "rank": 5,
+            "id": "p134_table_cell_43",
+            "page": 134,
+            "title": "כשרות רענון מבצעי — תרומת מזון מאושרת",
+            "score": 0.5258,
+            "match": false
+          }
+        ]
+      },
+      "bm25": {
+        "found_rank": 1,
+        "hits": [
+          {
+            "rank": 1,
+            "id": "p134_table_cell_39",
+            "page": 134,
+            "title": "כשרות רענון מבצעי — כפר נופש",
+            "score": 31.3727,
+            "match": true
+          },
+          {
+            "rank": 2,
+            "id": "p134_table_row_37",
+            "page": 134,
+            "title": "כשרות רענון מבצעי — מה כשרות המוצרים?",
+            "score": 28.1721,
+            "match": true
+          },
+          {
+            "rank": 3,
+            "id": "p134_table_cell_32",
+            "page": 134,
+            "title": "כשרות רענון מבצעי — כפר נופש",
+            "score": 22.6992,
+            "match": false
+          },
+          {
+            "rank": 4,
+            "id": "p134_table_cell_25",
+            "page": 134,
+            "title": "כשרות רענון מבצעי — כפר נופש",
+            "score": 22.4155,
+            "match": false
+          },
+          {
+            "rank": 5,
+            "id": "p134_table_cell_46",
+            "page": 134,
+            "title": "כשרות רענון מבצעי — כפר נופש",
+            "score": 22.2844,
+            "match": false
+          }
+        ]
+      },
+      "hybrid": {
+        "found_rank": 1,
+        "hits": [
+          {
+            "rank": 1,
+            "id": "p134_table_cell_39",
+            "page": 134,
+            "title": "כשרות רענון מבצעי — כפר נופש",
+            "score": 31.3727,
+            "match": true
+          },
+          {
+            "rank": 2,
+            "id": "p134_table_row_37",
+            "page": 134,
+            "title": "כשרות רענון מבצעי — מה כשרות המוצרים?",
+            "score": 28.1721,
+            "match": true
+          },
+          {
+            "rank": 3,
+            "id": "p134_table_cell_32",
+            "page": 134,
+            "title": "כשרות רענון מבצעי — כפר נופש",
+            "score": 22.6992,
+            "match": false
+          },
+          {
+            "rank": 4,
+            "id": "p134_table_cell_25",
+            "page": 134,
+            "title": "כשרות רענון מבצעי — כפר נופש",
+            "score": 22.4155,
+            "match": false
+          },
+          {
+            "rank": 5,
+            "id": "p134_table_cell_46",
+            "page": 134,
+            "title": "כשרות רענון מבצעי — כפר נופש",
+            "score": 22.2844,
+            "match": false
+          }
+        ]
+      }
+    },
+    {
+      "question": "מה כשרות המוצרים בחיבוק חם?",
+      "vector": {
+        "found_rank": 1,
+        "hits": [
+          {
+            "rank": 1,
+            "id": "p134_table_cell_40",
+            "page": 134,
+            "title": "כשרות רענון מבצעי — 'חיבוק חם'",
+            "score": 0.381,
+            "match": true
+          },
+          {
+            "rank": 2,
+            "id": "p012_card_11",
+            "page": 12,
+            "title": "כשרות חומרי הגלם — 10",
+            "score": 0.5103,
+            "match": false
+          },
+          {
+            "rank": 3,
+            "id": "p134_table_cell_26",
+            "page": 134,
+            "title": "כשרות רענון מבצעי — 'חיבוק חם'",
+            "score": 0.5195,
+            "match": false
+          },
+          {
+            "rank": 4,
+            "id": "p134_table_cell_33",
+            "page": 134,
+            "title": "כשרות רענון מבצעי — 'חיבוק חם'",
+            "score": 0.5196,
+            "match": false
+          },
+          {
+            "rank": 5,
+            "id": "p134_table_cell_47",
+            "page": 134,
+            "title": "כשרות רענון מבצעי — 'חיבוק חם'",
+            "score": 0.5266,
+            "match": false
+          }
+        ]
+      },
+      "bm25": {
+        "found_rank": 2,
+        "hits": [
+          {
+            "rank": 1,
+            "id": "p134_table_row_13",
+            "page": 134,
+            "title": "כשרות פודטראק — מה כשרות המוצרים?",
+            "score": 18.2045,
+            "match": false
+          },
+          {
+            "rank": 2,
+            "id": "p134_table_cell_40",
+            "page": 134,
+            "title": "כשרות רענון מבצעי — 'חיבוק חם'",
+            "score": 17.3112,
+            "match": true
+          },
+          {
+            "rank": 3,
+            "id": "p134_table_cell_15",
+            "page": 134,
+            "title": "כשרות פודטראק — כוורת",
+            "score": 17.2079,
+            "match": false
+          },
+          {
+            "rank": 4,
+            "id": "p134_table_cell_17",
+            "page": 134,
+            "title": "כשרות פודטראק — תרומת מזון",
+            "score": 17.2079,
+            "match": false
+          },
+          {
+            "rank": 5,
+            "id": "p134_table_cell_41",
+            "page": 134,
+            "title": "כשרות רענון מבצעי — בית מלון",
+            "score": 17.1061,
+            "match": false
+          }
+        ]
+      },
+      "hybrid": {
+        "found_rank": 2,
+        "hits": [
+          {
+            "rank": 1,
+            "id": "p134_table_row_13",
+            "page": 134,
+            "title": "כשרות פודטראק — מה כשרות המוצרים?",
+            "score": 18.2045,
+            "match": false
+          },
+          {
+            "rank": 2,
+            "id": "p134_table_cell_40",
+            "page": 134,
+            "title": "כשרות רענון מבצעי — 'חיבוק חם'",
+            "score": 17.3112,
+            "match": true
+          },
+          {
+            "rank": 3,
+            "id": "p134_table_cell_15",
+            "page": 134,
+            "title": "כשרות פודטראק — כוורת",
+            "score": 17.2079,
+            "match": false
+          },
+          {
+            "rank": 4,
+            "id": "p134_table_cell_17",
+            "page": 134,
+            "title": "כשרות פודטראק — תרומת מזון",
+            "score": 17.2079,
+            "match": false
+          },
+          {
+            "rank": 5,
+            "id": "p134_table_cell_41",
+            "page": 134,
+            "title": "כשרות רענון מבצעי — בית מלון",
+            "score": 17.1061,
+            "match": false
+          }
+        ]
+      }
+    }
+  ]
+}

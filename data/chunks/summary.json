@@ -1,0 +1,27 @@
+{
+  "chunk_count": 1026,
+  "pages_with_chunks": 137,
+  "skipped_pages": [
+    2,
+    136,
+    138
+  ],
+  "by_kind": {
+    "cover": 3,
+    "front_matter": 14,
+    "toc": 39,
+    "card": 697,
+    "figure": 24,
+    "table_row": 65,
+    "index": 144,
+    "table_cell": 40
+  },
+  "by_page_kind": {
+    "cover": 3,
+    "front_matter": 14,
+    "toc": 39,
+    "content": 826,
+    "index": 144
+  },
+  "path": "data/chunks/chunks.jsonl"
+}
