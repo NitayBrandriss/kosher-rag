@@ -61,7 +61,48 @@ SYSTEM_PROMPT = """אתה עונה על שאלות כשרות רק מתוך הק
 - quote חייב להיות ציטוט קצר מתוך אחד הקטעים, בלי לנסח מחדש את הכלל.
 - שמור מספרים וקודי הוראה כמו 05-02-14 בדיוק כפי שהם מופיעים.
 - אם צורף צילום עמוד, הצילום הוא המקור הרשמי של אותו עמוד. אם הטקסט שחולץ סותר את הצילום, ענה לפי הצילום.
+- אם צורפה היסטוריית שיחה, השתמש בה רק כדי להבין למה שאלת ההמשך מתייחסת. התשובה עצמה עדיין רק מהקטעים.
+- אל תענה מתוך תשובה קודמת אם הקטעים הנוכחיים לא תומכים בכך.
 - ענה בעברית קצרה וברורה."""
+
+MAX_HISTORY_TURNS = 6
+FOLLOWUP_PREFIXES = ("ומה", "ואם", "ולגבי", "ואז", "גם ", "אז ", "לגבי זה", "ובאותו")
+
+
+def history_block(history: list[dict] | None) -> str:
+    if not history:
+        return ""
+    lines = ["היסטוריית השיחה האחרונה (להבנת שאלות המשך בלבד):"]
+    for turn in history[-MAX_HISTORY_TURNS:]:
+        question = (turn.get("question") or "").strip()
+        answer = (turn.get("answer") or "").strip()
+        if not question:
+            continue
+        lines.append(f"משתמש: {question}")
+        if answer:
+            lines.append(f"עוזר: {answer}")
+    return "\n".join(lines)
+
+
+def is_followup(question: str, history: list[dict] | None) -> bool:
+    if not history:
+        return False
+    text = (question or "").strip()
+    if not text:
+        return False
+    if len(text) <= 28 or len(text.split()) <= 5:
+        return True
+    return text.startswith(FOLLOWUP_PREFIXES)
+
+
+def retrieval_query(question: str, history: list[dict] | None) -> str:
+    question = (question or "").strip()
+    if not is_followup(question, history):
+        return question
+    previous = (history[-1].get("question") or "").strip()
+    if not previous:
+        return question
+    return f"{previous} {question}"
 
 
 def source_block(chunks: list[dict]) -> str:
@@ -113,13 +154,26 @@ class Answerer:
                 break
         return pages
 
-    def answer(self, question: str, model: str, k: int = 6) -> dict:
-        chunks = self.retrieve(question, k=k)
+    def answer(
+        self,
+        question: str,
+        model: str,
+        k: int = 6,
+        history: list[dict] | None = None,
+    ) -> dict:
+        history = history or []
+        chunks = self.retrieve(retrieval_query(question, history), k=k)
         image_pages = self.visual_page_images(chunks)
+        prompt_parts = []
+        history_text = history_block(history)
+        if history_text:
+            prompt_parts.append(history_text)
+        prompt_parts.append(f"שאלה נוכחית: {question}")
+        prompt_parts.append(f"קטעים:\n{source_block(chunks)}")
         user_content: list[dict] = [
             {
                 "type": "input_text",
-                "text": f"שאלה: {question}\n\nקטעים:\n{source_block(chunks)}",
+                "text": "\n\n".join(prompt_parts),
             }
         ]
         for page in image_pages:
