@@ -6,14 +6,14 @@ import json
 import sys
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parent))
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 
 from answer import Answerer, is_followup
 from retrieve import CANDIDATE_K, ROOT, Retriever, attach_next_pages, select_chunks
 
 
 QUESTIONS_PATH = ROOT / "eval" / "questions.json"
-OUT_PATH = ROOT / "data" / "chroma" / "gate_eval.json"
+OUT_PATH = ROOT / "eval" / "reports" / "gate_eval.json"
 ANSWER_MODEL = "gpt-6-luna"
 
 REQUIRED = [

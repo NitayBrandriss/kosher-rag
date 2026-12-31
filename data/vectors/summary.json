@@ -1,0 +1,10 @@
+{
+  "source": "data/chroma",
+  "collection": "kashrut_guide",
+  "path": "data/vectors/embeddings.npz",
+  "chunk_count": 1026,
+  "halachic_count": 826,
+  "dimensions": 1536,
+  "space": "cosine",
+  "embed_model": "text-embedding-3-small"
+}

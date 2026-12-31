@@ -6,13 +6,13 @@ import json
 import sys
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parent))
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 
 from retrieve import ROOT, Retriever
 
 
 QUESTIONS_PATH = ROOT / "eval" / "questions.json"
-OUT_PATH = ROOT / "data" / "chroma" / "retrieval_compare.json"
+OUT_PATH = ROOT / "eval" / "reports" / "retrieval_compare.json"
 
 
 def pack(retriever: Retriever, ranked: list[tuple[str, float]], expect_page: int | None) -> dict:

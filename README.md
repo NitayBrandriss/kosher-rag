@@ -6,6 +6,8 @@
 
 המדריך עצמו אינו מוצע כאן להורדה חופשית. השימוש מיועד להדגמה לימודית, לפי האישור שניתן לפרויקט.
 
+`pipeline/` ו־`eval/` הם סקריפטי הבנייה וההערכה של האינדקס. האפליקציה עצמה קוראת את `data/chunks/chunks.jsonl` ואת `data/vectors/embeddings.npz`.
+
 ## הרצה מקומית
 
 1. צרו סביבה והתקינו תלויות:
@@ -13,6 +15,9 @@
 ```powershell
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
+cd frontend
+npm install
+cd ..
 ```
 
 2. שימו את מפתח OpenAI ב־`.env` המקומי, לא בריפו:
@@ -21,24 +26,30 @@ python -m venv .venv
 OPENAI_API_KEY=...
 ```
 
-3. הריצו את הדמו:
+3. הריצו את ה־API ואת האתר:
 
 ```powershell
-.\.venv\Scripts\python.exe -m streamlit run app.py
+.\.venv\Scripts\python.exe -m uvicorn backend.main:app --host 127.0.0.1 --port 8000
+cd frontend
+npm run dev
 ```
 
-האפליקציה קוראת את האינדקס מ־`data/chroma` ואת צילומי העמודים מ־`data/pages`.
+האתר עולה ב־`http://localhost:3000`. האפליקציה קוראת את הקטעים, את קובץ הווקטורים, ואת צילומי העמוד המקוריים מ־`data/pages`. האתר מציג גרסת WebP דחוסה שנוצרת מאותם צילומים.
 
-## העלאה ל־Streamlit Community Cloud
+אפשר גם להריץ את דמו Streamlit המקומי:
 
-- הריפו נשאר פרטי.
-- קובץ הכניסה: `app.py`
-- ענף: `rag_app_start`
-- Python: 3.12
-- המפתח נשמר ב־Secrets של האפליקציה, לא ב־`.env` בריפו:
+```powershell
+.\.venv\Scripts\python.exe -m streamlit run streamlit_app.py
+```
+
+## העלאה ל־Vercel
+
+- הפרויקט מחבר את אתר Next.js ואת FastAPI באותו קישור, דרך Vercel Services.
+- ענף הייצור: `main`
+- המפתח נשמר בהגדרות הפרויקט ב־Vercel, לא בריפו:
 
 ```
-OPENAI_API_KEY = "..."
+OPENAI_API_KEY
 ```
 
 אחרי ההעלאה כדאי להגדיר בחשבון OpenAI תקרת הוצאה חודשית קשיחה של כ־10$.

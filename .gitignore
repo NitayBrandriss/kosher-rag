@@ -35,3 +35,9 @@ Thumbs.db
 htmlcov/
 .mypy_cache/
 .ruff_cache/
+
+# Frontend
+frontend/node_modules/
+frontend/.next/
+frontend/public/pages/
+frontend/tsconfig.tsbuildinfo

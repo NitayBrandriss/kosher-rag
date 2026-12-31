@@ -8,6 +8,8 @@ import json
 import os
 import re
 import sys
+import urllib.error
+import urllib.request
 from pathlib import Path
 
 from dotenv import load_dotenv
@@ -18,6 +20,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from retrieve import (
     CANDIDATE_K,
     EMBED_MODEL,
+    OPENAI_TIMEOUT_SECONDS,
     ROOT,
     Retriever,
     attach_next_pages,
@@ -33,6 +36,9 @@ MODEL_PRICES = {
 CODE_RE = re.compile(r"\d{2}-\d{2}-\d{2}")
 VISUAL_KINDS = {"table_row", "table_cell", "figure"}
 MAX_PAGE_IMAGES = 3
+RATE_LIMIT_MESSAGE = "עומס רגעי, נסו שוב בעוד דקה"
+QUOTA_MESSAGE = "הדמו הגיע למגבלת השימוש"
+GENERIC_ERROR_MESSAGE = "לא הצלחתי לקבל תשובה כרגע. נסו לשלוח את השאלה שוב."
 
 ANSWER_SCHEMA = {
     "type": "object",
@@ -136,6 +142,79 @@ def source_block(chunks: list[dict]) -> str:
     return "\n\n".join(blocks)
 
 
+def openai_error_text(exc: Exception) -> str:
+    parts = [str(exc), str(getattr(exc, "code", "") or ""), str(getattr(exc, "type", "") or "")]
+    body = getattr(exc, "body", None)
+    if body is not None:
+        parts.append(str(body))
+    return " ".join(parts).lower()
+
+
+def classify_openai_error(exc: Exception) -> str | None:
+    text = openai_error_text(exc)
+    status = getattr(exc, "status_code", None)
+    if any(token in text for token in ("insufficient_quota", "exceeded your current quota", "billing", "spend limit", "budget")):
+        return "quota"
+    if status == 429 or "rate_limit" in text or "rate limit" in text:
+        return "rate_limit"
+    return None
+
+
+def public_error_message(exc: Exception) -> str:
+    kind = classify_openai_error(exc)
+    if kind == "quota":
+        return QUOTA_MESSAGE
+    if kind == "rate_limit":
+        return RATE_LIMIT_MESSAGE
+    return GENERIC_ERROR_MESSAGE
+
+
+def page_png_path(page: int) -> Path:
+    return ROOT / "data" / "pages" / f"page_{page:03d}.png"
+
+
+def page_web_path(page: int) -> Path:
+    webp = ROOT / "frontend" / "public" / "pages" / f"page_{page:03d}.webp"
+    if webp.exists():
+        return webp
+    return ROOT / "frontend" / "public" / "pages" / f"page_{page:03d}.jpg"
+
+
+def page_image_url(page: int) -> str:
+    return f"/pages/page_{page:03d}.webp"
+
+
+def page_image_fetch_url(page: int) -> str | None:
+    base = (os.getenv("PAGE_IMAGE_BASE_URL") or "").rstrip("/")
+    if not base:
+        vercel = (os.getenv("VERCEL_URL") or "").strip()
+        if vercel:
+            base = f"https://{vercel}"
+    if not base:
+        return None
+    return f"{base}{page_image_url(page)}"
+
+
+def load_page_image(page: int) -> tuple[bytes, str] | None:
+    png_path = page_png_path(page)
+    if png_path.exists():
+        return png_path.read_bytes(), "image/png"
+    web_path = page_web_path(page)
+    if web_path.exists():
+        mime = "image/webp" if web_path.suffix == ".webp" else "image/jpeg"
+        return web_path.read_bytes(), mime
+    url = page_image_fetch_url(page)
+    if not url:
+        return None
+    try:
+        with urllib.request.urlopen(url, timeout=10) as response:
+            payload = response.read()
+            mime = response.headers.get_content_type() or "image/webp"
+            return payload, mime
+    except (urllib.error.URLError, TimeoutError, ValueError):
+        return None
+
+
 def estimate_usd(model: str, usage) -> float:
     prices = MODEL_PRICES.get(model, {"input": 0.0, "output": 0.0})
     input_tokens = int(getattr(usage, "input_tokens", 0) or 0)
@@ -150,7 +229,7 @@ class Answerer:
     def __init__(self, retriever: Retriever | None = None) -> None:
         load_dotenv(ROOT / ".env")
         self.retriever = retriever or Retriever()
-        self.client = OpenAI(api_key=openai_api_key())
+        self.client = OpenAI(api_key=openai_api_key(), timeout=OPENAI_TIMEOUT_SECONDS)
         self.visual_pages = {
             int(chunk["page"])
             for chunk in self.retriever.chunks
@@ -190,7 +269,9 @@ class Answerer:
             payload = json.loads(response.output_text)
             rewritten = (payload.get("search_query") or "").strip() or question
             cost = estimate_usd(REWRITE_MODEL, response.usage)
-        except Exception:
+        except Exception as exc:
+            if classify_openai_error(exc):
+                raise
             rewritten = question
         self._rewrites[question] = rewritten
         self._rewrite_usd[question] = cost
@@ -261,15 +342,16 @@ class Answerer:
             }
         ]
         for page in image_pages:
-            png_path = ROOT / "data" / "pages" / f"page_{page:03d}.png"
-            if not png_path.exists():
+            loaded = load_page_image(page)
+            if loaded is None:
                 continue
-            encoded = base64.b64encode(png_path.read_bytes()).decode("ascii")
+            payload, mime = loaded
+            encoded = base64.b64encode(payload).decode("ascii")
             user_content.append({"type": "input_text", "text": f"צילום רשמי של עמוד {page}:"})
             user_content.append(
                 {
                     "type": "input_image",
-                    "image_url": f"data:image/png;base64,{encoded}",
+                    "image_url": f"data:{mime};base64,{encoded}",
                     "detail": "high",
                 }
             )
@@ -303,7 +385,8 @@ class Answerer:
             "answer": payload["answer"],
             "citations": payload["citations"],
             "pages": pages,
-            "pngs": [f"data/pages/page_{page:03d}.png" for page in pages],
+            "pngs": [page_image_url(page) for page in pages],
+            "image_urls": [page_image_url(page) for page in pages],
             "image_pages": image_pages,
             "sources": [
                 {

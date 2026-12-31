@@ -12,16 +12,32 @@ from dotenv import load_dotenv
 from openai import OpenAI
 from rank_bm25 import BM25Okapi
 
-import chromadb
+import numpy as np
+
+try:
+    import chromadb
+except ImportError:  # pragma: no cover
+    chromadb = None
 
 
-ROOT = Path(__file__).resolve().parents[1]
+def project_root() -> Path:
+    starts = [Path(__file__).resolve().parent, Path.cwd()]
+    for start in starts:
+        for candidate in [start, *start.parents]:
+            if (candidate / "data" / "chunks" / "chunks.jsonl").exists():
+                return candidate
+    return Path(__file__).resolve().parents[1]
+
+
+ROOT = project_root()
 CHUNKS_PATH = ROOT / "data" / "chunks" / "chunks.jsonl"
 CHROMA_DIR = ROOT / "data" / "chroma"
+VECTORS_PATH = ROOT / "data" / "vectors" / "embeddings.npz"
 COLLECTION_NAME = "kashrut_guide"
 EMBED_MODEL = "text-embedding-3-small"
 CANDIDATE_K = 40
 RRF_K = 60
+OPENAI_TIMEOUT_SECONDS = 25.0
 
 NIKUD_RE = re.compile(r"[\u0591-\u05C7]")
 TOKEN_RE = re.compile(r"[A-Za-z0-9\u0590-\u05FF״\"׳']+")
@@ -149,9 +165,27 @@ class Retriever:
         self.by_id = {chunk["id"]: chunk for chunk in self.chunks}
         self.search_chunks = [chunk for chunk in self.chunks if chunk.get("halachic")]
         self.bm25 = BM25Okapi([tokenize(chunk["search_text"]) for chunk in self.search_chunks])
-        self.openai = OpenAI(api_key=openai_api_key())
-        self.collection = chromadb.PersistentClient(path=str(CHROMA_DIR)).get_collection(COLLECTION_NAME)
+        self.openai = OpenAI(api_key=openai_api_key(), timeout=OPENAI_TIMEOUT_SECONDS)
+        self.collection = None
+        self.vector_ids: list[str] = []
+        self.vector_matrix = np.zeros((0, 0), dtype=np.float32)
+        self.vector_halachic = np.zeros((0,), dtype=bool)
+        if VECTORS_PATH.exists():
+            self._load_vectors()
+        elif chromadb is not None and CHROMA_DIR.exists():
+            self.collection = chromadb.PersistentClient(path=str(CHROMA_DIR)).get_collection(COLLECTION_NAME)
+        else:
+            raise FileNotFoundError("No embeddings.npz or Chroma index found")
         self._embeddings: dict[str, list[float]] = {}
+
+    def _load_vectors(self) -> None:
+        payload = np.load(VECTORS_PATH, allow_pickle=False)
+        self.vector_ids = [str(item) for item in payload["ids"].tolist()]
+        matrix = np.asarray(payload["embeddings"], dtype=np.float32)
+        norms = np.linalg.norm(matrix, axis=1, keepdims=True)
+        norms[norms == 0] = 1.0
+        self.vector_matrix = matrix / norms
+        self.vector_halachic = np.asarray(payload["halachic"], dtype=bool)
 
     def embed(self, text: str) -> list[float]:
         cached = self._embeddings.get(text)
@@ -163,6 +197,10 @@ class Retriever:
         return vector
 
     def vector_search(self, query: str, k: int = 20) -> list[tuple[str, float]]:
+        if self.vector_ids:
+            return self.vector_search_file(query, k=k)
+        if self.collection is None:
+            raise RuntimeError("Vector index is not loaded")
         result = self.collection.query(
             query_embeddings=[self.embed(query)],
             n_results=k,
@@ -173,6 +211,16 @@ class Retriever:
             (chunk_id, float(distance))
             for chunk_id, distance in zip(result["ids"][0], result["distances"][0])
         ]
+
+    def vector_search_file(self, query: str, k: int = 20) -> list[tuple[str, float]]:
+        vector = np.asarray(self.embed(query), dtype=np.float32)
+        norm = float(np.linalg.norm(vector)) or 1.0
+        scores = self.vector_matrix @ (vector / norm)
+        scores = np.where(self.vector_halachic, scores, -np.inf)
+        k = min(k, int(self.vector_halachic.sum()))
+        top = np.argpartition(scores, -k)[-k:]
+        ranked = sorted(((self.vector_ids[index], float(scores[index])) for index in top), key=lambda item: item[1], reverse=True)
+        return ranked
 
     def bm25_search(self, query: str, k: int = 20) -> list[tuple[str, float]]:
         scores = self.bm25.get_scores(tokenize(query))
@@ -231,24 +279,3 @@ class Retriever:
         if len(rankings) == 1:
             return rankings[0][:k]
         return rrf_fuse(rankings, k=k)
-
-    def expand_pages(self, ranked: list[tuple[str, float]], page_limit: int = 2) -> list[dict]:
-        pages: list[int] = []
-        for chunk_id, _ in ranked:
-            page = int(self.by_id[chunk_id]["page"])
-            if page not in pages:
-                pages.append(page)
-            if len(pages) >= page_limit:
-                break
-        expanded = []
-        seen = set()
-        for chunk_id, score in ranked:
-            chunk = self.by_id[chunk_id]
-            if chunk["id"] not in seen:
-                expanded.append(chunk)
-                seen.add(chunk["id"])
-        for chunk in self.search_chunks:
-            if chunk["page"] in pages and chunk["id"] not in seen:
-                expanded.append(chunk)
-                seen.add(chunk["id"])
-        return expanded

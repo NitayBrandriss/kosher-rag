@@ -1,0 +1,24 @@
+{
+  "services": {
+    "frontend": {
+      "root": "frontend/",
+      "framework": "nextjs"
+    },
+    "backend": {
+      "root": "backend/",
+      "entrypoint": "main:app",
+      "framework": "fastapi",
+      "functions": {
+        "**/*.py": {
+          "maxDuration": 60,
+          "includeFiles": "{../data/chunks/**,../data/vectors/**,../data/pages/page_*.png,../scripts/**,../frontend/public/pages/**}",
+          "excludeFiles": "{../Docs/**,../data/extract_*/**,../data/chroma/**,../data/pages/page_134_300.png}"
+        }
+      }
+    }
+  },
+  "rewrites": [
+    { "source": "/api/(.*)", "destination": { "service": "backend" } },
+    { "source": "/(.*)", "destination": { "service": "frontend" } }
+  ]
+}

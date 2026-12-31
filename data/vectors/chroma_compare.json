@@ -1,0 +1,762 @@
+{
+  "chunk_count": 1026,
+  "halachic_count": 826,
+  "missing_from_file": [],
+  "extra_in_file": [],
+  "order_matches_chunks": true,
+  "halachic_ids_match": true,
+  "vector_top5_matches": 22,
+  "hybrid_top5_matches": 22,
+  "scored_questions": 22,
+  "passed": true,
+  "rows": [
+    {
+      "id": "rice_insects",
+      "question": "נמצאו 3 חרקים באורז, מה עושים?",
+      "vector_match": true,
+      "hybrid_match": true,
+      "chroma_vector_top5": [
+        "p014_figure_17",
+        "p014_figure_23",
+        "p014_figure_09",
+        "p014_figure_24",
+        "p014_figure_08"
+      ],
+      "file_vector_top5": [
+        "p014_figure_17",
+        "p014_figure_23",
+        "p014_figure_09",
+        "p014_figure_24",
+        "p014_figure_08"
+      ],
+      "chroma_hybrid_top5": [
+        "p014_figure_17",
+        "p015_card_02",
+        "p015_card_01",
+        "p031_card_03",
+        "p014_figure_09"
+      ],
+      "file_hybrid_top5": [
+        "p014_figure_17",
+        "p015_card_02",
+        "p015_card_01",
+        "p031_card_03",
+        "p014_figure_09"
+      ]
+    },
+    {
+      "id": "legumes_after_sort",
+      "question": "עד מתי מותר להשתמש בקטניות אחרי ברירה?",
+      "vector_match": true,
+      "hybrid_match": true,
+      "chroma_vector_top5": [
+        "p023_card_01",
+        "p022_card_02",
+        "p031_card_01",
+        "p023_card_02",
+        "p030_card_02"
+      ],
+      "file_vector_top5": [
+        "p023_card_01",
+        "p022_card_02",
+        "p031_card_01",
+        "p023_card_02",
+        "p030_card_02"
+      ],
+      "chroma_hybrid_top5": [
+        "p030_card_02",
+        "p036_card_03",
+        "p030_card_03",
+        "p022_card_02",
+        "p019_card_02"
+      ],
+      "file_hybrid_top5": [
+        "p030_card_02",
+        "p036_card_03",
+        "p030_card_03",
+        "p022_card_02",
+        "p019_card_02"
+      ]
+    },
+    {
+      "id": "pan_marking",
+      "question": "איך מסמנים מחבת, ומה הדין בשבת?",
+      "vector_match": true,
+      "hybrid_match": true,
+      "chroma_vector_top5": [
+        "p108_card_06",
+        "p125_card_03",
+        "p081_card_02",
+        "p108_card_08",
+        "p108_card_01"
+      ],
+      "file_vector_top5": [
+        "p108_card_06",
+        "p125_card_03",
+        "p081_card_02",
+        "p108_card_08",
+        "p108_card_01"
+      ],
+      "chroma_hybrid_top5": [
+        "p061_card_01",
+        "p108_card_06",
+        "p060_card_02",
+        "p108_card_07",
+        "p081_card_02"
+      ],
+      "file_hybrid_top5": [
+        "p061_card_01",
+        "p108_card_06",
+        "p060_card_02",
+        "p108_card_07",
+        "p081_card_02"
+      ]
+    },
+    {
+      "id": "warming_cart_temp",
+      "question": "האם מותר לשנות טמפרטורה בעגלת חימום?",
+      "vector_match": true,
+      "hybrid_match": true,
+      "chroma_vector_top5": [
+        "p095_card_02",
+        "p095_card_05",
+        "p095_card_04",
+        "p095_card_01",
+        "p095_card_03"
+      ],
+      "file_vector_top5": [
+        "p095_card_02",
+        "p095_card_05",
+        "p095_card_04",
+        "p095_card_01",
+        "p095_card_03"
+      ],
+      "chroma_hybrid_top5": [
+        "p095_card_02",
+        "p095_card_03",
+        "p096_card_02",
+        "p095_card_04",
+        "p095_card_05"
+      ],
+      "file_hybrid_top5": [
+        "p095_card_02",
+        "p095_card_03",
+        "p096_card_02",
+        "p095_card_04",
+        "p095_card_05"
+      ]
+    },
+    {
+      "id": "sufganiyot_challah",
+      "question": "האם סופגניות חייבות בהפרשת חלה?",
+      "vector_match": true,
+      "hybrid_match": true,
+      "chroma_vector_top5": [
+        "p043_table_row_14",
+        "p042_card_14",
+        "p042_card_01",
+        "p042_card_11",
+        "p043_table_row_04"
+      ],
+      "file_vector_top5": [
+        "p043_table_row_14",
+        "p042_card_14",
+        "p042_card_01",
+        "p042_card_11",
+        "p043_table_row_04"
+      ],
+      "chroma_hybrid_top5": [
+        "p043_table_row_14",
+        "p043_table_row_10",
+        "p043_table_row_04",
+        "p043_table_row_20",
+        "p043_table_row_13"
+      ],
+      "file_hybrid_top5": [
+        "p043_table_row_14",
+        "p043_table_row_10",
+        "p043_table_row_04",
+        "p043_table_row_20",
+        "p043_table_row_13"
+      ]
+    },
+    {
+      "id": "flour_sieve_mesh",
+      "question": "מה בודקים ברשת של נפת הקמח?",
+      "vector_match": true,
+      "hybrid_match": true,
+      "chroma_vector_top5": [
+        "p018_card_01",
+        "p033_card_09",
+        "p034_card_08",
+        "p034_card_05",
+        "p034_card_07"
+      ],
+      "file_vector_top5": [
+        "p018_card_01",
+        "p033_card_09",
+        "p034_card_08",
+        "p034_card_05",
+        "p034_card_07"
+      ],
+      "chroma_hybrid_top5": [
+        "p033_card_09",
+        "p034_card_07",
+        "p034_card_05",
+        "p034_card_08",
+        "p033_card_01"
+      ],
+      "file_hybrid_top5": [
+        "p033_card_09",
+        "p034_card_07",
+        "p034_card_05",
+        "p034_card_08",
+        "p033_card_01"
+      ]
+    },
+    {
+      "id": "kfar_nofesh",
+      "question": "מה כשרות המוצרים בכפר נופש?",
+      "vector_match": true,
+      "hybrid_match": true,
+      "chroma_vector_top5": [
+        "p134_table_cell_39",
+        "p134_table_row_37",
+        "p134_table_cell_41",
+        "p134_table_row_13",
+        "p134_table_cell_43"
+      ],
+      "file_vector_top5": [
+        "p134_table_cell_39",
+        "p134_table_row_37",
+        "p134_table_cell_41",
+        "p134_table_row_13",
+        "p134_table_cell_43"
+      ],
+      "chroma_hybrid_top5": [
+        "p134_table_cell_39",
+        "p134_table_row_37",
+        "p134_table_row_13",
+        "p134_table_cell_41",
+        "p134_table_cell_40"
+      ],
+      "file_hybrid_top5": [
+        "p134_table_cell_39",
+        "p134_table_row_37",
+        "p134_table_row_13",
+        "p134_table_cell_41",
+        "p134_table_cell_40"
+      ]
+    },
+    {
+      "id": "hibuk_ham",
+      "question": "מה כשרות המוצרים בחיבוק חם?",
+      "vector_match": true,
+      "hybrid_match": true,
+      "chroma_vector_top5": [
+        "p134_table_cell_40",
+        "p012_card_11",
+        "p134_table_cell_26",
+        "p134_table_cell_33",
+        "p134_table_cell_47"
+      ],
+      "file_vector_top5": [
+        "p134_table_cell_40",
+        "p012_card_11",
+        "p134_table_cell_26",
+        "p134_table_cell_33",
+        "p134_table_cell_47"
+      ],
+      "chroma_hybrid_top5": [
+        "p134_table_cell_40",
+        "p134_table_row_37",
+        "p134_table_cell_26",
+        "p134_table_cell_33",
+        "p130_card_04"
+      ],
+      "file_hybrid_top5": [
+        "p134_table_cell_40",
+        "p134_table_row_37",
+        "p134_table_cell_26",
+        "p134_table_cell_33",
+        "p130_card_04"
+      ]
+    },
+    {
+      "id": "rice_paraphrase",
+      "question": "בזמן מיון ידני של הגרגרים על משטח מואר מצאתי כמה תולעים. מתי פוסלים את כל האספקה של האורז?",
+      "vector_match": true,
+      "hybrid_match": true,
+      "chroma_vector_top5": [
+        "p031_card_03",
+        "p015_card_02",
+        "p031_card_06",
+        "p032_card_10",
+        "p031_card_02"
+      ],
+      "file_vector_top5": [
+        "p031_card_03",
+        "p015_card_02",
+        "p031_card_06",
+        "p032_card_10",
+        "p031_card_02"
+      ],
+      "chroma_hybrid_top5": [
+        "p031_card_03",
+        "p015_card_02",
+        "p014_figure_17",
+        "p031_card_06",
+        "p015_card_01"
+      ],
+      "file_hybrid_top5": [
+        "p031_card_03",
+        "p015_card_02",
+        "p014_figure_17",
+        "p031_card_06",
+        "p015_card_01"
+      ]
+    },
+    {
+      "id": "storage_paraphrase",
+      "question": "סיימתי לבדוק קטניות ולא הכנסתי אותן לקירור. עד מתי עוד מותר להשתמש בהן?",
+      "vector_match": true,
+      "hybrid_match": true,
+      "chroma_vector_top5": [
+        "p036_card_02",
+        "p082_card_02",
+        "p036_card_03",
+        "p130_card_05",
+        "p130_card_04"
+      ],
+      "file_vector_top5": [
+        "p036_card_02",
+        "p082_card_02",
+        "p036_card_03",
+        "p130_card_05",
+        "p130_card_04"
+      ],
+      "chroma_hybrid_top5": [
+        "p036_card_02",
+        "p036_card_03",
+        "p036_card_07",
+        "p036_card_05",
+        "p036_card_09"
+      ],
+      "file_hybrid_top5": [
+        "p036_card_02",
+        "p036_card_03",
+        "p036_card_07",
+        "p036_card_05",
+        "p036_card_09"
+      ]
+    },
+    {
+      "id": "pan_paraphrase",
+      "question": "איך מבדילים בין כלי טיגון בשרי לחלבי, והאם מותר להשתמש בו ביום המנוחה?",
+      "vector_match": true,
+      "hybrid_match": true,
+      "chroma_vector_top5": [
+        "p055_card_02",
+        "p055_card_03",
+        "p020_card_02",
+        "p080_card_02",
+        "p059_card_01"
+      ],
+      "file_vector_top5": [
+        "p055_card_02",
+        "p055_card_03",
+        "p020_card_02",
+        "p080_card_02",
+        "p059_card_01"
+      ],
+      "chroma_hybrid_top5": [
+        "p055_card_02",
+        "p078_card_02",
+        "p055_card_03",
+        "p060_card_01",
+        "p078_card_01"
+      ],
+      "file_hybrid_top5": [
+        "p055_card_02",
+        "p078_card_02",
+        "p055_card_03",
+        "p060_card_01",
+        "p078_card_01"
+      ]
+    },
+    {
+      "id": "cart_paraphrase",
+      "question": "העגלה שמחממת תבניות כבר דולקת. מותר לסובב את ווסת החום באמצע השבת?",
+      "vector_match": true,
+      "hybrid_match": true,
+      "chroma_vector_top5": [
+        "p124_card_03",
+        "p094_card_03",
+        "p112_card_08",
+        "p124_card_10",
+        "p125_card_03"
+      ],
+      "file_vector_top5": [
+        "p124_card_03",
+        "p094_card_03",
+        "p112_card_08",
+        "p124_card_10",
+        "p125_card_03"
+      ],
+      "chroma_hybrid_top5": [
+        "p094_card_03",
+        "p095_card_02",
+        "p084_card_02",
+        "p110_card_11",
+        "p124_card_07"
+      ],
+      "file_hybrid_top5": [
+        "p094_card_03",
+        "p095_card_02",
+        "p084_card_02",
+        "p110_card_11",
+        "p124_card_07"
+      ]
+    },
+    {
+      "id": "donut_paraphrase",
+      "question": "הכנו מאפה מתוק שמטוגן בשמן עמוק. מפרישים עליו חלה עם ברכה?",
+      "vector_match": true,
+      "hybrid_match": true,
+      "chroma_vector_top5": [
+        "p115_card_03",
+        "p038_card_01",
+        "p017_card_03",
+        "p038_card_02",
+        "p018_card_03"
+      ],
+      "file_vector_top5": [
+        "p115_card_03",
+        "p038_card_01",
+        "p017_card_03",
+        "p038_card_02",
+        "p018_card_03"
+      ],
+      "chroma_hybrid_top5": [
+        "p043_table_row_01",
+        "p037_card_02",
+        "p115_card_03",
+        "p043_table_row_15",
+        "p038_card_01"
+      ],
+      "file_hybrid_top5": [
+        "p043_table_row_01",
+        "p037_card_02",
+        "p115_card_03",
+        "p043_table_row_15",
+        "p038_card_01"
+      ]
+    },
+    {
+      "id": "sieve_paraphrase",
+      "question": "לפני שמפעילים את מכונת ניפוי הקמח, איך בודקים שהרשת לא קרועה?",
+      "vector_match": true,
+      "hybrid_match": true,
+      "chroma_vector_top5": [
+        "p032_card_08",
+        "p031_card_04",
+        "p032_card_09",
+        "p031_card_01",
+        "p034_card_07"
+      ],
+      "file_vector_top5": [
+        "p032_card_08",
+        "p031_card_04",
+        "p032_card_09",
+        "p031_card_01",
+        "p034_card_07"
+      ],
+      "chroma_hybrid_top5": [
+        "p065_card_01",
+        "p031_card_04",
+        "p033_card_09",
+        "p034_card_08",
+        "p034_card_07"
+      ],
+      "file_hybrid_top5": [
+        "p065_card_01",
+        "p031_card_04",
+        "p033_card_09",
+        "p034_card_08",
+        "p034_card_07"
+      ]
+    },
+    {
+      "id": "refresh_paraphrase",
+      "question": "יוצאים לנופש מטעם היחידה. איזו רמת כשרות נדרשת לאוכל במקום הנופש?",
+      "vector_match": true,
+      "hybrid_match": true,
+      "chroma_vector_top5": [
+        "p122_card_04",
+        "p044_card_13",
+        "p123_card_02",
+        "p123_card_04",
+        "p107_card_03"
+      ],
+      "file_vector_top5": [
+        "p122_card_04",
+        "p044_card_13",
+        "p123_card_02",
+        "p123_card_04",
+        "p107_card_03"
+      ],
+      "chroma_hybrid_top5": [
+        "p121_card_07",
+        "p134_table_row_44",
+        "p123_card_08",
+        "p134_table_row_18",
+        "p134_table_row_03"
+      ],
+      "file_hybrid_top5": [
+        "p121_card_07",
+        "p134_table_row_44",
+        "p123_card_08",
+        "p134_table_row_18",
+        "p134_table_row_03"
+      ]
+    },
+    {
+      "id": "keveret_file",
+      "question": "מה חייב להימצא בתיק הכשרות של זכיין בכוורת?",
+      "vector_match": true,
+      "hybrid_match": true,
+      "chroma_vector_top5": [
+        "p128_card_05",
+        "p014_figure_09",
+        "p134_table_cell_20",
+        "p032_card_04",
+        "p014_figure_22"
+      ],
+      "file_vector_top5": [
+        "p128_card_05",
+        "p014_figure_09",
+        "p134_table_cell_20",
+        "p032_card_04",
+        "p014_figure_22"
+      ],
+      "chroma_hybrid_top5": [
+        "p032_card_04",
+        "p134_table_cell_10",
+        "p134_table_cell_20",
+        "p128_card_06",
+        "p134_table_cell_05"
+      ],
+      "file_hybrid_top5": [
+        "p032_card_04",
+        "p134_table_cell_10",
+        "p134_table_cell_20",
+        "p128_card_06",
+        "p134_table_cell_05"
+      ]
+    },
+    {
+      "id": "keveret_meat",
+      "question": "איזו כשרות נדרשת לבשר ולחלב שנמכרים בדוכן כוורת?",
+      "vector_match": true,
+      "hybrid_match": true,
+      "chroma_vector_top5": [
+        "p134_table_cell_05",
+        "p134_table_cell_07",
+        "p127_card_01",
+        "p124_card_11",
+        "p134_table_row_03"
+      ],
+      "file_vector_top5": [
+        "p134_table_cell_05",
+        "p134_table_cell_07",
+        "p127_card_01",
+        "p124_card_11",
+        "p134_table_row_03"
+      ],
+      "chroma_hybrid_top5": [
+        "p134_table_cell_05",
+        "p134_table_row_03",
+        "p127_card_01",
+        "p134_table_cell_20",
+        "p126_card_04"
+      ],
+      "file_hybrid_top5": [
+        "p134_table_cell_05",
+        "p134_table_row_03",
+        "p127_card_01",
+        "p134_table_cell_20",
+        "p126_card_04"
+      ]
+    },
+    {
+      "id": "pillbox_shabbat",
+      "question": "בפילבוקס, איך מחממים את האוכל במהלך השבת?",
+      "vector_match": true,
+      "hybrid_match": true,
+      "chroma_vector_top5": [
+        "p124_card_04",
+        "p124_card_03",
+        "p124_card_09",
+        "p107_card_06",
+        "p124_card_12"
+      ],
+      "file_vector_top5": [
+        "p124_card_04",
+        "p124_card_03",
+        "p124_card_09",
+        "p107_card_06",
+        "p124_card_12"
+      ],
+      "chroma_hybrid_top5": [
+        "p124_card_03",
+        "p124_card_04",
+        "p124_card_12",
+        "p124_card_09",
+        "p107_card_06"
+      ],
+      "file_hybrid_top5": [
+        "p124_card_03",
+        "p124_card_04",
+        "p124_card_12",
+        "p124_card_09",
+        "p107_card_06"
+      ]
+    },
+    {
+      "id": "external_purchase",
+      "question": "קניתי מזון בתקציב יחידה. מי צריך לאשר את החשבונית?",
+      "vector_match": true,
+      "hybrid_match": true,
+      "chroma_vector_top5": [
+        "p106_card_08",
+        "p079_card_01",
+        "p112_card_03",
+        "p106_card_03",
+        "p106_card_05"
+      ],
+      "file_vector_top5": [
+        "p106_card_08",
+        "p079_card_01",
+        "p112_card_03",
+        "p106_card_03",
+        "p106_card_05"
+      ],
+      "chroma_hybrid_top5": [
+        "p079_card_01",
+        "p106_card_05",
+        "p106_card_08",
+        "p013_card_02",
+        "p134_table_cell_22"
+      ],
+      "file_hybrid_top5": [
+        "p079_card_01",
+        "p106_card_05",
+        "p106_card_08",
+        "p013_card_02",
+        "p134_table_cell_22"
+      ]
+    },
+    {
+      "id": "foodtruck_keveret",
+      "question": "באירוע פודטראק שמפעילה כוורת, האם חייב להיות משגיח במקום?",
+      "vector_match": true,
+      "hybrid_match": true,
+      "chroma_vector_top5": [
+        "p134_table_cell_10",
+        "p134_table_cell_20",
+        "p110_card_13",
+        "p110_card_11",
+        "p134_table_cell_05"
+      ],
+      "file_vector_top5": [
+        "p134_table_cell_10",
+        "p134_table_cell_20",
+        "p110_card_13",
+        "p110_card_11",
+        "p134_table_cell_05"
+      ],
+      "chroma_hybrid_top5": [
+        "p134_table_cell_10",
+        "p134_table_cell_20",
+        "p134_table_cell_05",
+        "p134_table_row_08",
+        "p134_table_cell_15"
+      ],
+      "file_hybrid_top5": [
+        "p134_table_cell_10",
+        "p134_table_cell_20",
+        "p134_table_cell_05",
+        "p134_table_row_08",
+        "p134_table_cell_15"
+      ]
+    },
+    {
+      "id": "kitchenette",
+      "question": "במטבחון שבו מבשלים, מותר להעביר משם אוכל לחדר האוכל של היחידה?",
+      "vector_match": true,
+      "hybrid_match": true,
+      "chroma_vector_top5": [
+        "p044_card_01",
+        "p044_card_10",
+        "p044_card_13",
+        "p107_card_03",
+        "p107_card_02"
+      ],
+      "file_vector_top5": [
+        "p044_card_01",
+        "p044_card_10",
+        "p044_card_13",
+        "p107_card_03",
+        "p107_card_02"
+      ],
+      "chroma_hybrid_top5": [
+        "p044_card_10",
+        "p119_card_06",
+        "p044_card_01",
+        "p044_card_17",
+        "p123_card_02"
+      ],
+      "file_hybrid_top5": [
+        "p044_card_10",
+        "p119_card_06",
+        "p044_card_01",
+        "p044_card_17",
+        "p123_card_02"
+      ]
+    },
+    {
+      "id": "delegation",
+      "question": "במשלחת גדולה לחו״ל עם יותר מ-500 חיילים, כמה משגיחי כשרות נדרשים?",
+      "vector_match": true,
+      "hybrid_match": true,
+      "chroma_vector_top5": [
+        "p135_table_row_15",
+        "p135_table_row_14",
+        "p135_table_row_12",
+        "p135_table_row_13",
+        "p033_card_02"
+      ],
+      "file_vector_top5": [
+        "p135_table_row_15",
+        "p135_table_row_14",
+        "p135_table_row_12",
+        "p135_table_row_13",
+        "p033_card_02"
+      ],
+      "chroma_hybrid_top5": [
+        "p135_table_row_15",
+        "p135_table_row_14",
+        "p135_table_row_12",
+        "p135_table_row_13",
+        "p033_card_02"
+      ],
+      "file_hybrid_top5": [
+        "p135_table_row_15",
+        "p135_table_row_14",
+        "p135_table_row_12",
+        "p135_table_row_13",
+        "p033_card_02"
+      ]
+    }
+  ]
+}

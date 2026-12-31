@@ -1,9 +1,0 @@
-{
-  "collection": "kashrut_guide",
-  "chroma_dir": "data/chroma",
-  "embed_model": "text-embedding-3-small",
-  "chunk_count": 1026,
-  "tokens": 201154,
-  "usd": 0.004023,
-  "seconds": 9.6
-}

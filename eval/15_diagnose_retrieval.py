@@ -6,12 +6,12 @@ import json
 import sys
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parent))
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 
 from retrieve import ROOT, Retriever
 
 
-OUT_PATH = ROOT / "data" / "chroma" / "retrieval_diagnosis.json"
+OUT_PATH = ROOT / "eval" / "reports" / "retrieval_diagnosis.json"
 SEARCH_K = 30
 ANSWER_K = 6
 RRF_K = 60

@@ -1,6 +1,8 @@
 streamlit
-chromadb
 rank_bm25
 numpy
 openai
 python-dotenv
+fastapi
+uvicorn
+pillow
