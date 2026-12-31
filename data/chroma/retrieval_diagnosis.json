@@ -1,0 +1,3099 @@
+{
+  "search_k": 30,
+  "answer_k": 6,
+  "note": "hybrid_today matches answer.py: hybrid_search k=20, then first 6 chunks. Deep ranks use k=30 without changing production retrieval.",
+  "rows": [
+    {
+      "id": "kasher_utensils",
+      "question": "איך מכשירים כלים?",
+      "expect_pages": [
+        103,
+        104
+      ],
+      "sent_today": [
+        {
+          "rank": 1,
+          "id": "p105_card_02",
+          "page": 105,
+          "title": "שכירת כלים לאירועים — 1",
+          "score": 0.0323,
+          "halachic": true
+        },
+        {
+          "rank": 2,
+          "id": "p045_card_10",
+          "page": 45,
+          "title": "טבילת כלים — 10",
+          "score": 0.031,
+          "halachic": true
+        },
+        {
+          "rank": 3,
+          "id": "p045_card_09",
+          "page": 45,
+          "title": "טבילת כלים — 9",
+          "score": 0.0301,
+          "halachic": true
+        },
+        {
+          "rank": 4,
+          "id": "p045_card_03",
+          "page": 45,
+          "title": "טבילת כלים — 3",
+          "score": 0.0297,
+          "halachic": true
+        },
+        {
+          "rank": 5,
+          "id": "p105_card_05",
+          "page": 105,
+          "title": "שכירת כלים לאירועים — 4",
+          "score": 0.0292,
+          "halachic": true
+        },
+        {
+          "rank": 6,
+          "id": "p101_card_13",
+          "page": 101,
+          "title": "9ד",
+          "score": 0.0292,
+          "halachic": true
+        }
+      ],
+      "in_final_context": {
+        "103": false,
+        "104": false
+      },
+      "ranks": {
+        "vector": {
+          "103": 28,
+          "104": 23
+        },
+        "bm25": {
+          "103": 21,
+          "104": null
+        },
+        "hybrid_today": {
+          "103": null,
+          "104": null
+        },
+        "hybrid_deep": {
+          "103": null,
+          "104": null
+        }
+      },
+      "windows": {
+        "vector": {
+          "103": {
+            "in_top_6": false,
+            "in_top_20": false,
+            "in_top_30": true
+          },
+          "104": {
+            "in_top_6": false,
+            "in_top_20": false,
+            "in_top_30": true
+          }
+        },
+        "bm25": {
+          "103": {
+            "in_top_6": false,
+            "in_top_20": false,
+            "in_top_30": true
+          },
+          "104": {
+            "in_top_6": false,
+            "in_top_20": false,
+            "in_top_30": false
+          }
+        },
+        "hybrid_today": {
+          "103": {
+            "in_top_6": false,
+            "in_top_20": false,
+            "in_top_30": false
+          },
+          "104": {
+            "in_top_6": false,
+            "in_top_20": false,
+            "in_top_30": false
+          }
+        },
+        "hybrid_deep": {
+          "103": {
+            "in_top_6": false,
+            "in_top_20": false,
+            "in_top_30": false
+          },
+          "104": {
+            "in_top_6": false,
+            "in_top_20": false,
+            "in_top_30": false
+          }
+        }
+      },
+      "top_pages": {
+        "vector": [
+          {
+            "rank": 1,
+            "id": "p105_card_05",
+            "page": 105,
+            "title": "שכירת כלים לאירועים — 4",
+            "score": 0.4964,
+            "halachic": true
+          },
+          {
+            "rank": 2,
+            "id": "p105_card_02",
+            "page": 105,
+            "title": "שכירת כלים לאירועים — 1",
+            "score": 0.5144,
+            "halachic": true
+          },
+          {
+            "rank": 3,
+            "id": "p101_card_13",
+            "page": 101,
+            "title": "9ד",
+            "score": 0.5516,
+            "halachic": true
+          },
+          {
+            "rank": 4,
+            "id": "p045_card_10",
+            "page": 45,
+            "title": "טבילת כלים — 10",
+            "score": 0.5524,
+            "halachic": true
+          },
+          {
+            "rank": 5,
+            "id": "p045_card_09",
+            "page": 45,
+            "title": "טבילת כלים — 9",
+            "score": 0.5535,
+            "halachic": true
+          },
+          {
+            "rank": 6,
+            "id": "p102_card_01",
+            "page": 102,
+            "title": "ז",
+            "score": 0.5807,
+            "halachic": true
+          },
+          {
+            "rank": 7,
+            "id": "p101_card_02",
+            "page": 101,
+            "title": "שטיפת כלים — 2",
+            "score": 0.5846,
+            "halachic": true
+          },
+          {
+            "rank": 8,
+            "id": "p045_card_02",
+            "page": 45,
+            "title": "טבילת כלים — 2",
+            "score": 0.5852,
+            "halachic": true
+          }
+        ],
+        "bm25": [
+          {
+            "rank": 1,
+            "id": "p108_card_07",
+            "page": 108,
+            "title": "חשמל, תאורה ומיזוג — 5",
+            "score": 10.6739,
+            "halachic": true
+          },
+          {
+            "rank": 2,
+            "id": "p105_card_02",
+            "page": 105,
+            "title": "שכירת כלים לאירועים — 1",
+            "score": 7.3346,
+            "halachic": true
+          },
+          {
+            "rank": 3,
+            "id": "p101_card_03",
+            "page": 101,
+            "title": "שטיפת כלים — 3",
+            "score": 7.3166,
+            "halachic": true
+          },
+          {
+            "rank": 4,
+            "id": "p045_card_03",
+            "page": 45,
+            "title": "טבילת כלים — 3",
+            "score": 7.287,
+            "halachic": true
+          },
+          {
+            "rank": 5,
+            "id": "p045_card_10",
+            "page": 45,
+            "title": "טבילת כלים — 10",
+            "score": 7.2592,
+            "halachic": true
+          },
+          {
+            "rank": 6,
+            "id": "p045_card_12",
+            "page": 45,
+            "title": "לפני הטבלת מספר כלים מברכים",
+            "score": 7.2405,
+            "halachic": true
+          },
+          {
+            "rank": 7,
+            "id": "p045_card_04",
+            "page": 45,
+            "title": "טבילת כלים — 4",
+            "score": 7.1937,
+            "halachic": true
+          },
+          {
+            "rank": 8,
+            "id": "p045_card_09",
+            "page": 45,
+            "title": "טבילת כלים — 9",
+            "score": 7.1484,
+            "halachic": true
+          }
+        ],
+        "hybrid_today": [
+          {
+            "rank": 1,
+            "id": "p105_card_02",
+            "page": 105,
+            "title": "שכירת כלים לאירועים — 1",
+            "score": 0.0323,
+            "halachic": true
+          },
+          {
+            "rank": 2,
+            "id": "p045_card_10",
+            "page": 45,
+            "title": "טבילת כלים — 10",
+            "score": 0.031,
+            "halachic": true
+          },
+          {
+            "rank": 3,
+            "id": "p045_card_09",
+            "page": 45,
+            "title": "טבילת כלים — 9",
+            "score": 0.0301,
+            "halachic": true
+          },
+          {
+            "rank": 4,
+            "id": "p045_card_03",
+            "page": 45,
+            "title": "טבילת כלים — 3",
+            "score": 0.0297,
+            "halachic": true
+          },
+          {
+            "rank": 5,
+            "id": "p105_card_05",
+            "page": 105,
+            "title": "שכירת כלים לאירועים — 4",
+            "score": 0.0292,
+            "halachic": true
+          },
+          {
+            "rank": 6,
+            "id": "p101_card_13",
+            "page": 101,
+            "title": "9ד",
+            "score": 0.0292,
+            "halachic": true
+          },
+          {
+            "rank": 7,
+            "id": "p045_card_02",
+            "page": 45,
+            "title": "טבילת כלים — 2",
+            "score": 0.0288,
+            "halachic": true
+          },
+          {
+            "rank": 8,
+            "id": "p045_card_06",
+            "page": 45,
+            "title": "טבילת כלים — 6",
+            "score": 0.0288,
+            "halachic": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "hagal_utensil",
+      "question": "איך מגעילים כלי?",
+      "expect_pages": [
+        103,
+        104
+      ],
+      "sent_today": [
+        {
+          "rank": 1,
+          "id": "p104_table_row_01",
+          "page": 104,
+          "title": "אופני ההכשרה — הגעלה",
+          "score": 0.0301,
+          "halachic": true
+        },
+        {
+          "rank": 2,
+          "id": "p125_card_07",
+          "page": 125,
+          "title": "כלים שלא ניתן להכשירם",
+          "score": 0.0288,
+          "halachic": true
+        },
+        {
+          "rank": 3,
+          "id": "p124_card_07",
+          "page": 124,
+          "title": "כלים שלא ניתן להכשירם",
+          "score": 0.0283,
+          "halachic": true
+        },
+        {
+          "rank": 4,
+          "id": "p045_card_07",
+          "page": 45,
+          "title": "טבילת כלים — 7",
+          "score": 0.0261,
+          "halachic": true
+        },
+        {
+          "rank": 5,
+          "id": "p125_card_10",
+          "page": 125,
+          "title": "דגשי בטיחות",
+          "score": 0.0164,
+          "halachic": true
+        },
+        {
+          "rank": 6,
+          "id": "p046_card_07",
+          "page": 46,
+          "title": "אפיון וסימון כלי מטבח וכלי חדר אוכל — 7",
+          "score": 0.0164,
+          "halachic": true
+        }
+      ],
+      "in_final_context": {
+        "103": false,
+        "104": true
+      },
+      "ranks": {
+        "vector": {
+          "103": 3,
+          "104": 5
+        },
+        "bm25": {
+          "103": 13,
+          "104": 8
+        },
+        "hybrid_today": {
+          "103": 9,
+          "104": 1
+        },
+        "hybrid_deep": {
+          "103": 4,
+          "104": 1
+        }
+      },
+      "windows": {
+        "vector": {
+          "103": {
+            "in_top_6": true,
+            "in_top_20": true,
+            "in_top_30": true
+          },
+          "104": {
+            "in_top_6": true,
+            "in_top_20": true,
+            "in_top_30": true
+          }
+        },
+        "bm25": {
+          "103": {
+            "in_top_6": false,
+            "in_top_20": true,
+            "in_top_30": true
+          },
+          "104": {
+            "in_top_6": false,
+            "in_top_20": true,
+            "in_top_30": true
+          }
+        },
+        "hybrid_today": {
+          "103": {
+            "in_top_6": false,
+            "in_top_20": true,
+            "in_top_30": true
+          },
+          "104": {
+            "in_top_6": true,
+            "in_top_20": true,
+            "in_top_30": true
+          }
+        },
+        "hybrid_deep": {
+          "103": {
+            "in_top_6": true,
+            "in_top_20": true,
+            "in_top_30": true
+          },
+          "104": {
+            "in_top_6": true,
+            "in_top_20": true,
+            "in_top_30": true
+          }
+        }
+      },
+      "top_pages": {
+        "vector": [
+          {
+            "rank": 1,
+            "id": "p125_card_10",
+            "page": 125,
+            "title": "דגשי בטיחות",
+            "score": 0.5487,
+            "halachic": true
+          },
+          {
+            "rank": 2,
+            "id": "p125_card_09",
+            "page": 125,
+            "title": "אופן ההגעלה",
+            "score": 0.5582,
+            "halachic": true
+          },
+          {
+            "rank": 3,
+            "id": "p103_card_10",
+            "page": 103,
+            "title": "ליבון קל",
+            "score": 0.5584,
+            "halachic": true
+          },
+          {
+            "rank": 4,
+            "id": "p125_card_08",
+            "page": 125,
+            "title": "הגעלה",
+            "score": 0.5643,
+            "halachic": true
+          },
+          {
+            "rank": 5,
+            "id": "p104_table_row_01",
+            "page": 104,
+            "title": "אופני ההכשרה — הגעלה",
+            "score": 0.5698,
+            "halachic": true
+          },
+          {
+            "rank": 6,
+            "id": "p124_card_10",
+            "page": 124,
+            "title": "דגשי בטיחות",
+            "score": 0.5725,
+            "halachic": true
+          },
+          {
+            "rank": 7,
+            "id": "p124_card_09",
+            "page": 124,
+            "title": "אופן ההגעלה",
+            "score": 0.575,
+            "halachic": true
+          },
+          {
+            "rank": 8,
+            "id": "p124_card_08",
+            "page": 124,
+            "title": "הגעלה",
+            "score": 0.5777,
+            "halachic": true
+          }
+        ],
+        "bm25": [
+          {
+            "rank": 1,
+            "id": "p046_card_07",
+            "page": 46,
+            "title": "אפיון וסימון כלי מטבח וכלי חדר אוכל — 7",
+            "score": 3.6283,
+            "halachic": true
+          },
+          {
+            "rank": 2,
+            "id": "p046_card_05",
+            "page": 46,
+            "title": "אפיון וסימון כלי מטבח וכלי חדר אוכל — 5",
+            "score": 3.5838,
+            "halachic": true
+          },
+          {
+            "rank": 3,
+            "id": "p046_card_02",
+            "page": 46,
+            "title": "אפיון וסימון כלי מטבח וכלי חדר אוכל — 2",
+            "score": 3.5612,
+            "halachic": true
+          },
+          {
+            "rank": 4,
+            "id": "p046_card_03",
+            "page": 46,
+            "title": "אפיון וסימון כלי מטבח וכלי חדר אוכל — 3",
+            "score": 3.3624,
+            "halachic": true
+          },
+          {
+            "rank": 5,
+            "id": "p046_card_04",
+            "page": 46,
+            "title": "אפיון וסימון כלי מטבח וכלי חדר אוכל — 4",
+            "score": 3.3454,
+            "halachic": true
+          },
+          {
+            "rank": 6,
+            "id": "p046_card_06",
+            "page": 46,
+            "title": "אפיון וסימון כלי מטבח וכלי חדר אוכל — 6",
+            "score": 3.3119,
+            "halachic": true
+          },
+          {
+            "rank": 7,
+            "id": "p124_card_07",
+            "page": 124,
+            "title": "כלים שלא ניתן להכשירם",
+            "score": 3.2529,
+            "halachic": true
+          },
+          {
+            "rank": 8,
+            "id": "p104_table_row_01",
+            "page": 104,
+            "title": "אופני ההכשרה — הגעלה",
+            "score": 3.2355,
+            "halachic": true
+          }
+        ],
+        "hybrid_today": [
+          {
+            "rank": 1,
+            "id": "p104_table_row_01",
+            "page": 104,
+            "title": "אופני ההכשרה — הגעלה",
+            "score": 0.0301,
+            "halachic": true
+          },
+          {
+            "rank": 2,
+            "id": "p125_card_07",
+            "page": 125,
+            "title": "כלים שלא ניתן להכשירם",
+            "score": 0.0288,
+            "halachic": true
+          },
+          {
+            "rank": 3,
+            "id": "p124_card_07",
+            "page": 124,
+            "title": "כלים שלא ניתן להכשירם",
+            "score": 0.0283,
+            "halachic": true
+          },
+          {
+            "rank": 4,
+            "id": "p045_card_07",
+            "page": 45,
+            "title": "טבילת כלים — 7",
+            "score": 0.0261,
+            "halachic": true
+          },
+          {
+            "rank": 5,
+            "id": "p125_card_10",
+            "page": 125,
+            "title": "דגשי בטיחות",
+            "score": 0.0164,
+            "halachic": true
+          },
+          {
+            "rank": 6,
+            "id": "p046_card_07",
+            "page": 46,
+            "title": "אפיון וסימון כלי מטבח וכלי חדר אוכל — 7",
+            "score": 0.0164,
+            "halachic": true
+          },
+          {
+            "rank": 7,
+            "id": "p125_card_09",
+            "page": 125,
+            "title": "אופן ההגעלה",
+            "score": 0.0161,
+            "halachic": true
+          },
+          {
+            "rank": 8,
+            "id": "p046_card_05",
+            "page": 46,
+            "title": "אפיון וסימון כלי מטבח וכלי חדר אוכל — 5",
+            "score": 0.0161,
+            "halachic": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "meat_utensil_for_milk",
+      "question": "מה עושים עם כלי בשרי שהשתמשו בו לחלב?",
+      "expect_pages": [
+        103
+      ],
+      "sent_today": [
+        {
+          "rank": 1,
+          "id": "p046_card_09",
+          "page": 46,
+          "title": "בספר יסוד ושורש העבודה (בצוואת המחבר סימן מ״א)",
+          "score": 0.0317,
+          "halachic": true
+        },
+        {
+          "rank": 2,
+          "id": "p127_card_01",
+          "page": 127,
+          "title": "8. פריטים האסורים ברכש",
+          "score": 0.031,
+          "halachic": true
+        },
+        {
+          "rank": 3,
+          "id": "p116_card_11",
+          "page": 116,
+          "title": "10. עסק למכירת מזון",
+          "score": 0.0164,
+          "halachic": true
+        },
+        {
+          "rank": 4,
+          "id": "p040_card_02",
+          "page": 40,
+          "title": "שימוש בתחליפי חלב צמחיים — 1",
+          "score": 0.0164,
+          "halachic": true
+        },
+        {
+          "rank": 5,
+          "id": "p098_card_01",
+          "page": 98,
+          "title": "צלחות וכלי הגשה",
+          "score": 0.0161,
+          "halachic": true
+        },
+        {
+          "rank": 6,
+          "id": "p040_card_01",
+          "page": 40,
+          "title": "שימוש בתחליפי חלב צמחיים — תחליפי חלב צמחיים כגון משקה סויה, מעדן סויה, משק",
+          "score": 0.0161,
+          "halachic": true
+        }
+      ],
+      "in_final_context": {
+        "103": false
+      },
+      "ranks": {
+        "vector": {
+          "103": null
+        },
+        "bm25": {
+          "103": 6
+        },
+        "hybrid_today": {
+          "103": 10
+        },
+        "hybrid_deep": {
+          "103": 11
+        }
+      },
+      "windows": {
+        "vector": {
+          "103": {
+            "in_top_6": false,
+            "in_top_20": false,
+            "in_top_30": false
+          }
+        },
+        "bm25": {
+          "103": {
+            "in_top_6": true,
+            "in_top_20": true,
+            "in_top_30": true
+          }
+        },
+        "hybrid_today": {
+          "103": {
+            "in_top_6": false,
+            "in_top_20": true,
+            "in_top_30": true
+          }
+        },
+        "hybrid_deep": {
+          "103": {
+            "in_top_6": false,
+            "in_top_20": true,
+            "in_top_30": true
+          }
+        }
+      },
+      "top_pages": {
+        "vector": [
+          {
+            "rank": 1,
+            "id": "p116_card_11",
+            "page": 116,
+            "title": "10. עסק למכירת מזון",
+            "score": 0.4234,
+            "halachic": true
+          },
+          {
+            "rank": 2,
+            "id": "p098_card_01",
+            "page": 98,
+            "title": "צלחות וכלי הגשה",
+            "score": 0.4273,
+            "halachic": true
+          },
+          {
+            "rank": 3,
+            "id": "p046_card_09",
+            "page": 46,
+            "title": "בספר יסוד ושורש העבודה (בצוואת המחבר סימן מ״א)",
+            "score": 0.4317,
+            "halachic": true
+          },
+          {
+            "rank": 4,
+            "id": "p079_card_01",
+            "page": 79,
+            "title": "בן מרי (יחידת חלוקה מחוממת עם מים)",
+            "score": 0.4335,
+            "halachic": true
+          },
+          {
+            "rank": 5,
+            "id": "p127_card_01",
+            "page": 127,
+            "title": "8. פריטים האסורים ברכש",
+            "score": 0.4398,
+            "halachic": true
+          },
+          {
+            "rank": 6,
+            "id": "p047_card_03",
+            "page": 47,
+            "title": "ארגז בידוד מוקצף (קלקר) לגסטרונום",
+            "score": 0.4461,
+            "halachic": true
+          },
+          {
+            "rank": 7,
+            "id": "p125_card_02",
+            "page": 125,
+            "title": "כללי – כלי אוכל ובישול",
+            "score": 0.4539,
+            "halachic": true
+          },
+          {
+            "rank": 8,
+            "id": "p075_card_02",
+            "page": 75,
+            "title": "קלחת",
+            "score": 0.4609,
+            "halachic": true
+          }
+        ],
+        "bm25": [
+          {
+            "rank": 1,
+            "id": "p040_card_02",
+            "page": 40,
+            "title": "שימוש בתחליפי חלב צמחיים — 1",
+            "score": 12.8882,
+            "halachic": true
+          },
+          {
+            "rank": 2,
+            "id": "p040_card_01",
+            "page": 40,
+            "title": "שימוש בתחליפי חלב צמחיים — תחליפי חלב צמחיים כגון משקה סויה, מעדן סויה, משק",
+            "score": 9.3722,
+            "halachic": true
+          },
+          {
+            "rank": 3,
+            "id": "p046_card_09",
+            "page": 46,
+            "title": "בספר יסוד ושורש העבודה (בצוואת המחבר סימן מ״א)",
+            "score": 9.0787,
+            "halachic": true
+          },
+          {
+            "rank": 4,
+            "id": "p127_card_01",
+            "page": 127,
+            "title": "8. פריטים האסורים ברכש",
+            "score": 9.0709,
+            "halachic": true
+          },
+          {
+            "rank": 5,
+            "id": "p074_card_02",
+            "page": 74,
+            "title": "צ׳יפסר",
+            "score": 8.3102,
+            "halachic": true
+          },
+          {
+            "rank": 6,
+            "id": "p103_card_08",
+            "page": 103,
+            "title": "הגעלה",
+            "score": 7.9237,
+            "halachic": true
+          },
+          {
+            "rank": 7,
+            "id": "p127_card_07",
+            "page": 127,
+            "title": "הפרדה בין בשרי לחלבי — 3",
+            "score": 7.8909,
+            "halachic": true
+          },
+          {
+            "rank": 8,
+            "id": "p046_card_03",
+            "page": 46,
+            "title": "אפיון וסימון כלי מטבח וכלי חדר אוכל — 3",
+            "score": 7.8287,
+            "halachic": true
+          }
+        ],
+        "hybrid_today": [
+          {
+            "rank": 1,
+            "id": "p046_card_09",
+            "page": 46,
+            "title": "בספר יסוד ושורש העבודה (בצוואת המחבר סימן מ״א)",
+            "score": 0.0317,
+            "halachic": true
+          },
+          {
+            "rank": 2,
+            "id": "p127_card_01",
+            "page": 127,
+            "title": "8. פריטים האסורים ברכש",
+            "score": 0.031,
+            "halachic": true
+          },
+          {
+            "rank": 3,
+            "id": "p116_card_11",
+            "page": 116,
+            "title": "10. עסק למכירת מזון",
+            "score": 0.0164,
+            "halachic": true
+          },
+          {
+            "rank": 4,
+            "id": "p040_card_02",
+            "page": 40,
+            "title": "שימוש בתחליפי חלב צמחיים — 1",
+            "score": 0.0164,
+            "halachic": true
+          },
+          {
+            "rank": 5,
+            "id": "p098_card_01",
+            "page": 98,
+            "title": "צלחות וכלי הגשה",
+            "score": 0.0161,
+            "halachic": true
+          },
+          {
+            "rank": 6,
+            "id": "p040_card_01",
+            "page": 40,
+            "title": "שימוש בתחליפי חלב צמחיים — תחליפי חלב צמחיים כגון משקה סויה, מעדן סויה, משק",
+            "score": 0.0161,
+            "halachic": true
+          },
+          {
+            "rank": 7,
+            "id": "p079_card_01",
+            "page": 79,
+            "title": "בן מרי (יחידת חלוקה מחוממת עם מים)",
+            "score": 0.0156,
+            "halachic": true
+          },
+          {
+            "rank": 8,
+            "id": "p074_card_02",
+            "page": 74,
+            "title": "צ׳יפסר",
+            "score": 0.0154,
+            "halachic": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "fry_pan_paraphrase_short",
+      "question": "איך מבדילים בין כלי טיגון בשרי לחלבי?",
+      "expect_pages": [
+        60
+      ],
+      "sent_today": [
+        {
+          "rank": 1,
+          "id": "p127_card_01",
+          "page": 127,
+          "title": "8. פריטים האסורים ברכש",
+          "score": 0.0303,
+          "halachic": true
+        },
+        {
+          "rank": 2,
+          "id": "p055_card_02",
+          "page": 55,
+          "title": "כף טיגון עכביש",
+          "score": 0.0298,
+          "halachic": true
+        },
+        {
+          "rank": 3,
+          "id": "p088_card_01",
+          "page": 88,
+          "title": "מלחיות/משמנות",
+          "score": 0.0277,
+          "halachic": true
+        },
+        {
+          "rank": 4,
+          "id": "p127_card_06",
+          "page": 127,
+          "title": "הפרדה בין בשרי לחלבי — 2",
+          "score": 0.0164,
+          "halachic": true
+        },
+        {
+          "rank": 5,
+          "id": "p127_card_05",
+          "page": 127,
+          "title": "הפרדה בין בשרי לחלבי — 1",
+          "score": 0.0161,
+          "halachic": true
+        },
+        {
+          "rank": 6,
+          "id": "p055_card_03",
+          "page": 55,
+          "title": "כף משוט נירוסטה",
+          "score": 0.0159,
+          "halachic": true
+        }
+      ],
+      "in_final_context": {
+        "60": false
+      },
+      "ranks": {
+        "vector": {
+          "60": 17
+        },
+        "bm25": {
+          "60": 14
+        },
+        "hybrid_today": {
+          "60": null
+        },
+        "hybrid_deep": {
+          "60": 28
+        }
+      },
+      "windows": {
+        "vector": {
+          "60": {
+            "in_top_6": false,
+            "in_top_20": true,
+            "in_top_30": true
+          }
+        },
+        "bm25": {
+          "60": {
+            "in_top_6": false,
+            "in_top_20": true,
+            "in_top_30": true
+          }
+        },
+        "hybrid_today": {
+          "60": {
+            "in_top_6": false,
+            "in_top_20": false,
+            "in_top_30": false
+          }
+        },
+        "hybrid_deep": {
+          "60": {
+            "in_top_6": false,
+            "in_top_20": false,
+            "in_top_30": true
+          }
+        }
+      },
+      "top_pages": {
+        "vector": [
+          {
+            "rank": 1,
+            "id": "p127_card_01",
+            "page": 127,
+            "title": "8. פריטים האסורים ברכש",
+            "score": 0.4239,
+            "halachic": true
+          },
+          {
+            "rank": 2,
+            "id": "p055_card_02",
+            "page": 55,
+            "title": "כף טיגון עכביש",
+            "score": 0.4423,
+            "halachic": true
+          },
+          {
+            "rank": 3,
+            "id": "p055_card_03",
+            "page": 55,
+            "title": "כף משוט נירוסטה",
+            "score": 0.4441,
+            "halachic": true
+          },
+          {
+            "rank": 4,
+            "id": "p052_card_03",
+            "page": 52,
+            "title": "טאבון",
+            "score": 0.4541,
+            "halachic": true
+          },
+          {
+            "rank": 5,
+            "id": "p080_card_02",
+            "page": 80,
+            "title": "טרמוס - כד הגשה",
+            "score": 0.4589,
+            "halachic": true
+          },
+          {
+            "rank": 6,
+            "id": "p047_card_03",
+            "page": 47,
+            "title": "ארגז בידוד מוקצף (קלקר) לגסטרונום",
+            "score": 0.477,
+            "halachic": true
+          },
+          {
+            "rank": 7,
+            "id": "p088_card_01",
+            "page": 88,
+            "title": "מלחיות/משמנות",
+            "score": 0.4852,
+            "halachic": true
+          },
+          {
+            "rank": 8,
+            "id": "p047_card_02",
+            "page": 47,
+            "title": "ארגז אחסון דגימות מזון",
+            "score": 0.486,
+            "halachic": true
+          }
+        ],
+        "bm25": [
+          {
+            "rank": 1,
+            "id": "p127_card_06",
+            "page": 127,
+            "title": "הפרדה בין בשרי לחלבי — 2",
+            "score": 20.1175,
+            "halachic": true
+          },
+          {
+            "rank": 2,
+            "id": "p127_card_05",
+            "page": 127,
+            "title": "הפרדה בין בשרי לחלבי — 1",
+            "score": 19.0598,
+            "halachic": true
+          },
+          {
+            "rank": 3,
+            "id": "p127_card_07",
+            "page": 127,
+            "title": "הפרדה בין בשרי לחלבי — 3",
+            "score": 18.6436,
+            "halachic": true
+          },
+          {
+            "rank": 4,
+            "id": "p127_card_08",
+            "page": 127,
+            "title": "כלי המטבח — 1",
+            "score": 16.4943,
+            "halachic": true
+          },
+          {
+            "rank": 5,
+            "id": "p127_card_02",
+            "page": 127,
+            "title": "הכנת המזון — 9",
+            "score": 15.0427,
+            "halachic": true
+          },
+          {
+            "rank": 6,
+            "id": "p127_card_09",
+            "page": 127,
+            "title": "כלי המטבח — 2",
+            "score": 14.21,
+            "halachic": true
+          },
+          {
+            "rank": 7,
+            "id": "p127_card_03",
+            "page": 127,
+            "title": "הכנת המזון — 1",
+            "score": 13.6626,
+            "halachic": true
+          },
+          {
+            "rank": 8,
+            "id": "p127_card_04",
+            "page": 127,
+            "title": "הכנת המזון — 2",
+            "score": 12.5959,
+            "halachic": true
+          }
+        ],
+        "hybrid_today": [
+          {
+            "rank": 1,
+            "id": "p127_card_01",
+            "page": 127,
+            "title": "8. פריטים האסורים ברכש",
+            "score": 0.0303,
+            "halachic": true
+          },
+          {
+            "rank": 2,
+            "id": "p055_card_02",
+            "page": 55,
+            "title": "כף טיגון עכביש",
+            "score": 0.0298,
+            "halachic": true
+          },
+          {
+            "rank": 3,
+            "id": "p088_card_01",
+            "page": 88,
+            "title": "מלחיות/משמנות",
+            "score": 0.0277,
+            "halachic": true
+          },
+          {
+            "rank": 4,
+            "id": "p127_card_06",
+            "page": 127,
+            "title": "הפרדה בין בשרי לחלבי — 2",
+            "score": 0.0164,
+            "halachic": true
+          },
+          {
+            "rank": 5,
+            "id": "p127_card_05",
+            "page": 127,
+            "title": "הפרדה בין בשרי לחלבי — 1",
+            "score": 0.0161,
+            "halachic": true
+          },
+          {
+            "rank": 6,
+            "id": "p055_card_03",
+            "page": 55,
+            "title": "כף משוט נירוסטה",
+            "score": 0.0159,
+            "halachic": true
+          },
+          {
+            "rank": 7,
+            "id": "p127_card_07",
+            "page": 127,
+            "title": "הפרדה בין בשרי לחלבי — 3",
+            "score": 0.0159,
+            "halachic": true
+          },
+          {
+            "rank": 8,
+            "id": "p052_card_03",
+            "page": 52,
+            "title": "טאבון",
+            "score": 0.0156,
+            "halachic": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "keveret_file_short",
+      "question": "מה חייב להיות בתיק של כוורת?",
+      "expect_pages": [
+        126
+      ],
+      "sent_today": [
+        {
+          "rank": 1,
+          "id": "p134_table_cell_05",
+          "page": 134,
+          "title": "כשרות פודטראק — כוורת",
+          "score": 0.0313,
+          "halachic": true
+        },
+        {
+          "rank": 2,
+          "id": "p134_table_cell_20",
+          "page": 134,
+          "title": "כשרות פודטראק — כוורת",
+          "score": 0.0312,
+          "halachic": true
+        },
+        {
+          "rank": 3,
+          "id": "p134_table_cell_15",
+          "page": 134,
+          "title": "כשרות פודטראק — כוורת",
+          "score": 0.0309,
+          "halachic": true
+        },
+        {
+          "rank": 4,
+          "id": "p134_table_cell_10",
+          "page": 134,
+          "title": "כשרות פודטראק — כוורת",
+          "score": 0.0289,
+          "halachic": true
+        },
+        {
+          "rank": 5,
+          "id": "p128_card_05",
+          "page": 128,
+          "title": "כיור לנטילת ידים",
+          "score": 0.0164,
+          "halachic": true
+        },
+        {
+          "rank": 6,
+          "id": "p110_card_13",
+          "page": 110,
+          "title": "כיריים ותנור גז — 4",
+          "score": 0.0161,
+          "halachic": true
+        }
+      ],
+      "in_final_context": {
+        "126": false
+      },
+      "ranks": {
+        "vector": {
+          "126": null
+        },
+        "bm25": {
+          "126": 11
+        },
+        "hybrid_today": {
+          "126": 19
+        },
+        "hybrid_deep": {
+          "126": 19
+        }
+      },
+      "windows": {
+        "vector": {
+          "126": {
+            "in_top_6": false,
+            "in_top_20": false,
+            "in_top_30": false
+          }
+        },
+        "bm25": {
+          "126": {
+            "in_top_6": false,
+            "in_top_20": true,
+            "in_top_30": true
+          }
+        },
+        "hybrid_today": {
+          "126": {
+            "in_top_6": false,
+            "in_top_20": true,
+            "in_top_30": true
+          }
+        },
+        "hybrid_deep": {
+          "126": {
+            "in_top_6": false,
+            "in_top_20": true,
+            "in_top_30": true
+          }
+        }
+      },
+      "top_pages": {
+        "vector": [
+          {
+            "rank": 1,
+            "id": "p128_card_05",
+            "page": 128,
+            "title": "כיור לנטילת ידים",
+            "score": 0.5162,
+            "halachic": true
+          },
+          {
+            "rank": 2,
+            "id": "p110_card_13",
+            "page": 110,
+            "title": "כיריים ותנור גז — 4",
+            "score": 0.5416,
+            "halachic": true
+          },
+          {
+            "rank": 3,
+            "id": "p128_card_08",
+            "page": 128,
+            "title": "סרטון כשרות בכוורות",
+            "score": 0.5417,
+            "halachic": true
+          },
+          {
+            "rank": 4,
+            "id": "p134_table_cell_20",
+            "page": 134,
+            "title": "כשרות פודטראק — כוורת",
+            "score": 0.5508,
+            "halachic": true
+          },
+          {
+            "rank": 5,
+            "id": "p134_table_cell_05",
+            "page": 134,
+            "title": "כשרות פודטראק — כוורת",
+            "score": 0.5598,
+            "halachic": true
+          },
+          {
+            "rank": 6,
+            "id": "p054_card_14",
+            "page": 54,
+            "title": "כיריים גז — הנחיות ליו״ט – 6",
+            "score": 0.5621,
+            "halachic": true
+          },
+          {
+            "rank": 7,
+            "id": "p110_card_14",
+            "page": 110,
+            "title": "כיריים ותנור גז — 5",
+            "score": 0.5668,
+            "halachic": true
+          },
+          {
+            "rank": 8,
+            "id": "p093_card_03",
+            "page": 93,
+            "title": "מתקן שתיה מיץ",
+            "score": 0.5689,
+            "halachic": true
+          }
+        ],
+        "bm25": [
+          {
+            "rank": 1,
+            "id": "p134_table_cell_15",
+            "page": 134,
+            "title": "כשרות פודטראק — כוורת",
+            "score": 25.6998,
+            "halachic": true
+          },
+          {
+            "rank": 2,
+            "id": "p134_table_cell_10",
+            "page": 134,
+            "title": "כשרות פודטראק — כוורת",
+            "score": 24.6548,
+            "halachic": true
+          },
+          {
+            "rank": 3,
+            "id": "p134_table_cell_05",
+            "page": 134,
+            "title": "כשרות פודטראק — כוורת",
+            "score": 24.0203,
+            "halachic": true
+          },
+          {
+            "rank": 4,
+            "id": "p134_table_cell_20",
+            "page": 134,
+            "title": "כשרות פודטראק — כוורת",
+            "score": 23.7756,
+            "halachic": true
+          },
+          {
+            "rank": 5,
+            "id": "p134_table_row_13",
+            "page": 134,
+            "title": "כשרות פודטראק — מה כשרות המוצרים?",
+            "score": 22.5352,
+            "halachic": true
+          },
+          {
+            "rank": 6,
+            "id": "p045_card_06",
+            "page": 45,
+            "title": "טבילת כלים — 6",
+            "score": 20.2196,
+            "halachic": true
+          },
+          {
+            "rank": 7,
+            "id": "p101_card_04",
+            "page": 101,
+            "title": "שטיפת כלים — 4",
+            "score": 20.2196,
+            "halachic": true
+          },
+          {
+            "rank": 8,
+            "id": "p134_table_row_08",
+            "page": 134,
+            "title": "כשרות פודטראק — מי משגיח הכשרות באירוע?",
+            "score": 20.005,
+            "halachic": true
+          }
+        ],
+        "hybrid_today": [
+          {
+            "rank": 1,
+            "id": "p134_table_cell_05",
+            "page": 134,
+            "title": "כשרות פודטראק — כוורת",
+            "score": 0.0313,
+            "halachic": true
+          },
+          {
+            "rank": 2,
+            "id": "p134_table_cell_20",
+            "page": 134,
+            "title": "כשרות פודטראק — כוורת",
+            "score": 0.0312,
+            "halachic": true
+          },
+          {
+            "rank": 3,
+            "id": "p134_table_cell_15",
+            "page": 134,
+            "title": "כשרות פודטראק — כוורת",
+            "score": 0.0309,
+            "halachic": true
+          },
+          {
+            "rank": 4,
+            "id": "p134_table_cell_10",
+            "page": 134,
+            "title": "כשרות פודטראק — כוורת",
+            "score": 0.0289,
+            "halachic": true
+          },
+          {
+            "rank": 5,
+            "id": "p128_card_05",
+            "page": 128,
+            "title": "כיור לנטילת ידים",
+            "score": 0.0164,
+            "halachic": true
+          },
+          {
+            "rank": 6,
+            "id": "p110_card_13",
+            "page": 110,
+            "title": "כיריים ותנור גז — 4",
+            "score": 0.0161,
+            "halachic": true
+          },
+          {
+            "rank": 7,
+            "id": "p128_card_08",
+            "page": 128,
+            "title": "סרטון כשרות בכוורות",
+            "score": 0.0159,
+            "halachic": true
+          },
+          {
+            "rank": 8,
+            "id": "p134_table_row_13",
+            "page": 134,
+            "title": "כשרות פודטראק — מה כשרות המוצרים?",
+            "score": 0.0154,
+            "halachic": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "kitchenette_short",
+      "question": "מותר להעביר אוכל ממטבחון לחדר אוכל?",
+      "expect_pages": [
+        122
+      ],
+      "sent_today": [
+        {
+          "rank": 1,
+          "id": "p044_card_10",
+          "page": 44,
+          "title": "נהלי כשרות למטבח ולחדר אוכל — 10",
+          "score": 0.0317,
+          "halachic": true
+        },
+        {
+          "rank": 2,
+          "id": "p044_card_01",
+          "page": 44,
+          "title": "נהלי כשרות למטבח ולחדר אוכל — 1",
+          "score": 0.0313,
+          "halachic": true
+        },
+        {
+          "rank": 3,
+          "id": "p044_card_17",
+          "page": 44,
+          "title": "נהלי כשרות למטבח ולחדר אוכל — 17",
+          "score": 0.03,
+          "halachic": true
+        },
+        {
+          "rank": 4,
+          "id": "p044_card_06",
+          "page": 44,
+          "title": "נהלי כשרות למטבח ולחדר אוכל — 6",
+          "score": 0.0292,
+          "halachic": true
+        },
+        {
+          "rank": 5,
+          "id": "p044_card_03",
+          "page": 44,
+          "title": "נהלי כשרות למטבח ולחדר אוכל — 3",
+          "score": 0.0289,
+          "halachic": true
+        },
+        {
+          "rank": 6,
+          "id": "p044_card_02",
+          "page": 44,
+          "title": "נהלי כשרות למטבח ולחדר אוכל — 2",
+          "score": 0.0288,
+          "halachic": true
+        }
+      ],
+      "in_final_context": {
+        "122": false
+      },
+      "ranks": {
+        "vector": {
+          "122": 24
+        },
+        "bm25": {
+          "122": 28
+        },
+        "hybrid_today": {
+          "122": null
+        },
+        "hybrid_deep": {
+          "122": null
+        }
+      },
+      "windows": {
+        "vector": {
+          "122": {
+            "in_top_6": false,
+            "in_top_20": false,
+            "in_top_30": true
+          }
+        },
+        "bm25": {
+          "122": {
+            "in_top_6": false,
+            "in_top_20": false,
+            "in_top_30": true
+          }
+        },
+        "hybrid_today": {
+          "122": {
+            "in_top_6": false,
+            "in_top_20": false,
+            "in_top_30": false
+          }
+        },
+        "hybrid_deep": {
+          "122": {
+            "in_top_6": false,
+            "in_top_20": false,
+            "in_top_30": false
+          }
+        }
+      },
+      "top_pages": {
+        "vector": [
+          {
+            "rank": 1,
+            "id": "p044_card_01",
+            "page": 44,
+            "title": "נהלי כשרות למטבח ולחדר אוכל — 1",
+            "score": 0.3716,
+            "halachic": true
+          },
+          {
+            "rank": 2,
+            "id": "p110_card_10",
+            "page": 110,
+            "title": "כיריים ותנור גז — 1",
+            "score": 0.4027,
+            "halachic": true
+          },
+          {
+            "rank": 3,
+            "id": "p044_card_10",
+            "page": 44,
+            "title": "נהלי כשרות למטבח ולחדר אוכל — 10",
+            "score": 0.4064,
+            "halachic": true
+          },
+          {
+            "rank": 4,
+            "id": "p107_card_03",
+            "page": 107,
+            "title": "נהלי שבת למטבח וחדר אוכל — סעיף 3",
+            "score": 0.4066,
+            "halachic": true
+          },
+          {
+            "rank": 5,
+            "id": "p044_card_14",
+            "page": 44,
+            "title": "נהלי כשרות למטבח ולחדר אוכל — 14",
+            "score": 0.4078,
+            "halachic": true
+          },
+          {
+            "rank": 6,
+            "id": "p044_card_03",
+            "page": 44,
+            "title": "נהלי כשרות למטבח ולחדר אוכל — 3",
+            "score": 0.4127,
+            "halachic": true
+          },
+          {
+            "rank": 7,
+            "id": "p110_card_14",
+            "page": 110,
+            "title": "כיריים ותנור גז — 5",
+            "score": 0.4229,
+            "halachic": true
+          },
+          {
+            "rank": 8,
+            "id": "p044_card_06",
+            "page": 44,
+            "title": "נהלי כשרות למטבח ולחדר אוכל — 6",
+            "score": 0.423,
+            "halachic": true
+          }
+        ],
+        "bm25": [
+          {
+            "rank": 1,
+            "id": "p110_card_11",
+            "page": 110,
+            "title": "כיריים ותנור גז — 2",
+            "score": 18.526,
+            "halachic": true
+          },
+          {
+            "rank": 2,
+            "id": "p044_card_17",
+            "page": 44,
+            "title": "נהלי כשרות למטבח ולחדר אוכל — 17",
+            "score": 15.8026,
+            "halachic": true
+          },
+          {
+            "rank": 3,
+            "id": "p044_card_10",
+            "page": 44,
+            "title": "נהלי כשרות למטבח ולחדר אוכל — 10",
+            "score": 14.8182,
+            "halachic": true
+          },
+          {
+            "rank": 4,
+            "id": "p116_card_02",
+            "page": 116,
+            "title": "1. חדר אוכל",
+            "score": 14.1855,
+            "halachic": true
+          },
+          {
+            "rank": 5,
+            "id": "p054_card_10",
+            "page": 54,
+            "title": "כיריים גז — הנחיות ליו״ט – 2",
+            "score": 14.1667,
+            "halachic": true
+          },
+          {
+            "rank": 6,
+            "id": "p096_card_01",
+            "page": 96,
+            "title": "עגלת קירור לחדר אוכל",
+            "score": 13.0521,
+            "halachic": true
+          },
+          {
+            "rank": 7,
+            "id": "p044_card_01",
+            "page": 44,
+            "title": "נהלי כשרות למטבח ולחדר אוכל — 1",
+            "score": 12.2021,
+            "halachic": true
+          },
+          {
+            "rank": 8,
+            "id": "p031_card_08",
+            "page": 31,
+            "title": "הוראות תפעול – 6",
+            "score": 12.0744,
+            "halachic": true
+          }
+        ],
+        "hybrid_today": [
+          {
+            "rank": 1,
+            "id": "p044_card_10",
+            "page": 44,
+            "title": "נהלי כשרות למטבח ולחדר אוכל — 10",
+            "score": 0.0317,
+            "halachic": true
+          },
+          {
+            "rank": 2,
+            "id": "p044_card_01",
+            "page": 44,
+            "title": "נהלי כשרות למטבח ולחדר אוכל — 1",
+            "score": 0.0313,
+            "halachic": true
+          },
+          {
+            "rank": 3,
+            "id": "p044_card_17",
+            "page": 44,
+            "title": "נהלי כשרות למטבח ולחדר אוכל — 17",
+            "score": 0.03,
+            "halachic": true
+          },
+          {
+            "rank": 4,
+            "id": "p044_card_06",
+            "page": 44,
+            "title": "נהלי כשרות למטבח ולחדר אוכל — 6",
+            "score": 0.0292,
+            "halachic": true
+          },
+          {
+            "rank": 5,
+            "id": "p044_card_03",
+            "page": 44,
+            "title": "נהלי כשרות למטבח ולחדר אוכל — 3",
+            "score": 0.0289,
+            "halachic": true
+          },
+          {
+            "rank": 6,
+            "id": "p044_card_02",
+            "page": 44,
+            "title": "נהלי כשרות למטבח ולחדר אוכל — 2",
+            "score": 0.0288,
+            "halachic": true
+          },
+          {
+            "rank": 7,
+            "id": "p044_card_15",
+            "page": 44,
+            "title": "נהלי כשרות למטבח ולחדר אוכל — 15",
+            "score": 0.0278,
+            "halachic": true
+          },
+          {
+            "rank": 8,
+            "id": "p044_card_07",
+            "page": 44,
+            "title": "נהלי כשרות למטבח ולחדר אוכל — 7",
+            "score": 0.0274,
+            "halachic": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "pillbox_kasher",
+      "question": "איך מכשירים כלים בפילבוקס?",
+      "expect_pages": [
+        124
+      ],
+      "sent_today": [
+        {
+          "rank": 1,
+          "id": "p120_card_03",
+          "page": 120,
+          "title": "פילבוקס – 3",
+          "score": 0.0325,
+          "halachic": true
+        },
+        {
+          "rank": 2,
+          "id": "p124_card_12",
+          "page": 124,
+          "title": "לצפייה בסרטון הכשרת כלים",
+          "score": 0.031,
+          "halachic": true
+        },
+        {
+          "rank": 3,
+          "id": "p124_card_09",
+          "page": 124,
+          "title": "אופן ההגעלה",
+          "score": 0.0299,
+          "halachic": true
+        },
+        {
+          "rank": 4,
+          "id": "p124_card_07",
+          "page": 124,
+          "title": "כלים שלא ניתן להכשירם",
+          "score": 0.0294,
+          "halachic": true
+        },
+        {
+          "rank": 5,
+          "id": "p124_card_06",
+          "page": 124,
+          "title": "מדריך הכשרת כלים",
+          "score": 0.0294,
+          "halachic": true
+        },
+        {
+          "rank": 6,
+          "id": "p120_card_05",
+          "page": 120,
+          "title": "פילבוקס – 5",
+          "score": 0.0293,
+          "halachic": true
+        }
+      ],
+      "in_final_context": {
+        "124": true
+      },
+      "ranks": {
+        "vector": {
+          "124": 1
+        },
+        "bm25": {
+          "124": 4
+        },
+        "hybrid_today": {
+          "124": 2
+        },
+        "hybrid_deep": {
+          "124": 2
+        }
+      },
+      "windows": {
+        "vector": {
+          "124": {
+            "in_top_6": true,
+            "in_top_20": true,
+            "in_top_30": true
+          }
+        },
+        "bm25": {
+          "124": {
+            "in_top_6": true,
+            "in_top_20": true,
+            "in_top_30": true
+          }
+        },
+        "hybrid_today": {
+          "124": {
+            "in_top_6": true,
+            "in_top_20": true,
+            "in_top_30": true
+          }
+        },
+        "hybrid_deep": {
+          "124": {
+            "in_top_6": true,
+            "in_top_20": true,
+            "in_top_30": true
+          }
+        }
+      },
+      "top_pages": {
+        "vector": [
+          {
+            "rank": 1,
+            "id": "p124_card_09",
+            "page": 124,
+            "title": "אופן ההגעלה",
+            "score": 0.5314,
+            "halachic": true
+          },
+          {
+            "rank": 2,
+            "id": "p120_card_03",
+            "page": 120,
+            "title": "פילבוקס – 3",
+            "score": 0.5353,
+            "halachic": true
+          },
+          {
+            "rank": 3,
+            "id": "p124_card_12",
+            "page": 124,
+            "title": "לצפייה בסרטון הכשרת כלים",
+            "score": 0.546,
+            "halachic": true
+          },
+          {
+            "rank": 4,
+            "id": "p011_card_03",
+            "page": 11,
+            "title": "פיקוח על כלי המטבח וחדר האוכל",
+            "score": 0.5574,
+            "halachic": true
+          },
+          {
+            "rank": 5,
+            "id": "p124_card_08",
+            "page": 124,
+            "title": "הגעלה",
+            "score": 0.5606,
+            "halachic": true
+          },
+          {
+            "rank": 6,
+            "id": "p124_card_07",
+            "page": 124,
+            "title": "כלים שלא ניתן להכשירם",
+            "score": 0.5705,
+            "halachic": true
+          },
+          {
+            "rank": 7,
+            "id": "p109_card_07",
+            "page": 109,
+            "title": "רשימת מטלות למשגיח כשרות לביצוע לקראת שבת — הימצאות סקוטש שבת בכיורי שטיפת הכלים.",
+            "score": 0.5757,
+            "halachic": true
+          },
+          {
+            "rank": 8,
+            "id": "p124_card_06",
+            "page": 124,
+            "title": "מדריך הכשרת כלים",
+            "score": 0.58,
+            "halachic": true
+          }
+        ],
+        "bm25": [
+          {
+            "rank": 1,
+            "id": "p120_card_03",
+            "page": 120,
+            "title": "פילבוקס – 3",
+            "score": 14.2144,
+            "halachic": true
+          },
+          {
+            "rank": 2,
+            "id": "p120_card_05",
+            "page": 120,
+            "title": "פילבוקס – 5",
+            "score": 14.2144,
+            "halachic": true
+          },
+          {
+            "rank": 3,
+            "id": "p108_card_07",
+            "page": 108,
+            "title": "חשמל, תאורה ומיזוג — 5",
+            "score": 10.6739,
+            "halachic": true
+          },
+          {
+            "rank": 4,
+            "id": "p124_card_03",
+            "page": 124,
+            "title": "הכנות לפני כניסת שבת/חג",
+            "score": 10.2478,
+            "halachic": true
+          },
+          {
+            "rank": 5,
+            "id": "p124_card_01",
+            "page": 124,
+            "title": "הנחיות כשרות ושבת לפילבוקס",
+            "score": 9.2508,
+            "halachic": true
+          },
+          {
+            "rank": 6,
+            "id": "p124_card_12",
+            "page": 124,
+            "title": "לצפייה בסרטון הכשרת כלים",
+            "score": 9.1203,
+            "halachic": true
+          },
+          {
+            "rank": 7,
+            "id": "p124_card_05",
+            "page": 124,
+            "title": "עירוב שבת",
+            "score": 9.0217,
+            "halachic": true
+          },
+          {
+            "rank": 8,
+            "id": "p124_card_06",
+            "page": 124,
+            "title": "מדריך הכשרת כלים",
+            "score": 8.732,
+            "halachic": true
+          }
+        ],
+        "hybrid_today": [
+          {
+            "rank": 1,
+            "id": "p120_card_03",
+            "page": 120,
+            "title": "פילבוקס – 3",
+            "score": 0.0325,
+            "halachic": true
+          },
+          {
+            "rank": 2,
+            "id": "p124_card_12",
+            "page": 124,
+            "title": "לצפייה בסרטון הכשרת כלים",
+            "score": 0.031,
+            "halachic": true
+          },
+          {
+            "rank": 3,
+            "id": "p124_card_09",
+            "page": 124,
+            "title": "אופן ההגעלה",
+            "score": 0.0299,
+            "halachic": true
+          },
+          {
+            "rank": 4,
+            "id": "p124_card_07",
+            "page": 124,
+            "title": "כלים שלא ניתן להכשירם",
+            "score": 0.0294,
+            "halachic": true
+          },
+          {
+            "rank": 5,
+            "id": "p124_card_06",
+            "page": 124,
+            "title": "מדריך הכשרת כלים",
+            "score": 0.0294,
+            "halachic": true
+          },
+          {
+            "rank": 6,
+            "id": "p120_card_05",
+            "page": 120,
+            "title": "פילבוקס – 5",
+            "score": 0.0293,
+            "halachic": true
+          },
+          {
+            "rank": 7,
+            "id": "p124_card_08",
+            "page": 124,
+            "title": "הגעלה",
+            "score": 0.0293,
+            "halachic": true
+          },
+          {
+            "rank": 8,
+            "id": "p124_card_05",
+            "page": 124,
+            "title": "עירוב שבת",
+            "score": 0.0292,
+            "halachic": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "pan_paraphrase",
+      "question": "איך מבדילים בין כלי טיגון בשרי לחלבי, והאם מותר להשתמש בו ביום המנוחה?",
+      "expect_pages": [
+        60
+      ],
+      "sent_today": [
+        {
+          "rank": 1,
+          "id": "p055_card_02",
+          "page": 55,
+          "title": "כף טיגון עכביש",
+          "score": 0.0315,
+          "halachic": true
+        },
+        {
+          "rank": 2,
+          "id": "p078_card_02",
+          "page": 78,
+          "title": "תנור קומביסטימר",
+          "score": 0.0294,
+          "halachic": true
+        },
+        {
+          "rank": 3,
+          "id": "p055_card_03",
+          "page": 55,
+          "title": "כף משוט נירוסטה",
+          "score": 0.0289,
+          "halachic": true
+        },
+        {
+          "rank": 4,
+          "id": "p127_card_06",
+          "page": 127,
+          "title": "הפרדה בין בשרי לחלבי — 2",
+          "score": 0.0164,
+          "halachic": true
+        },
+        {
+          "rank": 5,
+          "id": "p127_card_05",
+          "page": 127,
+          "title": "הפרדה בין בשרי לחלבי — 1",
+          "score": 0.0161,
+          "halachic": true
+        },
+        {
+          "rank": 6,
+          "id": "p020_card_02",
+          "page": 20,
+          "title": "בצל ירוק",
+          "score": 0.0159,
+          "halachic": true
+        }
+      ],
+      "in_final_context": {
+        "60": false
+      },
+      "ranks": {
+        "vector": {
+          "60": 6
+        },
+        "bm25": {
+          "60": 14
+        },
+        "hybrid_today": {
+          "60": 12
+        },
+        "hybrid_deep": {
+          "60": 4
+        }
+      },
+      "windows": {
+        "vector": {
+          "60": {
+            "in_top_6": true,
+            "in_top_20": true,
+            "in_top_30": true
+          }
+        },
+        "bm25": {
+          "60": {
+            "in_top_6": false,
+            "in_top_20": true,
+            "in_top_30": true
+          }
+        },
+        "hybrid_today": {
+          "60": {
+            "in_top_6": false,
+            "in_top_20": true,
+            "in_top_30": true
+          }
+        },
+        "hybrid_deep": {
+          "60": {
+            "in_top_6": true,
+            "in_top_20": true,
+            "in_top_30": true
+          }
+        }
+      },
+      "top_pages": {
+        "vector": [
+          {
+            "rank": 1,
+            "id": "p055_card_02",
+            "page": 55,
+            "title": "כף טיגון עכביש",
+            "score": 0.422,
+            "halachic": true
+          },
+          {
+            "rank": 2,
+            "id": "p055_card_03",
+            "page": 55,
+            "title": "כף משוט נירוסטה",
+            "score": 0.4427,
+            "halachic": true
+          },
+          {
+            "rank": 3,
+            "id": "p020_card_02",
+            "page": 20,
+            "title": "בצל ירוק",
+            "score": 0.4796,
+            "halachic": true
+          },
+          {
+            "rank": 4,
+            "id": "p080_card_02",
+            "page": 80,
+            "title": "טרמוס - כד הגשה",
+            "score": 0.4814,
+            "halachic": true
+          },
+          {
+            "rank": 5,
+            "id": "p059_card_01",
+            "page": 59,
+            "title": "מדפי אחסון ממתכת",
+            "score": 0.4827,
+            "halachic": true
+          },
+          {
+            "rank": 6,
+            "id": "p060_card_01",
+            "page": 60,
+            "title": "מחבת",
+            "score": 0.49,
+            "halachic": true
+          },
+          {
+            "rank": 7,
+            "id": "p052_card_03",
+            "page": 52,
+            "title": "טאבון",
+            "score": 0.4918,
+            "halachic": true
+          },
+          {
+            "rank": 8,
+            "id": "p020_card_03",
+            "page": 20,
+            "title": "ברוקולי וכרובית",
+            "score": 0.492,
+            "halachic": true
+          }
+        ],
+        "bm25": [
+          {
+            "rank": 1,
+            "id": "p127_card_06",
+            "page": 127,
+            "title": "הפרדה בין בשרי לחלבי — 2",
+            "score": 20.1175,
+            "halachic": true
+          },
+          {
+            "rank": 2,
+            "id": "p127_card_05",
+            "page": 127,
+            "title": "הפרדה בין בשרי לחלבי — 1",
+            "score": 19.0598,
+            "halachic": true
+          },
+          {
+            "rank": 3,
+            "id": "p127_card_07",
+            "page": 127,
+            "title": "הפרדה בין בשרי לחלבי — 3",
+            "score": 18.6436,
+            "halachic": true
+          },
+          {
+            "rank": 4,
+            "id": "p078_card_01",
+            "page": 78,
+            "title": "תנור וכיריים ביתי",
+            "score": 17.9689,
+            "halachic": true
+          },
+          {
+            "rank": 5,
+            "id": "p127_card_08",
+            "page": 127,
+            "title": "כלי המטבח — 1",
+            "score": 16.4943,
+            "halachic": true
+          },
+          {
+            "rank": 6,
+            "id": "p055_card_02",
+            "page": 55,
+            "title": "כף טיגון עכביש",
+            "score": 15.7454,
+            "halachic": true
+          },
+          {
+            "rank": 7,
+            "id": "p078_card_02",
+            "page": 78,
+            "title": "תנור קומביסטימר",
+            "score": 15.1266,
+            "halachic": true
+          },
+          {
+            "rank": 8,
+            "id": "p127_card_02",
+            "page": 127,
+            "title": "הכנת המזון — 9",
+            "score": 15.0427,
+            "halachic": true
+          }
+        ],
+        "hybrid_today": [
+          {
+            "rank": 1,
+            "id": "p055_card_02",
+            "page": 55,
+            "title": "כף טיגון עכביש",
+            "score": 0.0315,
+            "halachic": true
+          },
+          {
+            "rank": 2,
+            "id": "p078_card_02",
+            "page": 78,
+            "title": "תנור קומביסטימר",
+            "score": 0.0294,
+            "halachic": true
+          },
+          {
+            "rank": 3,
+            "id": "p055_card_03",
+            "page": 55,
+            "title": "כף משוט נירוסטה",
+            "score": 0.0289,
+            "halachic": true
+          },
+          {
+            "rank": 4,
+            "id": "p127_card_06",
+            "page": 127,
+            "title": "הפרדה בין בשרי לחלבי — 2",
+            "score": 0.0164,
+            "halachic": true
+          },
+          {
+            "rank": 5,
+            "id": "p127_card_05",
+            "page": 127,
+            "title": "הפרדה בין בשרי לחלבי — 1",
+            "score": 0.0161,
+            "halachic": true
+          },
+          {
+            "rank": 6,
+            "id": "p020_card_02",
+            "page": 20,
+            "title": "בצל ירוק",
+            "score": 0.0159,
+            "halachic": true
+          },
+          {
+            "rank": 7,
+            "id": "p127_card_07",
+            "page": 127,
+            "title": "הפרדה בין בשרי לחלבי — 3",
+            "score": 0.0159,
+            "halachic": true
+          },
+          {
+            "rank": 8,
+            "id": "p080_card_02",
+            "page": 80,
+            "title": "טרמוס - כד הגשה",
+            "score": 0.0156,
+            "halachic": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "keveret_file",
+      "question": "מה חייב להימצא בתיק הכשרות של זכיין בכוורת?",
+      "expect_pages": [
+        126
+      ],
+      "sent_today": [
+        {
+          "rank": 1,
+          "id": "p032_card_04",
+          "page": 32,
+          "title": "הוראות לסוף יום עבודה — 10",
+          "score": 0.0308,
+          "halachic": true
+        },
+        {
+          "rank": 2,
+          "id": "p134_table_cell_10",
+          "page": 134,
+          "title": "כשרות פודטראק — כוורת",
+          "score": 0.0304,
+          "halachic": true
+        },
+        {
+          "rank": 3,
+          "id": "p134_table_cell_20",
+          "page": 134,
+          "title": "כשרות פודטראק — כוורת",
+          "score": 0.0304,
+          "halachic": true
+        },
+        {
+          "rank": 4,
+          "id": "p128_card_06",
+          "page": 128,
+          "title": "ביקורת ובקרה — 1",
+          "score": 0.0299,
+          "halachic": true
+        },
+        {
+          "rank": 5,
+          "id": "p134_table_cell_05",
+          "page": 134,
+          "title": "כשרות פודטראק — כוורת",
+          "score": 0.0284,
+          "halachic": true
+        },
+        {
+          "rank": 6,
+          "id": "p128_card_05",
+          "page": 128,
+          "title": "כיור לנטילת ידים",
+          "score": 0.0164,
+          "halachic": true
+        }
+      ],
+      "in_final_context": {
+        "126": false
+      },
+      "ranks": {
+        "vector": {
+          "126": null
+        },
+        "bm25": {
+          "126": 3
+        },
+        "hybrid_today": {
+          "126": 8
+        },
+        "hybrid_deep": {
+          "126": 9
+        }
+      },
+      "windows": {
+        "vector": {
+          "126": {
+            "in_top_6": false,
+            "in_top_20": false,
+            "in_top_30": false
+          }
+        },
+        "bm25": {
+          "126": {
+            "in_top_6": true,
+            "in_top_20": true,
+            "in_top_30": true
+          }
+        },
+        "hybrid_today": {
+          "126": {
+            "in_top_6": false,
+            "in_top_20": true,
+            "in_top_30": true
+          }
+        },
+        "hybrid_deep": {
+          "126": {
+            "in_top_6": false,
+            "in_top_20": true,
+            "in_top_30": true
+          }
+        }
+      },
+      "top_pages": {
+        "vector": [
+          {
+            "rank": 1,
+            "id": "p128_card_05",
+            "page": 128,
+            "title": "כיור לנטילת ידים",
+            "score": 0.4733,
+            "halachic": true
+          },
+          {
+            "rank": 2,
+            "id": "p014_figure_09",
+            "page": 14,
+            "title": "פסילת הגזר בוגר",
+            "score": 0.5215,
+            "halachic": true
+          },
+          {
+            "rank": 3,
+            "id": "p134_table_cell_20",
+            "page": 134,
+            "title": "כשרות פודטראק — כוורת",
+            "score": 0.5245,
+            "halachic": true
+          },
+          {
+            "rank": 4,
+            "id": "p032_card_04",
+            "page": 32,
+            "title": "הוראות לסוף יום עבודה — 10",
+            "score": 0.5302,
+            "halachic": true
+          },
+          {
+            "rank": 5,
+            "id": "p014_figure_22",
+            "page": 14,
+            "title": "כיני ספרים",
+            "score": 0.5322,
+            "halachic": true
+          },
+          {
+            "rank": 6,
+            "id": "p124_card_10",
+            "page": 124,
+            "title": "דגשי בטיחות",
+            "score": 0.5342,
+            "halachic": true
+          },
+          {
+            "rank": 7,
+            "id": "p014_figure_08",
+            "page": 14,
+            "title": "רימת זבוב",
+            "score": 0.5395,
+            "halachic": true
+          },
+          {
+            "rank": 8,
+            "id": "p109_card_07",
+            "page": 109,
+            "title": "רשימת מטלות למשגיח כשרות לביצוע לקראת שבת — הימצאות סקוטש שבת בכיורי שטיפת הכלים.",
+            "score": 0.5403,
+            "halachic": true
+          }
+        ],
+        "bm25": [
+          {
+            "rank": 1,
+            "id": "p128_card_06",
+            "page": 128,
+            "title": "ביקורת ובקרה — 1",
+            "score": 22.6071,
+            "halachic": true
+          },
+          {
+            "rank": 2,
+            "id": "p134_table_cell_10",
+            "page": 134,
+            "title": "כשרות פודטראק — כוורת",
+            "score": 17.1784,
+            "halachic": true
+          },
+          {
+            "rank": 3,
+            "id": "p126_card_01",
+            "page": 126,
+            "title": "תיק כשרות",
+            "score": 16.0987,
+            "halachic": true
+          },
+          {
+            "rank": 4,
+            "id": "p134_table_row_08",
+            "page": 134,
+            "title": "כשרות פודטראק — מי משגיח הכשרות באירוע?",
+            "score": 15.6577,
+            "halachic": true
+          },
+          {
+            "rank": 5,
+            "id": "p129_card_06",
+            "page": 129,
+            "title": "תיק כשרות",
+            "score": 15.436,
+            "halachic": true
+          },
+          {
+            "rank": 6,
+            "id": "p032_card_04",
+            "page": 32,
+            "title": "הוראות לסוף יום עבודה — 10",
+            "score": 13.8517,
+            "halachic": true
+          },
+          {
+            "rank": 7,
+            "id": "p134_table_cell_15",
+            "page": 134,
+            "title": "כשרות פודטראק — כוורת",
+            "score": 12.6321,
+            "halachic": true
+          },
+          {
+            "rank": 8,
+            "id": "p134_table_cell_05",
+            "page": 134,
+            "title": "כשרות פודטראק — כוורת",
+            "score": 11.5777,
+            "halachic": true
+          }
+        ],
+        "hybrid_today": [
+          {
+            "rank": 1,
+            "id": "p032_card_04",
+            "page": 32,
+            "title": "הוראות לסוף יום עבודה — 10",
+            "score": 0.0308,
+            "halachic": true
+          },
+          {
+            "rank": 2,
+            "id": "p134_table_cell_10",
+            "page": 134,
+            "title": "כשרות פודטראק — כוורת",
+            "score": 0.0304,
+            "halachic": true
+          },
+          {
+            "rank": 3,
+            "id": "p134_table_cell_20",
+            "page": 134,
+            "title": "כשרות פודטראק — כוורת",
+            "score": 0.0304,
+            "halachic": true
+          },
+          {
+            "rank": 4,
+            "id": "p128_card_06",
+            "page": 128,
+            "title": "ביקורת ובקרה — 1",
+            "score": 0.0299,
+            "halachic": true
+          },
+          {
+            "rank": 5,
+            "id": "p134_table_cell_05",
+            "page": 134,
+            "title": "כשרות פודטראק — כוורת",
+            "score": 0.0284,
+            "halachic": true
+          },
+          {
+            "rank": 6,
+            "id": "p128_card_05",
+            "page": 128,
+            "title": "כיור לנטילת ידים",
+            "score": 0.0164,
+            "halachic": true
+          },
+          {
+            "rank": 7,
+            "id": "p014_figure_09",
+            "page": 14,
+            "title": "פסילת הגזר בוגר",
+            "score": 0.0161,
+            "halachic": true
+          },
+          {
+            "rank": 8,
+            "id": "p126_card_01",
+            "page": 126,
+            "title": "תיק כשרות",
+            "score": 0.0159,
+            "halachic": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "kitchenette",
+      "question": "במטבחון שבו מבשלים, מותר להעביר משם אוכל לחדר האוכל של היחידה?",
+      "expect_pages": [
+        122
+      ],
+      "sent_today": [
+        {
+          "rank": 1,
+          "id": "p044_card_10",
+          "page": 44,
+          "title": "נהלי כשרות למטבח ולחדר אוכל — 10",
+          "score": 0.0318,
+          "halachic": true
+        },
+        {
+          "rank": 2,
+          "id": "p119_card_06",
+          "page": 119,
+          "title": "מטבחון משרדי — סעיף 2",
+          "score": 0.0306,
+          "halachic": true
+        },
+        {
+          "rank": 3,
+          "id": "p044_card_01",
+          "page": 44,
+          "title": "נהלי כשרות למטבח ולחדר אוכל — 1",
+          "score": 0.0297,
+          "halachic": true
+        },
+        {
+          "rank": 4,
+          "id": "p044_card_17",
+          "page": 44,
+          "title": "נהלי כשרות למטבח ולחדר אוכל — 17",
+          "score": 0.0279,
+          "halachic": true
+        },
+        {
+          "rank": 5,
+          "id": "p044_card_07",
+          "page": 44,
+          "title": "נהלי כשרות למטבח ולחדר אוכל — 7",
+          "score": 0.0279,
+          "halachic": true
+        },
+        {
+          "rank": 6,
+          "id": "p123_card_02",
+          "page": 123,
+          "title": "כללי – כלי אוכל",
+          "score": 0.0164,
+          "halachic": true
+        }
+      ],
+      "in_final_context": {
+        "122": false
+      },
+      "ranks": {
+        "vector": {
+          "122": 24
+        },
+        "bm25": {
+          "122": 11
+        },
+        "hybrid_today": {
+          "122": 20
+        },
+        "hybrid_deep": {
+          "122": 8
+        }
+      },
+      "windows": {
+        "vector": {
+          "122": {
+            "in_top_6": false,
+            "in_top_20": false,
+            "in_top_30": true
+          }
+        },
+        "bm25": {
+          "122": {
+            "in_top_6": false,
+            "in_top_20": true,
+            "in_top_30": true
+          }
+        },
+        "hybrid_today": {
+          "122": {
+            "in_top_6": false,
+            "in_top_20": true,
+            "in_top_30": true
+          }
+        },
+        "hybrid_deep": {
+          "122": {
+            "in_top_6": false,
+            "in_top_20": true,
+            "in_top_30": true
+          }
+        }
+      },
+      "top_pages": {
+        "vector": [
+          {
+            "rank": 1,
+            "id": "p044_card_01",
+            "page": 44,
+            "title": "נהלי כשרות למטבח ולחדר אוכל — 1",
+            "score": 0.3374,
+            "halachic": true
+          },
+          {
+            "rank": 2,
+            "id": "p044_card_10",
+            "page": 44,
+            "title": "נהלי כשרות למטבח ולחדר אוכל — 10",
+            "score": 0.3559,
+            "halachic": true
+          },
+          {
+            "rank": 3,
+            "id": "p044_card_13",
+            "page": 44,
+            "title": "נהלי כשרות למטבח ולחדר אוכל — 13",
+            "score": 0.3735,
+            "halachic": true
+          },
+          {
+            "rank": 4,
+            "id": "p107_card_03",
+            "page": 107,
+            "title": "נהלי שבת למטבח וחדר אוכל — סעיף 3",
+            "score": 0.3766,
+            "halachic": true
+          },
+          {
+            "rank": 5,
+            "id": "p107_card_02",
+            "page": 107,
+            "title": "נהלי שבת למטבח וחדר אוכל — סעיף 2",
+            "score": 0.3864,
+            "halachic": true
+          },
+          {
+            "rank": 6,
+            "id": "p044_card_06",
+            "page": 44,
+            "title": "נהלי כשרות למטבח ולחדר אוכל — 6",
+            "score": 0.3869,
+            "halachic": true
+          },
+          {
+            "rank": 7,
+            "id": "p107_card_13",
+            "page": 107,
+            "title": "ניקיון המטבח וחדר האוכל — סעיף 2",
+            "score": 0.3897,
+            "halachic": true
+          },
+          {
+            "rank": 8,
+            "id": "p044_card_07",
+            "page": 44,
+            "title": "נהלי כשרות למטבח ולחדר אוכל — 7",
+            "score": 0.3954,
+            "halachic": true
+          }
+        ],
+        "bm25": [
+          {
+            "rank": 1,
+            "id": "p123_card_02",
+            "page": 123,
+            "title": "כללי – כלי אוכל",
+            "score": 23.0149,
+            "halachic": true
+          },
+          {
+            "rank": 2,
+            "id": "p119_card_06",
+            "page": 119,
+            "title": "מטבחון משרדי — סעיף 2",
+            "score": 22.0521,
+            "halachic": true
+          },
+          {
+            "rank": 3,
+            "id": "p123_card_08",
+            "page": 123,
+            "title": "פנייה לרבנות היחידה",
+            "score": 20.6183,
+            "halachic": true
+          },
+          {
+            "rank": 4,
+            "id": "p044_card_10",
+            "page": 44,
+            "title": "נהלי כשרות למטבח ולחדר אוכל — 10",
+            "score": 19.754,
+            "halachic": true
+          },
+          {
+            "rank": 5,
+            "id": "p119_card_07",
+            "page": 119,
+            "title": "מטבחון משרדי — סעיף 3",
+            "score": 19.4409,
+            "halachic": true
+          },
+          {
+            "rank": 6,
+            "id": "p119_card_02",
+            "page": 119,
+            "title": "מטבחון מבשל — סעיף 2",
+            "score": 19.0524,
+            "halachic": true
+          },
+          {
+            "rank": 7,
+            "id": "p044_card_17",
+            "page": 44,
+            "title": "נהלי כשרות למטבח ולחדר אוכל — 17",
+            "score": 18.9784,
+            "halachic": true
+          },
+          {
+            "rank": 8,
+            "id": "p110_card_11",
+            "page": 110,
+            "title": "כיריים ותנור גז — 2",
+            "score": 18.526,
+            "halachic": true
+          }
+        ],
+        "hybrid_today": [
+          {
+            "rank": 1,
+            "id": "p044_card_10",
+            "page": 44,
+            "title": "נהלי כשרות למטבח ולחדר אוכל — 10",
+            "score": 0.0318,
+            "halachic": true
+          },
+          {
+            "rank": 2,
+            "id": "p119_card_06",
+            "page": 119,
+            "title": "מטבחון משרדי — סעיף 2",
+            "score": 0.0306,
+            "halachic": true
+          },
+          {
+            "rank": 3,
+            "id": "p044_card_01",
+            "page": 44,
+            "title": "נהלי כשרות למטבח ולחדר אוכל — 1",
+            "score": 0.0297,
+            "halachic": true
+          },
+          {
+            "rank": 4,
+            "id": "p044_card_17",
+            "page": 44,
+            "title": "נהלי כשרות למטבח ולחדר אוכל — 17",
+            "score": 0.0279,
+            "halachic": true
+          },
+          {
+            "rank": 5,
+            "id": "p044_card_07",
+            "page": 44,
+            "title": "נהלי כשרות למטבח ולחדר אוכל — 7",
+            "score": 0.0279,
+            "halachic": true
+          },
+          {
+            "rank": 6,
+            "id": "p123_card_02",
+            "page": 123,
+            "title": "כללי – כלי אוכל",
+            "score": 0.0164,
+            "halachic": true
+          },
+          {
+            "rank": 7,
+            "id": "p044_card_13",
+            "page": 44,
+            "title": "נהלי כשרות למטבח ולחדר אוכל — 13",
+            "score": 0.0159,
+            "halachic": true
+          },
+          {
+            "rank": 8,
+            "id": "p123_card_08",
+            "page": 123,
+            "title": "פנייה לרבנות היחידה",
+            "score": 0.0159,
+            "halachic": true
+          }
+        ]
+      }
+    }
+  ]
+}

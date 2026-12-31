@@ -183,6 +183,12 @@ st.markdown(
         text-align: right !important;
     }
     img { border-radius: 10px; }
+    [data-testid="stHtml"]:has(#chat-scroll-anchor) {
+        display: none !important;
+        height: 0 !important;
+        margin: 0 !important;
+        padding: 0 !important;
+    }
     @media (max-width: 640px) {
         .block-container {
             padding-top: 0.7rem;
@@ -208,6 +214,75 @@ def get_answerer() -> Answerer:
 def init_state() -> None:
     st.session_state.setdefault("messages", [])
     st.session_state.setdefault("recent", [])
+    st.session_state.setdefault("stick_to_bottom", False)
+
+
+def install_chat_autoscroll() -> None:
+    st.html(
+        """
+        <div id="chat-scroll-anchor"></div>
+        <script>
+        (() => {
+          const scrollToBottom = () => {
+            const scroller = document.querySelector('[data-testid="stAppScrollToBottomContainer"]');
+            if (!scroller) return;
+            const messages = document.querySelectorAll('[data-testid="stChatMessage"]');
+            const last = messages[messages.length - 1];
+            if (last) last.scrollIntoView({ block: "end", inline: "nearest" });
+            scroller.scrollTop = scroller.scrollHeight;
+          };
+          const stickToBottom = (ms = 2500) => {
+            window.__chatStickUntil = Date.now() + ms;
+            scrollToBottom();
+            requestAnimationFrame(scrollToBottom);
+          };
+          window.__chatScrollToBottom = scrollToBottom;
+          window.__chatStickToBottom = stickToBottom;
+          if (!window.__chatAutoScrollInstalled) {
+            window.__chatAutoScrollInstalled = true;
+            document.addEventListener("click", (event) => {
+              const target = event.target;
+              if (!(target instanceof Element)) return;
+              if (target.closest('[data-testid="stChatInput"] button')) stickToBottom();
+            }, true);
+            document.addEventListener("keydown", (event) => {
+              if (event.key !== "Enter" || event.shiftKey) return;
+              const target = event.target;
+              if (target instanceof Element && target.closest('[data-testid="stChatInput"]')) {
+                stickToBottom();
+              }
+            }, true);
+            const observer = new MutationObserver(() => {
+              if (window.__chatStickUntil && Date.now() < window.__chatStickUntil) {
+                scrollToBottom();
+              }
+            });
+            observer.observe(document.documentElement, { childList: true, subtree: true });
+          }
+        })();
+        </script>
+        """,
+        unsafe_allow_javascript=True,
+    )
+
+
+def scroll_chat_to_bottom() -> None:
+    st.html(
+        """
+        <div id="chat-scroll-anchor"></div>
+        <script>
+        (() => {
+          if (window.__chatStickToBottom) {
+            window.__chatStickToBottom(2500);
+            return;
+          }
+          const scroller = document.querySelector('[data-testid="stAppScrollToBottomContainer"]');
+          if (scroller) scroller.scrollTop = scroller.scrollHeight;
+        })();
+        </script>
+        """,
+        unsafe_allow_javascript=True,
+    )
 
 
 def conversation_history() -> list[dict]:
@@ -272,6 +347,7 @@ def enqueue(question: str) -> None:
     if messages and messages[-1]["role"] == "user" and messages[-1]["content"] == question:
         return
     messages.append({"role": "user", "content": question})
+    st.session_state.stick_to_bottom = True
 
 
 def unanswered_question() -> str | None:
@@ -304,6 +380,7 @@ def answer_pending(question: str) -> None:
 
 
 init_state()
+install_chat_autoscroll()
 
 with st.sidebar:
     st.markdown("## השיחה")
@@ -365,9 +442,17 @@ for message in st.session_state.messages:
         else:
             render_assistant(message)
 
+if st.session_state.stick_to_bottom:
+    scroll_chat_to_bottom()
+
 pending = unanswered_question()
 if pending:
     with st.chat_message("assistant", avatar="📖"):
         answer_pending(pending)
         render_assistant(st.session_state.messages[-1])
+    scroll_chat_to_bottom()
     st.rerun()
+
+if st.session_state.stick_to_bottom:
+    scroll_chat_to_bottom()
+    st.session_state.stick_to_bottom = False
