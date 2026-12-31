@@ -1,0 +1,3836 @@
+{
+  "followup_checks": {
+    "short_standalone": true,
+    "short_with_history_not_followup": true,
+    "real_followup": true,
+    "pronoun_followup": true
+  },
+  "variant_scores": [
+    {
+      "id": "w50_k6",
+      "required_ok": false,
+      "hits_22": 20,
+      "k": 6,
+      "bm25_weight": 1.0
+    },
+    {
+      "id": "w50_k8",
+      "required_ok": true,
+      "hits_22": 20,
+      "k": 8,
+      "bm25_weight": 1.0
+    },
+    {
+      "id": "w65_k6",
+      "required_ok": true,
+      "hits_22": 19,
+      "k": 6,
+      "bm25_weight": 0.65
+    },
+    {
+      "id": "w65_k8",
+      "required_ok": true,
+      "hits_22": 19,
+      "k": 8,
+      "bm25_weight": 0.65
+    }
+  ],
+  "chosen_variant": "w50_k8",
+  "chosen_settings": {
+    "id": "w50_k8",
+    "vector_weight": 1.0,
+    "bm25_weight": 1.0,
+    "k": 8
+  },
+  "hits_22": 20,
+  "leaks": [],
+  "gates": {
+    "followup": true,
+    "utensils_pages": true,
+    "utensils_cited": true,
+    "pillbox": true,
+    "appliances": true,
+    "hits_22": true,
+    "no_leaks": true
+  },
+  "passed": true,
+  "rewrite_usd": 0.001118,
+  "answer_usd": 0.000966,
+  "citations": [
+    {
+      "id": "kasher_utensils",
+      "question": "איך מכשירים כלים?",
+      "rewritten_query": "הכשרת כלים, הגעלה, עירוי וליבון",
+      "sufficient": true,
+      "answer": "המדריך מפרט שלוש דרכי הכשרה: הגעלה, עירוי וליבון קל, לפי סוג הכלי ומצבו. בהגעלה: הכלי צריך להיות נקי, אין להשתמש בו במשך 24 שעות לפני כן, מכניסים אותו למים רותחים שעולים בהם בועות, עם מעט סבון כלים, כלי אחד בכל פעם, ובסיום מכניסים למים קרים. לפני הכשרה יש להתייעץ עם נגד הכשרות או רב היחידה.",
+      "cited_pages": [
+        104,
+        103
+      ],
+      "cited_in_answer": true,
+      "source_pages": [
+        105,
+        105,
+        105,
+        104,
+        104,
+        102,
+        103,
+        103
+      ],
+      "usd": 0.000489
+    },
+    {
+      "id": "pillbox_kasher",
+      "question": "איך מכשירים כלים בפילבוקס?",
+      "rewritten_query": "הכשרת כלים בפילבוקס",
+      "sufficient": true,
+      "answer": "בפילבוקס יש לנקות את הכלים היטב לפני ההכשרה. לפי סוג הכלי: כיריים חשמליות — להפעיל שעתיים על חום גבוה; פלטת שבת — להפעיל שעתיים; מיקרוגל — להניח כוס מים ומעט סבון על הצלחת ולהפעיל עד שהמים מתאדים; כיור ומשטח עבודה — לשפוך עליהם מים רותחים ישירות מקומקום; סיר — להרתיח בו מים ומעט סבון עד שהמים גולשים על הדפנות. ניתן לפנות לרבנות החטיבה לקבלת ערכת כלים לפילבוקס.",
+      "cited_pages": [
+        124
+      ],
+      "cited_in_answer": true,
+      "source_pages": [
+        124,
+        124,
+        124,
+        120,
+        120,
+        105,
+        105,
+        101
+      ],
+      "usd": 0.000264
+    },
+    {
+      "id": "appliances_holiday",
+      "question": "מה אסור לעשות במכשירי חשמל בחג?",
+      "rewritten_query": "מכשירי חשמל בחג",
+      "sufficient": true,
+      "answer": "בחג אסור להדליק או לכבות מכשירי חשמל. אסור להשתמש כלל בגריל גז, בגריל חשמלי, בגריל פחמים או בסיר חשמלי.",
+      "cited_pages": [
+        111
+      ],
+      "cited_in_answer": true,
+      "source_pages": [
+        111,
+        111,
+        111,
+        114,
+        108,
+        108,
+        114,
+        108
+      ],
+      "usd": 0.000213
+    }
+  ],
+  "rows": [
+    {
+      "id": "rice_insects",
+      "question": "נמצאו 3 חרקים באורז, מה עושים?",
+      "rewritten": "מה עושים כשנמצאו חרקים באורז?",
+      "expect_pages": [
+        15
+      ],
+      "in_top_20": true,
+      "in_final_context": true,
+      "pages_in_context": {
+        "15": true
+      },
+      "selected_pages": [
+        14,
+        15,
+        31,
+        14,
+        15,
+        14,
+        31,
+        32
+      ],
+      "ranks": {
+        "15": 2
+      }
+    },
+    {
+      "id": "legumes_after_sort",
+      "question": "עד מתי מותר להשתמש בקטניות אחרי ברירה?",
+      "rewritten": "עד מתי מותר להשתמש בקטניות אחרי ברירה?",
+      "expect_pages": [
+        36
+      ],
+      "in_top_20": true,
+      "in_final_context": true,
+      "pages_in_context": {
+        "36": true
+      },
+      "selected_pages": [
+        30,
+        36,
+        30,
+        22,
+        19,
+        130,
+        30,
+        17
+      ],
+      "ranks": {
+        "36": 2
+      }
+    },
+    {
+      "id": "pan_marking",
+      "question": "איך מסמנים מחבת, ומה הדין בשבת?",
+      "rewritten": "סימון מחבת ומה דינה בשבת",
+      "expect_pages": [
+        60
+      ],
+      "in_top_20": true,
+      "in_final_context": true,
+      "pages_in_context": {
+        "60": true
+      },
+      "selected_pages": [
+        61,
+        60,
+        108,
+        60,
+        108,
+        93,
+        60,
+        93
+      ],
+      "ranks": {
+        "60": 2
+      }
+    },
+    {
+      "id": "warming_cart_temp",
+      "question": "האם מותר לשנות טמפרטורה בעגלת חימום?",
+      "rewritten": "שינוי טמפרטורה בעגלת חימום",
+      "expect_pages": [
+        95
+      ],
+      "in_top_20": true,
+      "in_final_context": true,
+      "pages_in_context": {
+        "95": true
+      },
+      "selected_pages": [
+        95,
+        95,
+        95,
+        96,
+        91,
+        96,
+        91,
+        81
+      ],
+      "ranks": {
+        "95": 1
+      }
+    },
+    {
+      "id": "sufganiyot_challah",
+      "question": "האם סופגניות חייבות בהפרשת חלה?",
+      "rewritten": "הפרשת חלה מסופגניות",
+      "expect_pages": [
+        43
+      ],
+      "in_top_20": true,
+      "in_final_context": true,
+      "pages_in_context": {
+        "43": true
+      },
+      "selected_pages": [
+        43,
+        43,
+        43,
+        42,
+        42,
+        42,
+        116
+      ],
+      "ranks": {
+        "43": 1
+      }
+    },
+    {
+      "id": "flour_sieve_mesh",
+      "question": "מה בודקים ברשת של נפת הקמח?",
+      "rewritten": "בדיקת רשת נפת הקמח",
+      "expect_pages": [
+        33
+      ],
+      "in_top_20": true,
+      "in_final_context": true,
+      "pages_in_context": {
+        "33": true
+      },
+      "selected_pages": [
+        33,
+        34,
+        34,
+        34,
+        33,
+        17,
+        33,
+        31
+      ],
+      "ranks": {
+        "33": 1
+      }
+    },
+    {
+      "id": "kfar_nofesh",
+      "question": "מה כשרות המוצרים בכפר נופש?",
+      "rewritten": "כשרות המוצרים בכפר נופש",
+      "expect_pages": [
+        134
+      ],
+      "in_top_20": true,
+      "in_final_context": true,
+      "pages_in_context": {
+        "134": true
+      },
+      "selected_pages": [
+        134,
+        134,
+        134,
+        12,
+        130,
+        130,
+        15,
+        126
+      ],
+      "ranks": {
+        "134": 1
+      }
+    },
+    {
+      "id": "hibuk_ham",
+      "question": "מה כשרות המוצרים בחיבוק חם?",
+      "rewritten": "חיבוק חם כשרות המוצרים",
+      "expect_pages": [
+        134
+      ],
+      "in_top_20": true,
+      "in_final_context": true,
+      "pages_in_context": {
+        "134": true
+      },
+      "selected_pages": [
+        134,
+        134,
+        130,
+        134,
+        12,
+        15,
+        130,
+        103,
+        104,
+        104,
+        104
+      ],
+      "ranks": {
+        "134": 1
+      }
+    },
+    {
+      "id": "rice_paraphrase",
+      "question": "בזמן מיון ידני של הגרגרים על משטח מואר מצאתי כמה תולעים. מתי פוסלים את כל האספקה של האורז?",
+      "rewritten": "מיון ידני של גרגרים על משטח מואר, מציאת תולעים באורז — מתי פוסלים את כל האספקה?",
+      "expect_pages": [
+        15
+      ],
+      "in_top_20": true,
+      "in_final_context": true,
+      "pages_in_context": {
+        "15": true
+      },
+      "selected_pages": [
+        31,
+        31,
+        91,
+        32,
+        15,
+        111,
+        14,
+        16
+      ],
+      "ranks": {
+        "15": 5
+      }
+    },
+    {
+      "id": "storage_paraphrase",
+      "question": "סיימתי לבדוק קטניות ולא הכנסתי אותן לקירור. עד מתי עוד מותר להשתמש בהן?",
+      "rewritten": "קטניות שנבדקו ולא הוכנסו לקירור — עד מתי מותר להשתמש בהן?",
+      "expect_pages": [
+        36
+      ],
+      "in_top_20": true,
+      "in_final_context": true,
+      "pages_in_context": {
+        "36": true
+      },
+      "selected_pages": [
+        36,
+        36,
+        36,
+        130,
+        25,
+        82,
+        66,
+        130
+      ],
+      "ranks": {
+        "36": 1
+      }
+    },
+    {
+      "id": "pan_paraphrase",
+      "question": "איך מבדילים בין כלי טיגון בשרי לחלבי, והאם מותר להשתמש בו ביום המנוחה?",
+      "rewritten": "הבחנה בין כלי טיגון בשריים לחלביים ושימוש בהם ביום המנוחה",
+      "expect_pages": [
+        60
+      ],
+      "in_top_20": true,
+      "in_final_context": false,
+      "pages_in_context": {
+        "60": false
+      },
+      "selected_pages": [
+        55,
+        78,
+        127,
+        55,
+        103,
+        47,
+        127,
+        112,
+        104,
+        104,
+        104
+      ],
+      "ranks": {
+        "60": 13
+      }
+    },
+    {
+      "id": "cart_paraphrase",
+      "question": "העגלה שמחממת תבניות כבר דולקת. מותר לסובב את ווסת החום באמצע השבת?",
+      "rewritten": "עגלה שמחממת תבניות ווסת חום בשבת",
+      "expect_pages": [
+        95
+      ],
+      "in_top_20": true,
+      "in_final_context": true,
+      "pages_in_context": {
+        "95": true
+      },
+      "selected_pages": [
+        84,
+        95,
+        125,
+        81,
+        125,
+        71,
+        94,
+        111
+      ],
+      "ranks": {
+        "95": 2
+      }
+    },
+    {
+      "id": "donut_paraphrase",
+      "question": "הכנו מאפה מתוק שמטוגן בשמן עמוק. מפרישים עליו חלה עם ברכה?",
+      "rewritten": "מאפה מתוק המטוגן בשמן עמוק: האם מפרישים חלה עם ברכה?",
+      "expect_pages": [
+        43
+      ],
+      "in_top_20": true,
+      "in_final_context": true,
+      "pages_in_context": {
+        "43": true
+      },
+      "selected_pages": [
+        43,
+        43,
+        43,
+        115,
+        17,
+        18,
+        17,
+        42
+      ],
+      "ranks": {
+        "43": 1
+      }
+    },
+    {
+      "id": "sieve_paraphrase",
+      "question": "לפני שמפעילים את מכונת ניפוי הקמח, איך בודקים שהרשת לא קרועה?",
+      "rewritten": "בדיקת רשת מכונת ניפוי קמח לפני הפעלה לוודא שאינה קרועה",
+      "expect_pages": [
+        33
+      ],
+      "in_top_20": true,
+      "in_final_context": true,
+      "pages_in_context": {
+        "33": true
+      },
+      "selected_pages": [
+        31,
+        65,
+        33,
+        33,
+        34,
+        32,
+        34,
+        34
+      ],
+      "ranks": {
+        "33": 3
+      }
+    },
+    {
+      "id": "refresh_paraphrase",
+      "question": "יוצאים לנופש מטעם היחידה. איזו רמת כשרות נדרשת לאוכל במקום הנופש?",
+      "rewritten": "רמת הכשרות הנדרשת למזון בכפר נופש מטעם היחידה",
+      "expect_pages": [
+        134
+      ],
+      "in_top_20": true,
+      "in_final_context": true,
+      "pages_in_context": {
+        "134": true
+      },
+      "selected_pages": [
+        134,
+        134,
+        121,
+        134,
+        37,
+        119,
+        105,
+        122
+      ],
+      "ranks": {
+        "134": 1
+      }
+    },
+    {
+      "id": "keveret_file",
+      "question": "מה חייב להימצא בתיק הכשרות של זכיין בכוורת?",
+      "rewritten": "תיק כשרות של זכיין בכוורת",
+      "expect_pages": [
+        126
+      ],
+      "in_top_20": true,
+      "in_final_context": true,
+      "pages_in_context": {
+        "126": true
+      },
+      "selected_pages": [
+        134,
+        128,
+        134,
+        134,
+        126,
+        128,
+        129,
+        128
+      ],
+      "ranks": {
+        "126": 5
+      }
+    },
+    {
+      "id": "keveret_meat",
+      "question": "איזו כשרות נדרשת לבשר ולחלב שנמכרים בדוכן כוורת?",
+      "rewritten": "איזו כשרות נדרשת לבשר ולחלב שנמכרים בדוכן כוורת?",
+      "expect_pages": [
+        126
+      ],
+      "in_top_20": true,
+      "in_final_context": true,
+      "pages_in_context": {
+        "126": true
+      },
+      "selected_pages": [
+        134,
+        134,
+        127,
+        134,
+        126,
+        116,
+        124,
+        126
+      ],
+      "ranks": {
+        "126": 5
+      }
+    },
+    {
+      "id": "pillbox_shabbat",
+      "question": "בפילבוקס, איך מחממים את האוכל במהלך השבת?",
+      "rewritten": "פילבוקס חימום אוכל במהלך השבת",
+      "expect_pages": [
+        124
+      ],
+      "in_top_20": true,
+      "in_final_context": true,
+      "pages_in_context": {
+        "124": true
+      },
+      "selected_pages": [
+        124,
+        124,
+        107,
+        124,
+        108,
+        125,
+        108,
+        107
+      ],
+      "ranks": {
+        "124": 1
+      }
+    },
+    {
+      "id": "external_purchase",
+      "question": "קניתי מזון בתקציב יחידה. מי צריך לאשר את החשבונית?",
+      "rewritten": "אישור חשבונית על קניית מזון בתקציב יחידה",
+      "expect_pages": [
+        13
+      ],
+      "in_top_20": true,
+      "in_final_context": true,
+      "pages_in_context": {
+        "13": true
+      },
+      "selected_pages": [
+        79,
+        13,
+        13,
+        106,
+        126,
+        122,
+        134,
+        134
+      ],
+      "ranks": {
+        "13": 2
+      }
+    },
+    {
+      "id": "foodtruck_keveret",
+      "question": "באירוע פודטראק שמפעילה כוורת, האם חייב להיות משגיח במקום?",
+      "rewritten": "באירוע פודטראק שמפעילה כוורת, האם נדרש משגיח כשרות במקום?",
+      "expect_pages": [
+        134
+      ],
+      "in_top_20": true,
+      "in_final_context": true,
+      "pages_in_context": {
+        "134": true
+      },
+      "selected_pages": [
+        134,
+        134,
+        134,
+        32,
+        128,
+        26,
+        31,
+        126
+      ],
+      "ranks": {
+        "134": 1
+      }
+    },
+    {
+      "id": "kitchenette",
+      "question": "במטבחון שבו מבשלים, מותר להעביר משם אוכל לחדר האוכל של היחידה?",
+      "rewritten": "העברת אוכל ממטבחון שבו מבשלים לחדר האוכל של היחידה",
+      "expect_pages": [
+        122
+      ],
+      "in_top_20": true,
+      "in_final_context": false,
+      "pages_in_context": {
+        "122": false
+      },
+      "selected_pages": [
+        44,
+        44,
+        44,
+        107,
+        107,
+        123,
+        107,
+        123
+      ],
+      "ranks": {
+        "122": 19
+      }
+    },
+    {
+      "id": "delegation",
+      "question": "במשלחת גדולה לחו״ל עם יותר מ-500 חיילים, כמה משגיחי כשרות נדרשים?",
+      "rewritten": "משלחת גדולה לחו״ל עם יותר מ-500 חיילים, כמה משגיחי כשרות נדרשים?",
+      "expect_pages": [
+        135
+      ],
+      "in_top_20": true,
+      "in_final_context": true,
+      "pages_in_context": {
+        "135": true
+      },
+      "selected_pages": [
+        135,
+        135,
+        135,
+        33,
+        30,
+        118,
+        42,
+        116
+      ],
+      "ranks": {
+        "135": 1
+      }
+    },
+    {
+      "id": "kasher_utensils",
+      "question": "איך מכשירים כלים?",
+      "rewritten": "הכשרת כלים, הגעלה, עירוי וליבון",
+      "expect_pages": [
+        103,
+        104
+      ],
+      "in_top_20": true,
+      "in_final_context": true,
+      "pages_in_context": {
+        "103": true,
+        "104": true
+      },
+      "selected_pages": [
+        105,
+        105,
+        105,
+        104,
+        104,
+        102,
+        103,
+        103
+      ],
+      "ranks": {
+        "103": 8,
+        "104": 4
+      }
+    },
+    {
+      "id": "hagal_utensil",
+      "question": "איך מגעילים כלי?",
+      "rewritten": "הכשרת כלים, הגעלה",
+      "expect_pages": [
+        103,
+        104
+      ],
+      "in_top_20": true,
+      "in_final_context": true,
+      "pages_in_context": {
+        "103": true,
+        "104": true
+      },
+      "selected_pages": [
+        104,
+        125,
+        125,
+        125,
+        103,
+        124,
+        124,
+        124
+      ],
+      "ranks": {
+        "103": 5,
+        "104": 1
+      }
+    },
+    {
+      "id": "meat_utensil_for_milk",
+      "question": "מה עושים עם כלי בשרי שהשתמשו בו לחלב?",
+      "rewritten": "טיפול בכלי בשרי שהשתמשו בו לחלב",
+      "expect_pages": [
+        103
+      ],
+      "in_top_20": true,
+      "in_final_context": true,
+      "pages_in_context": {
+        "103": true
+      },
+      "selected_pages": [
+        46,
+        127,
+        40,
+        103,
+        98,
+        116,
+        79,
+        40,
+        104,
+        104,
+        104
+      ],
+      "ranks": {
+        "103": 4
+      }
+    },
+    {
+      "id": "pillbox_kasher",
+      "question": "איך מכשירים כלים בפילבוקס?",
+      "rewritten": "הכשרת כלים בפילבוקס",
+      "expect_pages": [
+        124
+      ],
+      "in_top_20": true,
+      "in_final_context": true,
+      "pages_in_context": {
+        "124": true
+      },
+      "selected_pages": [
+        124,
+        124,
+        124,
+        120,
+        120,
+        105,
+        105,
+        101
+      ],
+      "ranks": {
+        "124": 1
+      }
+    },
+    {
+      "id": "appliances_holiday",
+      "question": "מה אסור לעשות במכשירי חשמל בחג?",
+      "rewritten": "מכשירי חשמל בחג",
+      "expect_pages": [
+        111
+      ],
+      "in_top_20": true,
+      "in_final_context": true,
+      "pages_in_context": {
+        "111": true
+      },
+      "selected_pages": [
+        111,
+        111,
+        111,
+        114,
+        108,
+        108,
+        114,
+        108
+      ],
+      "ranks": {
+        "111": 1
+      }
+    },
+    {
+      "id": "keveret_file_short",
+      "question": "מה חייב להיות בתיק של כוורת?",
+      "rewritten": "תיק כוורת",
+      "expect_pages": [
+        126
+      ],
+      "in_top_20": true,
+      "in_final_context": true,
+      "pages_in_context": {
+        "126": true
+      },
+      "selected_pages": [
+        134,
+        134,
+        134,
+        126,
+        128,
+        128,
+        126,
+        129
+      ],
+      "ranks": {
+        "126": 5
+      }
+    },
+    {
+      "id": "kitchenette_short",
+      "question": "מותר להעביר אוכל ממטבחון לחדר אוכל?",
+      "rewritten": "העברת אוכל ממטבחון לחדר אוכל",
+      "expect_pages": [
+        122
+      ],
+      "in_top_20": false,
+      "in_final_context": false,
+      "pages_in_context": {
+        "122": false
+      },
+      "selected_pages": [
+        44,
+        44,
+        44,
+        116,
+        107,
+        107,
+        107,
+        110
+      ],
+      "ranks": {
+        "122": 39
+      }
+    },
+    {
+      "id": "fry_pan_short",
+      "question": "איך מבדילים בין כלי טיגון בשרי לחלבי?",
+      "rewritten": "כלי טיגון בשרי וחלבי",
+      "expect_pages": [
+        60
+      ],
+      "in_top_20": true,
+      "in_final_context": true,
+      "pages_in_context": {
+        "60": true
+      },
+      "selected_pages": [
+        55,
+        55,
+        69,
+        55,
+        127,
+        60,
+        103,
+        88,
+        104,
+        104,
+        104
+      ],
+      "ranks": {
+        "60": 6
+      }
+    }
+  ],
+  "all_variants": [
+    {
+      "id": "rice_insects",
+      "question": "נמצאו 3 חרקים באורז, מה עושים?",
+      "rewritten": "מה עושים כשנמצאו חרקים באורז?",
+      "expect_pages": [
+        15
+      ],
+      "scored_22": true,
+      "variants": {
+        "w50_k6": {
+          "ranks": {
+            "15": 2
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            14,
+            15,
+            31,
+            14,
+            15,
+            14
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "15": true
+          }
+        },
+        "w50_k8": {
+          "ranks": {
+            "15": 2
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            14,
+            15,
+            31,
+            14,
+            15,
+            14,
+            31,
+            32
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "15": true
+          }
+        },
+        "w65_k6": {
+          "ranks": {
+            "15": 2
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            14,
+            15,
+            31,
+            15,
+            14,
+            14
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "15": true
+          }
+        },
+        "w65_k8": {
+          "ranks": {
+            "15": 2
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            14,
+            15,
+            31,
+            15,
+            14,
+            14,
+            31,
+            32
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "15": true
+          }
+        }
+      }
+    },
+    {
+      "id": "legumes_after_sort",
+      "question": "עד מתי מותר להשתמש בקטניות אחרי ברירה?",
+      "rewritten": "עד מתי מותר להשתמש בקטניות אחרי ברירה?",
+      "expect_pages": [
+        36
+      ],
+      "scored_22": true,
+      "variants": {
+        "w50_k6": {
+          "ranks": {
+            "36": 2
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            30,
+            36,
+            30,
+            22,
+            19,
+            130
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "36": true
+          }
+        },
+        "w50_k8": {
+          "ranks": {
+            "36": 2
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            30,
+            36,
+            30,
+            22,
+            19,
+            130,
+            30,
+            17
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "36": true
+          }
+        },
+        "w65_k6": {
+          "ranks": {
+            "36": 2
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            30,
+            36,
+            30,
+            22,
+            30,
+            19
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "36": true
+          }
+        },
+        "w65_k8": {
+          "ranks": {
+            "36": 2
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            30,
+            36,
+            30,
+            22,
+            30,
+            19,
+            130,
+            17
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "36": true
+          }
+        }
+      }
+    },
+    {
+      "id": "pan_marking",
+      "question": "איך מסמנים מחבת, ומה הדין בשבת?",
+      "rewritten": "סימון מחבת ומה דינה בשבת",
+      "expect_pages": [
+        60
+      ],
+      "scored_22": true,
+      "variants": {
+        "w50_k6": {
+          "ranks": {
+            "60": 2
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            61,
+            60,
+            108,
+            60,
+            108,
+            93
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "60": true
+          }
+        },
+        "w50_k8": {
+          "ranks": {
+            "60": 2
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            61,
+            60,
+            108,
+            60,
+            108,
+            93,
+            60,
+            93
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "60": true
+          }
+        },
+        "w65_k6": {
+          "ranks": {
+            "60": 2
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            61,
+            60,
+            108,
+            60,
+            60,
+            108
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "60": true
+          }
+        },
+        "w65_k8": {
+          "ranks": {
+            "60": 2
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            61,
+            60,
+            108,
+            60,
+            60,
+            108,
+            125,
+            93
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "60": true
+          }
+        }
+      }
+    },
+    {
+      "id": "warming_cart_temp",
+      "question": "האם מותר לשנות טמפרטורה בעגלת חימום?",
+      "rewritten": "שינוי טמפרטורה בעגלת חימום",
+      "expect_pages": [
+        95
+      ],
+      "scored_22": true,
+      "variants": {
+        "w50_k6": {
+          "ranks": {
+            "95": 1
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            95,
+            95,
+            95,
+            96,
+            91,
+            96
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "95": true
+          }
+        },
+        "w50_k8": {
+          "ranks": {
+            "95": 1
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            95,
+            95,
+            95,
+            96,
+            91,
+            96,
+            91,
+            81
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "95": true
+          }
+        },
+        "w65_k6": {
+          "ranks": {
+            "95": 1
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            95,
+            95,
+            96,
+            95,
+            91,
+            96
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "95": true
+          }
+        },
+        "w65_k8": {
+          "ranks": {
+            "95": 1
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            95,
+            95,
+            96,
+            95,
+            91,
+            96,
+            81,
+            91
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "95": true
+          }
+        }
+      }
+    },
+    {
+      "id": "sufganiyot_challah",
+      "question": "האם סופגניות חייבות בהפרשת חלה?",
+      "rewritten": "הפרשת חלה מסופגניות",
+      "expect_pages": [
+        43
+      ],
+      "scored_22": true,
+      "variants": {
+        "w50_k6": {
+          "ranks": {
+            "43": 1
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            43,
+            43,
+            43,
+            42,
+            42,
+            42
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "43": true
+          }
+        },
+        "w50_k8": {
+          "ranks": {
+            "43": 1
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            43,
+            43,
+            43,
+            42,
+            42,
+            42,
+            116
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "43": true
+          }
+        },
+        "w65_k6": {
+          "ranks": {
+            "43": 1
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            43,
+            43,
+            43,
+            42,
+            42,
+            42
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "43": true
+          }
+        },
+        "w65_k8": {
+          "ranks": {
+            "43": 1
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            43,
+            43,
+            43,
+            42,
+            42,
+            42
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "43": true
+          }
+        }
+      }
+    },
+    {
+      "id": "flour_sieve_mesh",
+      "question": "מה בודקים ברשת של נפת הקמח?",
+      "rewritten": "בדיקת רשת נפת הקמח",
+      "expect_pages": [
+        33
+      ],
+      "scored_22": true,
+      "variants": {
+        "w50_k6": {
+          "ranks": {
+            "33": 1
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            33,
+            34,
+            34,
+            34,
+            33,
+            17
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "33": true
+          }
+        },
+        "w50_k8": {
+          "ranks": {
+            "33": 1
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            33,
+            34,
+            34,
+            34,
+            33,
+            17,
+            33,
+            31
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "33": true
+          }
+        },
+        "w65_k6": {
+          "ranks": {
+            "33": 1
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            33,
+            34,
+            34,
+            33,
+            34,
+            33
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "33": true
+          }
+        },
+        "w65_k8": {
+          "ranks": {
+            "33": 1
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            33,
+            34,
+            34,
+            33,
+            34,
+            33,
+            17,
+            31
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "33": true
+          }
+        }
+      }
+    },
+    {
+      "id": "kfar_nofesh",
+      "question": "מה כשרות המוצרים בכפר נופש?",
+      "rewritten": "כשרות המוצרים בכפר נופש",
+      "expect_pages": [
+        134
+      ],
+      "scored_22": true,
+      "variants": {
+        "w50_k6": {
+          "ranks": {
+            "134": 1
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            134,
+            134,
+            134,
+            12,
+            130,
+            130
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "134": true
+          }
+        },
+        "w50_k8": {
+          "ranks": {
+            "134": 1
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            134,
+            134,
+            134,
+            12,
+            130,
+            130,
+            15,
+            126
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "134": true
+          }
+        },
+        "w65_k6": {
+          "ranks": {
+            "134": 1
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            134,
+            134,
+            134,
+            130,
+            130,
+            13
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "134": true
+          }
+        },
+        "w65_k8": {
+          "ranks": {
+            "134": 1
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            134,
+            134,
+            134,
+            130,
+            130,
+            13,
+            129,
+            126
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "134": true
+          }
+        }
+      }
+    },
+    {
+      "id": "hibuk_ham",
+      "question": "מה כשרות המוצרים בחיבוק חם?",
+      "rewritten": "חיבוק חם כשרות המוצרים",
+      "expect_pages": [
+        134
+      ],
+      "scored_22": true,
+      "variants": {
+        "w50_k6": {
+          "ranks": {
+            "134": 1
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            134,
+            134,
+            130,
+            134,
+            12,
+            15
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "134": true
+          }
+        },
+        "w50_k8": {
+          "ranks": {
+            "134": 1
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            134,
+            134,
+            130,
+            134,
+            12,
+            15,
+            130,
+            103,
+            104,
+            104,
+            104
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "134": true
+          }
+        },
+        "w65_k6": {
+          "ranks": {
+            "134": 1
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            134,
+            134,
+            134,
+            130,
+            130,
+            129
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "134": true
+          }
+        },
+        "w65_k8": {
+          "ranks": {
+            "134": 1
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            134,
+            134,
+            134,
+            130,
+            130,
+            129,
+            126,
+            30
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "134": true
+          }
+        }
+      }
+    },
+    {
+      "id": "rice_paraphrase",
+      "question": "בזמן מיון ידני של הגרגרים על משטח מואר מצאתי כמה תולעים. מתי פוסלים את כל האספקה של האורז?",
+      "rewritten": "מיון ידני של גרגרים על משטח מואר, מציאת תולעים באורז — מתי פוסלים את כל האספקה?",
+      "expect_pages": [
+        15
+      ],
+      "scored_22": true,
+      "variants": {
+        "w50_k6": {
+          "ranks": {
+            "15": 5
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            31,
+            31,
+            91,
+            32,
+            15,
+            111
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "15": true
+          }
+        },
+        "w50_k8": {
+          "ranks": {
+            "15": 5
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            31,
+            31,
+            91,
+            32,
+            15,
+            111,
+            14,
+            16
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "15": true
+          }
+        },
+        "w65_k6": {
+          "ranks": {
+            "15": 3
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            31,
+            31,
+            15,
+            32,
+            111,
+            91
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "15": true
+          }
+        },
+        "w65_k8": {
+          "ranks": {
+            "15": 3
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            31,
+            31,
+            15,
+            32,
+            111,
+            91,
+            14,
+            15
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "15": true
+          }
+        }
+      }
+    },
+    {
+      "id": "storage_paraphrase",
+      "question": "סיימתי לבדוק קטניות ולא הכנסתי אותן לקירור. עד מתי עוד מותר להשתמש בהן?",
+      "rewritten": "קטניות שנבדקו ולא הוכנסו לקירור — עד מתי מותר להשתמש בהן?",
+      "expect_pages": [
+        36
+      ],
+      "scored_22": true,
+      "variants": {
+        "w50_k6": {
+          "ranks": {
+            "36": 1
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            36,
+            36,
+            36,
+            130,
+            25,
+            82
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "36": true
+          }
+        },
+        "w50_k8": {
+          "ranks": {
+            "36": 1
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            36,
+            36,
+            36,
+            130,
+            25,
+            82,
+            66,
+            130
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "36": true
+          }
+        },
+        "w65_k6": {
+          "ranks": {
+            "36": 1
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            36,
+            36,
+            36,
+            25,
+            96,
+            113
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "36": true
+          }
+        },
+        "w65_k8": {
+          "ranks": {
+            "36": 1
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            36,
+            36,
+            36,
+            25,
+            96,
+            113,
+            30,
+            96
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "36": true
+          }
+        }
+      }
+    },
+    {
+      "id": "pan_paraphrase",
+      "question": "איך מבדילים בין כלי טיגון בשרי לחלבי, והאם מותר להשתמש בו ביום המנוחה?",
+      "rewritten": "הבחנה בין כלי טיגון בשריים לחלביים ושימוש בהם ביום המנוחה",
+      "expect_pages": [
+        60
+      ],
+      "scored_22": true,
+      "variants": {
+        "w50_k6": {
+          "ranks": {
+            "60": 13
+          },
+          "in_top_5": false,
+          "in_top_20": true,
+          "in_final_context": false,
+          "selected_pages": [
+            55,
+            78,
+            127,
+            55,
+            103,
+            47,
+            104,
+            104,
+            104
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "60": false
+          }
+        },
+        "w50_k8": {
+          "ranks": {
+            "60": 13
+          },
+          "in_top_5": false,
+          "in_top_20": true,
+          "in_final_context": false,
+          "selected_pages": [
+            55,
+            78,
+            127,
+            55,
+            103,
+            47,
+            127,
+            112,
+            104,
+            104,
+            104
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "60": false
+          }
+        },
+        "w65_k6": {
+          "ranks": {
+            "60": 11
+          },
+          "in_top_5": false,
+          "in_top_20": true,
+          "in_final_context": false,
+          "selected_pages": [
+            55,
+            78,
+            127,
+            127,
+            112,
+            127
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "60": false
+          }
+        },
+        "w65_k8": {
+          "ranks": {
+            "60": 11
+          },
+          "in_top_5": false,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            55,
+            78,
+            127,
+            127,
+            112,
+            127,
+            115,
+            60
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "60": true
+          }
+        }
+      }
+    },
+    {
+      "id": "cart_paraphrase",
+      "question": "העגלה שמחממת תבניות כבר דולקת. מותר לסובב את ווסת החום באמצע השבת?",
+      "rewritten": "עגלה שמחממת תבניות ווסת חום בשבת",
+      "expect_pages": [
+        95
+      ],
+      "scored_22": true,
+      "variants": {
+        "w50_k6": {
+          "ranks": {
+            "95": 2
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            84,
+            95,
+            125,
+            81,
+            125,
+            71
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "95": true
+          }
+        },
+        "w50_k8": {
+          "ranks": {
+            "95": 2
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            84,
+            95,
+            125,
+            81,
+            125,
+            71,
+            94,
+            111
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "95": true
+          }
+        },
+        "w65_k6": {
+          "ranks": {
+            "95": 1
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            95,
+            81,
+            125,
+            71,
+            94,
+            111
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "95": true
+          }
+        },
+        "w65_k8": {
+          "ranks": {
+            "95": 1
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            95,
+            81,
+            125,
+            71,
+            94,
+            111,
+            48,
+            52
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "95": true
+          }
+        }
+      }
+    },
+    {
+      "id": "donut_paraphrase",
+      "question": "הכנו מאפה מתוק שמטוגן בשמן עמוק. מפרישים עליו חלה עם ברכה?",
+      "rewritten": "מאפה מתוק המטוגן בשמן עמוק: האם מפרישים חלה עם ברכה?",
+      "expect_pages": [
+        43
+      ],
+      "scored_22": true,
+      "variants": {
+        "w50_k6": {
+          "ranks": {
+            "43": 1
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            43,
+            43,
+            43,
+            115,
+            17,
+            18
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "43": true
+          }
+        },
+        "w50_k8": {
+          "ranks": {
+            "43": 1
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            43,
+            43,
+            43,
+            115,
+            17,
+            18,
+            17,
+            42
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "43": true
+          }
+        },
+        "w65_k6": {
+          "ranks": {
+            "43": 1
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            43,
+            43,
+            43,
+            42,
+            37,
+            42
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "43": true
+          }
+        },
+        "w65_k8": {
+          "ranks": {
+            "43": 1
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            43,
+            43,
+            43,
+            42,
+            37,
+            42,
+            42,
+            37
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "43": true
+          }
+        }
+      }
+    },
+    {
+      "id": "sieve_paraphrase",
+      "question": "לפני שמפעילים את מכונת ניפוי הקמח, איך בודקים שהרשת לא קרועה?",
+      "rewritten": "בדיקת רשת מכונת ניפוי קמח לפני הפעלה לוודא שאינה קרועה",
+      "expect_pages": [
+        33
+      ],
+      "scored_22": true,
+      "variants": {
+        "w50_k6": {
+          "ranks": {
+            "33": 3
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            31,
+            65,
+            33,
+            33,
+            34,
+            32
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "33": true
+          }
+        },
+        "w50_k8": {
+          "ranks": {
+            "33": 3
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            31,
+            65,
+            33,
+            33,
+            34,
+            32,
+            34,
+            34
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "33": true
+          }
+        },
+        "w65_k6": {
+          "ranks": {
+            "33": 2
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            65,
+            33,
+            34,
+            31,
+            33,
+            32
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "33": true
+          }
+        },
+        "w65_k8": {
+          "ranks": {
+            "33": 2
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            65,
+            33,
+            34,
+            31,
+            33,
+            32,
+            34,
+            34
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "33": true
+          }
+        }
+      }
+    },
+    {
+      "id": "refresh_paraphrase",
+      "question": "יוצאים לנופש מטעם היחידה. איזו רמת כשרות נדרשת לאוכל במקום הנופש?",
+      "rewritten": "רמת הכשרות הנדרשת למזון בכפר נופש מטעם היחידה",
+      "expect_pages": [
+        134
+      ],
+      "scored_22": true,
+      "variants": {
+        "w50_k6": {
+          "ranks": {
+            "134": 1
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            134,
+            134,
+            121,
+            134,
+            37,
+            119
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "134": true
+          }
+        },
+        "w50_k8": {
+          "ranks": {
+            "134": 1
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            134,
+            134,
+            121,
+            134,
+            37,
+            119,
+            105,
+            122
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "134": true
+          }
+        },
+        "w65_k6": {
+          "ranks": {
+            "134": 1
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            134,
+            121,
+            134,
+            134,
+            123,
+            119
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "134": true
+          }
+        },
+        "w65_k8": {
+          "ranks": {
+            "134": 1
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            134,
+            121,
+            134,
+            134,
+            123,
+            119,
+            105,
+            13
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "134": true
+          }
+        }
+      }
+    },
+    {
+      "id": "keveret_file",
+      "question": "מה חייב להימצא בתיק הכשרות של זכיין בכוורת?",
+      "rewritten": "תיק כשרות של זכיין בכוורת",
+      "expect_pages": [
+        126
+      ],
+      "scored_22": true,
+      "variants": {
+        "w50_k6": {
+          "ranks": {
+            "126": 5
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            134,
+            128,
+            134,
+            134,
+            126,
+            128
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "126": true
+          }
+        },
+        "w50_k8": {
+          "ranks": {
+            "126": 5
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            134,
+            128,
+            134,
+            134,
+            126,
+            128,
+            129,
+            128
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "126": true
+          }
+        },
+        "w65_k6": {
+          "ranks": {
+            "126": 5
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            128,
+            134,
+            134,
+            134,
+            126,
+            129
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "126": true
+          }
+        },
+        "w65_k8": {
+          "ranks": {
+            "126": 5
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            128,
+            134,
+            134,
+            134,
+            126,
+            129,
+            126,
+            126
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "126": true
+          }
+        }
+      }
+    },
+    {
+      "id": "keveret_meat",
+      "question": "איזו כשרות נדרשת לבשר ולחלב שנמכרים בדוכן כוורת?",
+      "rewritten": "איזו כשרות נדרשת לבשר ולחלב שנמכרים בדוכן כוורת?",
+      "expect_pages": [
+        126
+      ],
+      "scored_22": true,
+      "variants": {
+        "w50_k6": {
+          "ranks": {
+            "126": 5
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            134,
+            134,
+            127,
+            134,
+            126,
+            116
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "126": true
+          }
+        },
+        "w50_k8": {
+          "ranks": {
+            "126": 5
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            134,
+            134,
+            127,
+            134,
+            126,
+            116,
+            124,
+            126
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "126": true
+          }
+        },
+        "w65_k6": {
+          "ranks": {
+            "126": 6
+          },
+          "in_top_5": false,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            134,
+            134,
+            134,
+            127,
+            126,
+            116
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "126": true
+          }
+        },
+        "w65_k8": {
+          "ranks": {
+            "126": 6
+          },
+          "in_top_5": false,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            134,
+            134,
+            134,
+            127,
+            126,
+            116,
+            126,
+            126
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "126": true
+          }
+        }
+      }
+    },
+    {
+      "id": "pillbox_shabbat",
+      "question": "בפילבוקס, איך מחממים את האוכל במהלך השבת?",
+      "rewritten": "פילבוקס חימום אוכל במהלך השבת",
+      "expect_pages": [
+        124
+      ],
+      "scored_22": true,
+      "variants": {
+        "w50_k6": {
+          "ranks": {
+            "124": 1
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            124,
+            124,
+            107,
+            124,
+            108,
+            125
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "124": true
+          }
+        },
+        "w50_k8": {
+          "ranks": {
+            "124": 1
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            124,
+            124,
+            107,
+            124,
+            108,
+            125,
+            108,
+            107
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "124": true
+          }
+        },
+        "w65_k6": {
+          "ranks": {
+            "124": 1
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            124,
+            124,
+            107,
+            108,
+            124,
+            125
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "124": true
+          }
+        },
+        "w65_k8": {
+          "ranks": {
+            "124": 1
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            124,
+            124,
+            107,
+            108,
+            124,
+            125,
+            108,
+            54
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "124": true
+          }
+        }
+      }
+    },
+    {
+      "id": "external_purchase",
+      "question": "קניתי מזון בתקציב יחידה. מי צריך לאשר את החשבונית?",
+      "rewritten": "אישור חשבונית על קניית מזון בתקציב יחידה",
+      "expect_pages": [
+        13
+      ],
+      "scored_22": true,
+      "variants": {
+        "w50_k6": {
+          "ranks": {
+            "13": 2
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            79,
+            13,
+            13,
+            106,
+            126,
+            122
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "13": true
+          }
+        },
+        "w50_k8": {
+          "ranks": {
+            "13": 2
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            79,
+            13,
+            13,
+            106,
+            126,
+            122,
+            134,
+            134
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "13": true
+          }
+        },
+        "w65_k6": {
+          "ranks": {
+            "13": 2
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            79,
+            13,
+            13,
+            126,
+            134,
+            134
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "13": true
+          }
+        },
+        "w65_k8": {
+          "ranks": {
+            "13": 2
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            79,
+            13,
+            13,
+            126,
+            134,
+            134,
+            119,
+            11
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "13": true
+          }
+        }
+      }
+    },
+    {
+      "id": "foodtruck_keveret",
+      "question": "באירוע פודטראק שמפעילה כוורת, האם חייב להיות משגיח במקום?",
+      "rewritten": "באירוע פודטראק שמפעילה כוורת, האם נדרש משגיח כשרות במקום?",
+      "expect_pages": [
+        134
+      ],
+      "scored_22": true,
+      "variants": {
+        "w50_k6": {
+          "ranks": {
+            "134": 1
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            134,
+            134,
+            134,
+            32,
+            128,
+            26
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "134": true
+          }
+        },
+        "w50_k8": {
+          "ranks": {
+            "134": 1
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            134,
+            134,
+            134,
+            32,
+            128,
+            26,
+            31,
+            126
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "134": true
+          }
+        },
+        "w65_k6": {
+          "ranks": {
+            "134": 1
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            134,
+            134,
+            134,
+            126,
+            105,
+            127
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "134": true
+          }
+        },
+        "w65_k8": {
+          "ranks": {
+            "134": 1
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            134,
+            134,
+            134,
+            126,
+            105,
+            127,
+            45,
+            101
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "134": true
+          }
+        }
+      }
+    },
+    {
+      "id": "kitchenette",
+      "question": "במטבחון שבו מבשלים, מותר להעביר משם אוכל לחדר האוכל של היחידה?",
+      "rewritten": "העברת אוכל ממטבחון שבו מבשלים לחדר האוכל של היחידה",
+      "expect_pages": [
+        122
+      ],
+      "scored_22": true,
+      "variants": {
+        "w50_k6": {
+          "ranks": {
+            "122": 19
+          },
+          "in_top_5": false,
+          "in_top_20": true,
+          "in_final_context": false,
+          "selected_pages": [
+            44,
+            44,
+            44,
+            107,
+            107,
+            123
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "122": false
+          }
+        },
+        "w50_k8": {
+          "ranks": {
+            "122": 19
+          },
+          "in_top_5": false,
+          "in_top_20": true,
+          "in_final_context": false,
+          "selected_pages": [
+            44,
+            44,
+            44,
+            107,
+            107,
+            123,
+            107,
+            123
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "122": false
+          }
+        },
+        "w65_k6": {
+          "ranks": {
+            "122": 17
+          },
+          "in_top_5": false,
+          "in_top_20": true,
+          "in_final_context": false,
+          "selected_pages": [
+            44,
+            44,
+            44,
+            123,
+            107,
+            107
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "122": false
+          }
+        },
+        "w65_k8": {
+          "ranks": {
+            "122": 17
+          },
+          "in_top_5": false,
+          "in_top_20": true,
+          "in_final_context": false,
+          "selected_pages": [
+            44,
+            44,
+            44,
+            123,
+            107,
+            107,
+            107,
+            123
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "122": false
+          }
+        }
+      }
+    },
+    {
+      "id": "delegation",
+      "question": "במשלחת גדולה לחו״ל עם יותר מ-500 חיילים, כמה משגיחי כשרות נדרשים?",
+      "rewritten": "משלחת גדולה לחו״ל עם יותר מ-500 חיילים, כמה משגיחי כשרות נדרשים?",
+      "expect_pages": [
+        135
+      ],
+      "scored_22": true,
+      "variants": {
+        "w50_k6": {
+          "ranks": {
+            "135": 1
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            135,
+            135,
+            135,
+            33,
+            30,
+            118
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "135": true
+          }
+        },
+        "w50_k8": {
+          "ranks": {
+            "135": 1
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            135,
+            135,
+            135,
+            33,
+            30,
+            118,
+            42,
+            116
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "135": true
+          }
+        },
+        "w65_k6": {
+          "ranks": {
+            "135": 1
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            135,
+            135,
+            135,
+            33,
+            30,
+            118
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "135": true
+          }
+        },
+        "w65_k8": {
+          "ranks": {
+            "135": 1
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            135,
+            135,
+            135,
+            33,
+            30,
+            118,
+            42,
+            12
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "135": true
+          }
+        }
+      }
+    },
+    {
+      "id": "kasher_utensils",
+      "question": "איך מכשירים כלים?",
+      "rewritten": "הכשרת כלים, הגעלה, עירוי וליבון",
+      "expect_pages": [
+        103,
+        104
+      ],
+      "scored_22": false,
+      "variants": {
+        "w50_k6": {
+          "ranks": {
+            "103": 8,
+            "104": 4
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            105,
+            105,
+            105,
+            104,
+            104,
+            102
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "103": false,
+            "104": true
+          }
+        },
+        "w50_k8": {
+          "ranks": {
+            "103": 8,
+            "104": 4
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            105,
+            105,
+            105,
+            104,
+            104,
+            102,
+            103,
+            103
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "103": true,
+            "104": true
+          }
+        },
+        "w65_k6": {
+          "ranks": {
+            "103": 2,
+            "104": 32
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            124,
+            103,
+            103,
+            103,
+            105,
+            45,
+            104,
+            104,
+            104
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "103": true,
+            "104": true
+          }
+        },
+        "w65_k8": {
+          "ranks": {
+            "103": 2,
+            "104": 32
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            124,
+            103,
+            103,
+            103,
+            105,
+            45,
+            45,
+            125,
+            104,
+            104,
+            104
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "103": true,
+            "104": true
+          }
+        }
+      }
+    },
+    {
+      "id": "hagal_utensil",
+      "question": "איך מגעילים כלי?",
+      "rewritten": "הכשרת כלים, הגעלה",
+      "expect_pages": [
+        103,
+        104
+      ],
+      "scored_22": false,
+      "variants": {
+        "w50_k6": {
+          "ranks": {
+            "103": 5,
+            "104": 1
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            104,
+            125,
+            125,
+            125,
+            103,
+            124
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "103": true,
+            "104": true
+          }
+        },
+        "w50_k8": {
+          "ranks": {
+            "103": 5,
+            "104": 1
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            104,
+            125,
+            125,
+            125,
+            103,
+            124,
+            124,
+            124
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "103": true,
+            "104": true
+          }
+        },
+        "w65_k6": {
+          "ranks": {
+            "103": 4,
+            "104": 1
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            104,
+            124,
+            125,
+            103,
+            124,
+            103
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "103": true,
+            "104": true
+          }
+        },
+        "w65_k8": {
+          "ranks": {
+            "103": 4,
+            "104": 1
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            104,
+            124,
+            125,
+            103,
+            124,
+            103,
+            124,
+            125
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "103": true,
+            "104": true
+          }
+        }
+      }
+    },
+    {
+      "id": "meat_utensil_for_milk",
+      "question": "מה עושים עם כלי בשרי שהשתמשו בו לחלב?",
+      "rewritten": "טיפול בכלי בשרי שהשתמשו בו לחלב",
+      "expect_pages": [
+        103
+      ],
+      "scored_22": false,
+      "variants": {
+        "w50_k6": {
+          "ranks": {
+            "103": 4
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            46,
+            127,
+            40,
+            103,
+            98,
+            116,
+            104,
+            104,
+            104
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "103": true
+          }
+        },
+        "w50_k8": {
+          "ranks": {
+            "103": 4
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            46,
+            127,
+            40,
+            103,
+            98,
+            116,
+            79,
+            40,
+            104,
+            104,
+            104
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "103": true
+          }
+        },
+        "w65_k6": {
+          "ranks": {
+            "103": 4
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            46,
+            127,
+            40,
+            103,
+            40,
+            103,
+            104,
+            104,
+            104
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "103": true
+          }
+        },
+        "w65_k8": {
+          "ranks": {
+            "103": 4
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            46,
+            127,
+            40,
+            103,
+            40,
+            103,
+            11,
+            40,
+            104,
+            104,
+            104
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "103": true
+          }
+        }
+      }
+    },
+    {
+      "id": "pillbox_kasher",
+      "question": "איך מכשירים כלים בפילבוקס?",
+      "rewritten": "הכשרת כלים בפילבוקס",
+      "expect_pages": [
+        124
+      ],
+      "scored_22": false,
+      "variants": {
+        "w50_k6": {
+          "ranks": {
+            "124": 1
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            124,
+            124,
+            124,
+            120,
+            120,
+            105
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "124": true
+          }
+        },
+        "w50_k8": {
+          "ranks": {
+            "124": 1
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            124,
+            124,
+            124,
+            120,
+            120,
+            105,
+            105,
+            101
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "124": true
+          }
+        },
+        "w65_k6": {
+          "ranks": {
+            "124": 1
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            124,
+            124,
+            124,
+            120,
+            120,
+            103,
+            104,
+            104,
+            104
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "124": true
+          }
+        },
+        "w65_k8": {
+          "ranks": {
+            "124": 1
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            124,
+            124,
+            124,
+            120,
+            120,
+            103,
+            103,
+            105,
+            104,
+            104,
+            104
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "124": true
+          }
+        }
+      }
+    },
+    {
+      "id": "appliances_holiday",
+      "question": "מה אסור לעשות במכשירי חשמל בחג?",
+      "rewritten": "מכשירי חשמל בחג",
+      "expect_pages": [
+        111
+      ],
+      "scored_22": false,
+      "variants": {
+        "w50_k6": {
+          "ranks": {
+            "111": 1
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            111,
+            111,
+            111,
+            114,
+            108,
+            108
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "111": true
+          }
+        },
+        "w50_k8": {
+          "ranks": {
+            "111": 1
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            111,
+            111,
+            111,
+            114,
+            108,
+            108,
+            114,
+            108
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "111": true
+          }
+        },
+        "w65_k6": {
+          "ranks": {
+            "111": 1
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            111,
+            111,
+            111,
+            114,
+            108,
+            108
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "111": true
+          }
+        },
+        "w65_k8": {
+          "ranks": {
+            "111": 1
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            111,
+            111,
+            111,
+            114,
+            108,
+            108,
+            108,
+            114
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "111": true
+          }
+        }
+      }
+    },
+    {
+      "id": "keveret_file_short",
+      "question": "מה חייב להיות בתיק של כוורת?",
+      "rewritten": "תיק כוורת",
+      "expect_pages": [
+        126
+      ],
+      "scored_22": false,
+      "variants": {
+        "w50_k6": {
+          "ranks": {
+            "126": 5
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            134,
+            134,
+            134,
+            126,
+            128,
+            128
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "126": true
+          }
+        },
+        "w50_k8": {
+          "ranks": {
+            "126": 5
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            134,
+            134,
+            134,
+            126,
+            128,
+            128,
+            126,
+            129
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "126": true
+          }
+        },
+        "w65_k6": {
+          "ranks": {
+            "126": 5
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            134,
+            134,
+            134,
+            126,
+            126,
+            129
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "126": true
+          }
+        },
+        "w65_k8": {
+          "ranks": {
+            "126": 5
+          },
+          "in_top_5": true,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            134,
+            134,
+            134,
+            126,
+            126,
+            129,
+            127,
+            126
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "126": true
+          }
+        }
+      }
+    },
+    {
+      "id": "kitchenette_short",
+      "question": "מותר להעביר אוכל ממטבחון לחדר אוכל?",
+      "rewritten": "העברת אוכל ממטבחון לחדר אוכל",
+      "expect_pages": [
+        122
+      ],
+      "scored_22": false,
+      "variants": {
+        "w50_k6": {
+          "ranks": {
+            "122": 39
+          },
+          "in_top_5": false,
+          "in_top_20": false,
+          "in_final_context": false,
+          "selected_pages": [
+            44,
+            44,
+            44,
+            116,
+            107,
+            107
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "122": false
+          }
+        },
+        "w50_k8": {
+          "ranks": {
+            "122": 39
+          },
+          "in_top_5": false,
+          "in_top_20": false,
+          "in_final_context": false,
+          "selected_pages": [
+            44,
+            44,
+            44,
+            116,
+            107,
+            107,
+            107,
+            110
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "122": false
+          }
+        },
+        "w65_k6": {
+          "ranks": {
+            "122": 22
+          },
+          "in_top_5": false,
+          "in_top_20": false,
+          "in_final_context": false,
+          "selected_pages": [
+            44,
+            44,
+            44,
+            116,
+            107,
+            107
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "122": false
+          }
+        },
+        "w65_k8": {
+          "ranks": {
+            "122": 22
+          },
+          "in_top_5": false,
+          "in_top_20": false,
+          "in_final_context": false,
+          "selected_pages": [
+            44,
+            44,
+            44,
+            116,
+            107,
+            107,
+            107,
+            96
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "122": false
+          }
+        }
+      }
+    },
+    {
+      "id": "fry_pan_short",
+      "question": "איך מבדילים בין כלי טיגון בשרי לחלבי?",
+      "rewritten": "כלי טיגון בשרי וחלבי",
+      "expect_pages": [
+        60
+      ],
+      "scored_22": false,
+      "variants": {
+        "w50_k6": {
+          "ranks": {
+            "60": 6
+          },
+          "in_top_5": false,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            55,
+            55,
+            69,
+            55,
+            127,
+            60
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "60": true
+          }
+        },
+        "w50_k8": {
+          "ranks": {
+            "60": 6
+          },
+          "in_top_5": false,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            55,
+            55,
+            69,
+            55,
+            127,
+            60,
+            103,
+            88,
+            104,
+            104,
+            104
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "60": true
+          }
+        },
+        "w65_k6": {
+          "ranks": {
+            "60": 6
+          },
+          "in_top_5": false,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            55,
+            69,
+            55,
+            55,
+            103,
+            60,
+            104,
+            104,
+            104
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "60": true
+          }
+        },
+        "w65_k8": {
+          "ranks": {
+            "60": 6
+          },
+          "in_top_5": false,
+          "in_top_20": true,
+          "in_final_context": true,
+          "selected_pages": [
+            55,
+            69,
+            55,
+            55,
+            103,
+            60,
+            60,
+            127,
+            104,
+            104,
+            104
+          ],
+          "leaks": [],
+          "pages_in_context": {
+            "60": true
+          }
+        }
+      }
+    }
+  ]
+}

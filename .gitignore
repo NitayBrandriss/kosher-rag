@@ -17,6 +17,7 @@ build/
 # Environment / secrets
 .env
 .env.local
+.streamlit/secrets.toml
 
 # Local vector store from the tutorial
 db/

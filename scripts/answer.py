@@ -15,7 +15,15 @@ from openai import OpenAI
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from retrieve import EMBED_MODEL, ROOT, Retriever
+from retrieve import (
+    CANDIDATE_K,
+    EMBED_MODEL,
+    ROOT,
+    Retriever,
+    attach_next_pages,
+    openai_api_key,
+    select_chunks,
+)
 
 
 MODEL_PRICES = {
@@ -66,7 +74,23 @@ SYSTEM_PROMPT = """אתה עונה על שאלות כשרות רק מתוך הק
 - ענה בעברית קצרה וברורה."""
 
 MAX_HISTORY_TURNS = 6
-FOLLOWUP_PREFIXES = ("ומה", "ואם", "ולגבי", "ואז", "גם ", "אז ", "לגבי זה", "ובאותו")
+REWRITE_MODEL = "gpt-6-luna"
+FOLLOWUP_RE = re.compile(
+    r"(?:^|[\s,.;:!?])(?:ומה|ואם|מה לגבי|מה עם|זה|זו|שם|כאן|בהם)(?:$|[\s,.;:!?])"
+)
+REWRITE_SCHEMA = {
+    "type": "object",
+    "additionalProperties": False,
+    "required": ["search_query"],
+    "properties": {"search_query": {"type": "string"}},
+}
+REWRITE_PROMPT = """אתה ממיר שאלת משתמש לניסוח חיפוש אחד בעברית, לפי המונחים של מדריך השגחת כשרות בצה״ל.
+כללים:
+- החזר רק ניסוח חיפוש, בלי תשובה הלכתית.
+- שמור מקומות ושמות כמו פילבוקס, כוורת, מטבחון, מכשירי חשמל, כפר נופש, פודטראק ומשלחת.
+- אל תמציא הלכה, מספרים או כללים.
+- אם השאלה כבר בניסוח המדריך, החזר אותה כמו שהיא.
+- אם השאלה על הכשרת כלים באופן כללי, אפשר להשתמש במונחים כמו הכשרת כלים, הגעלה, עירוי, ליבון, טיפול בכלים שנטרפו."""
 
 
 def history_block(history: list[dict] | None) -> str:
@@ -90,9 +114,7 @@ def is_followup(question: str, history: list[dict] | None) -> bool:
     text = (question or "").strip()
     if not text:
         return False
-    if len(text) <= 28 or len(text.split()) <= 5:
-        return True
-    return text.startswith(FOLLOWUP_PREFIXES)
+    return FOLLOWUP_RE.search(text) is not None
 
 
 def retrieval_query(question: str, history: list[dict] | None) -> str:
@@ -128,21 +150,82 @@ class Answerer:
     def __init__(self, retriever: Retriever | None = None) -> None:
         load_dotenv(ROOT / ".env")
         self.retriever = retriever or Retriever()
-        self.client = OpenAI(api_key=os.getenv("OPENAI_API_KEY"))
+        self.client = OpenAI(api_key=openai_api_key())
         self.visual_pages = {
             int(chunk["page"])
             for chunk in self.retriever.chunks
             if chunk.get("kind") in VISUAL_KINDS
         }
+        self.answer_k = 8
+        self.per_page = 3
+        self.vector_weight = 1.0
+        self.bm25_weight = 1.0
+        self._rewrites: dict[str, str] = {}
+        self._rewrite_usd: dict[str, float] = {}
 
-    def retrieve(self, question: str, k: int = 6) -> list[dict]:
-        ranked = self.retriever.hybrid_search(question, k=20)
-        chunks = []
-        for chunk_id, score in ranked[:k]:
-            chunk = dict(self.retriever.by_id[chunk_id])
-            chunk["score"] = score
-            chunks.append(chunk)
-        return chunks
+    def rewrite_search_query(self, question: str) -> str:
+        question = (question or "").strip()
+        cached = self._rewrites.get(question)
+        if cached is not None:
+            return cached
+        cost = 0.0
+        try:
+            response = self.client.responses.create(
+                model=REWRITE_MODEL,
+                reasoning={"effort": "none"},
+                max_output_tokens=120,
+                text={
+                    "format": {
+                        "type": "json_schema",
+                        "name": "kashrut_search_query",
+                        "strict": True,
+                        "schema": REWRITE_SCHEMA,
+                    }
+                },
+                input=[
+                    {"role": "system", "content": REWRITE_PROMPT},
+                    {"role": "user", "content": question},
+                ],
+            )
+            payload = json.loads(response.output_text)
+            rewritten = (payload.get("search_query") or "").strip() or question
+            cost = estimate_usd(REWRITE_MODEL, response.usage)
+        except Exception:
+            rewritten = question
+        self._rewrites[question] = rewritten
+        self._rewrite_usd[question] = cost
+        return rewritten
+
+    def retrieve(
+        self,
+        question: str,
+        k: int | None = None,
+        rewritten: str | None = None,
+        vector_weight: float | None = None,
+        bm25_weight: float | None = None,
+        per_page: int | None = None,
+    ) -> list[dict]:
+        k = self.answer_k if k is None else k
+        rewritten = self.rewrite_search_query(question) if rewritten is None else rewritten
+        ranked = self.retriever.dual_hybrid_search(
+            question,
+            rewritten,
+            k=CANDIDATE_K,
+            candidate_k=CANDIDATE_K,
+            vector_weight=self.vector_weight if vector_weight is None else vector_weight,
+            bm25_weight=self.bm25_weight if bm25_weight is None else bm25_weight,
+        )
+        chunks = select_chunks(
+            self.retriever,
+            ranked,
+            k=k,
+            per_page=self.per_page if per_page is None else per_page,
+        )
+        return attach_next_pages(
+            self.retriever,
+            chunks,
+            per_page=self.per_page if per_page is None else per_page,
+        )
 
     def visual_page_images(self, chunks: list[dict]) -> list[int]:
         pages: list[int] = []
@@ -158,11 +241,12 @@ class Answerer:
         self,
         question: str,
         model: str,
-        k: int = 6,
+        k: int | None = None,
         history: list[dict] | None = None,
     ) -> dict:
         history = history or []
-        chunks = self.retrieve(retrieval_query(question, history), k=k)
+        search_question = retrieval_query(question, history)
+        chunks = self.retrieve(search_question, k=self.answer_k if k is None else k)
         image_pages = self.visual_page_images(chunks)
         prompt_parts = []
         history_text = history_block(history)
@@ -230,7 +314,11 @@ class Answerer:
                 }
                 for chunk in chunks
             ],
-            "usd": estimate_usd(model, response.usage),
+            "usd": round(
+                estimate_usd(model, response.usage) + self._rewrite_usd.get(search_question, 0.0),
+                6,
+            ),
+            "rewritten_query": self._rewrites.get(search_question, search_question),
         }
 
 
