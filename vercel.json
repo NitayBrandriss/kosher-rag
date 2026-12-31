@@ -6,14 +6,15 @@
       "buildCommand": "npm run build"
     },
     "backend": {
-      "root": "backend/",
-      "entrypoint": "main:app",
+      "root": ".",
+      "entrypoint": "backend.main:app",
       "framework": "fastapi",
+      "installCommand": "pip install -r backend/requirements.txt",
       "functions": {
         "**/*.py": {
           "maxDuration": 60,
-          "includeFiles": "{../data/chunks/**,../data/vectors/**,../data/pages/page_*.png,../scripts/**,../frontend/public/pages/**}",
-          "excludeFiles": "{../Docs/**,../data/extract_*/**,../data/chroma/**,../data/pages/page_134_300.png}"
+          "includeFiles": "{data/chunks/**,data/vectors/**,data/pages/**,scripts/**,frontend/public/pages/**,backend/**}",
+          "excludeFiles": "{Docs/**,**/*.pdf,data/extract_*/**,frontend/node_modules/**,frontend/.next/**,.venv/**}"
         }
       }
     }
