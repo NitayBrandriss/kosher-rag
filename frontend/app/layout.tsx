@@ -3,7 +3,7 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: "מדריך השגחת כשרות בצה״ל",
-  description: "דמו לימודי שעונה רק מתוך מדריך השגחת הכשרות בצה״ל.",
+  description: "דמו שעונה רק מתוך מדריך השגחת הכשרות בצה״ל.",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
