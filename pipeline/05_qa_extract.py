@@ -15,7 +15,7 @@ except ImportError:  # pragma: no cover
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT_DIR = ROOT / "data" / "extract_full" / "gpt-6_1-terra_none_200"
-REPORT_PATH = OUT_DIR / "qa_report.md"
+REPORT_PATH = ROOT / "documentation" / "reports" / "extraction" / "qa.md"
 TABLE_PAGES = (43, 104, 131, 134, 135)
 MANUAL_PAGES = (135,)
 
@@ -170,6 +170,7 @@ def main() -> int:
             "",
         ]
     )
+    REPORT_PATH.parent.mkdir(parents=True, exist_ok=True)
     REPORT_PATH.write_text("\n".join(lines), encoding="utf-8")
     print(f"wrote {REPORT_PATH}")
     print(f"missing={missing}")

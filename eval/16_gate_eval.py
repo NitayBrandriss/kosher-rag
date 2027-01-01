@@ -13,7 +13,7 @@ from retrieve import CANDIDATE_K, ROOT, Retriever, attach_next_pages, select_chu
 
 
 QUESTIONS_PATH = ROOT / "eval" / "questions.json"
-OUT_PATH = ROOT / "eval" / "reports" / "gate_eval.json"
+OUT_PATH = ROOT / "documentation" / "reports" / "eval" / "gate_eval.json"
 ANSWER_MODEL = "gpt-6-luna"
 
 REQUIRED = [
@@ -255,6 +255,7 @@ def main() -> int:
         "rows": chosen_rows,
         "all_variants": rows,
     }
+    OUT_PATH.parent.mkdir(parents=True, exist_ok=True)
     OUT_PATH.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
     print(json.dumps({"chosen": chosen, "hits_22": hits_22, "gates": gates, "passed": report["passed"]}, ensure_ascii=False, indent=2))
     return 0 if report["passed"] else 1

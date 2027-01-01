@@ -31,10 +31,10 @@ todos:
     status: completed
   - id: deploy
     content: Merge to main, import that branch in Vercel, set the API key, deploy, and repeat the live checks.
-    status: pending
+    status: completed
   - id: writeup
     content: Add the live URL to the README and the LinkedIn draft, and keep the known retrieval limits.
-    status: pending
+    status: completed
 isProject: false
 ---
 

@@ -464,7 +464,9 @@ def write_run_report(run_path: Path, meta: dict, rows: list[dict]) -> Path:
                     f"- `{gap['token']}`: PyMuPDF {gap['pymupdf']}, Vision {gap['vision']}"
                 )
             lines.append("")
-    report_path = run_path / "report.md"
+    report_dir = ROOT / "documentation" / "reports" / "extraction" / "anchor" / run_path.name
+    report_dir.mkdir(parents=True, exist_ok=True)
+    report_path = report_dir / "report.md"
     report_path.write_text("\n".join(lines), encoding="utf-8")
     return report_path
 

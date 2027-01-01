@@ -14,7 +14,7 @@ PAGES_DIR = ROOT / "data" / "pages"
 OUT_DIR = ROOT / "data" / "chunks"
 OUT_PATH = OUT_DIR / "chunks.jsonl"
 SUMMARY_PATH = OUT_DIR / "summary.json"
-REPORT_PATH = OUT_DIR / "report.md"
+REPORT_PATH = ROOT / "documentation" / "reports" / "chunks.md"
 
 BLANK_PAGES = {2, 136, 138}
 COVER_PAGES = {1, 3, 140}
@@ -331,6 +331,7 @@ def write_report(chunks: list[dict], skipped: list[int]) -> dict:
     lines.extend(["", "## לפי סוג עמוד", ""])
     for kind, count in sorted(by_page_kind.items()):
         lines.append(f"- `{kind}`: {count}")
+    REPORT_PATH.parent.mkdir(parents=True, exist_ok=True)
     REPORT_PATH.write_text("\n".join(lines) + "\n", encoding="utf-8")
     return summary
 

@@ -11,7 +11,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 from retrieve import ROOT, Retriever
 
 
-OUT_PATH = ROOT / "eval" / "reports" / "retrieval_diagnosis.json"
+OUT_PATH = ROOT / "documentation" / "reports" / "eval" / "retrieval_diagnosis.json"
 SEARCH_K = 30
 ANSWER_K = 6
 RRF_K = 60
@@ -182,6 +182,7 @@ def main() -> int:
         "note": "hybrid_today matches answer.py: hybrid_search k=20, then first 6 chunks. Deep ranks use k=30 without changing production retrieval.",
         "rows": rows,
     }
+    OUT_PATH.parent.mkdir(parents=True, exist_ok=True)
     OUT_PATH.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
     print("wrote", OUT_PATH)
     return 0

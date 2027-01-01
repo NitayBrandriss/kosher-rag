@@ -12,7 +12,7 @@ from retrieve import ROOT, Retriever
 
 
 QUESTIONS_PATH = ROOT / "eval" / "questions.json"
-OUT_PATH = ROOT / "eval" / "reports" / "retrieval_compare.json"
+OUT_PATH = ROOT / "documentation" / "reports" / "eval" / "retrieval_compare.json"
 
 
 def pack(retriever: Retriever, ranked: list[tuple[str, float]], expect_page: int | None) -> dict:
@@ -77,6 +77,7 @@ def main() -> int:
         "non_halachic_in_top5": leaks,
         "rows": report,
     }
+    OUT_PATH.parent.mkdir(parents=True, exist_ok=True)
     OUT_PATH.write_text(json.dumps(summary, ensure_ascii=False, indent=2), encoding="utf-8")
     print(json.dumps({"scored_questions": len(scored), "top5_page_hits": scores, "leaks": leaks}, ensure_ascii=False, indent=2))
     return 0

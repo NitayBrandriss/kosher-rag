@@ -40,3 +40,8 @@ htmlcov/
 frontend/node_modules/
 frontend/.next/
 frontend/tsconfig.tsbuildinfo
+
+# Local-only copies
+internal/
+.cursor/plans/
+linkedin-draft.md

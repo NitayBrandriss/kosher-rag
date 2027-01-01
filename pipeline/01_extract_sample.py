@@ -447,7 +447,8 @@ def write_report(pdf_path: Path, page_reports: list[dict], usages: list[dict]) -
             lines.append("| — | — | — | אין מספרים משותפים |")
         lines.append("")
 
-    report_path = OUT_DIR / "report.md"
+    report_path = ROOT / "documentation" / "reports" / "extraction" / "sample.md"
+    report_path.parent.mkdir(parents=True, exist_ok=True)
     report_path.write_text("\n".join(lines), encoding="utf-8")
     return report_path
 
